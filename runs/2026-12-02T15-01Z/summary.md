@@ -1,24 +1,24 @@
 # Drips Stellar Wave 11 — snapshot
 
-**Run at (UTC):** 2026-12-01T03:01:33+00:00  
+**Run at (UTC):** 2026-12-02T15:01:40+00:00  
 **Window:** 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  
 **Status:** ended  **Budget:** $75,000  
 **In window now?** NO
 
 ## Points (Σ points × pointsMultiplier per issue)
 
-- Open issues: 1,691,000 pts across 9,179 issues
-- Closed in Wave 11: 11,701,550 pts across 59,568 rewarded issues
-- **Max total:** 13,392,550   **Scored:** 11,701,550   **Remaining claimable:** 1,691,000
+- Open issues: 1,565,900 pts across 8,582 issues
+- Closed in Wave 11: 11,620,800 pts across 59,160 rewarded issues
+- **Max total:** 13,186,700   **Scored:** 11,620,800   **Remaining claimable:** 1,565,900
 - Closed but paid below full value: 0
 
 ## Distribution
 
 | Complexity | Base | Open | Share | Multipliers | Contribution |
 |:--|--:|--:|--:|---|--:|
-| small | 100 | 2,175 | 23.7% | ×1=1890, ×2=259, ×4=26 | 251,200 |
-| medium | 150 | 771 | 8.4% | ×1=732, ×2=24, ×4=15 | 126,000 |
-| large | 200 | 6,233 | 67.91% | ×1=5965, ×2=234, ×4=34 | 1,313,800 |
+| small | 100 | 2,220 | 25.87% | ×1=1935, ×2=259, ×4=26 | 255,700 |
+| medium | 150 | 738 | 8.6% | ×1=700, ×2=24, ×4=14 | 120,600 |
+| large | 200 | 5,624 | 65.53% | ×1=5360, ×2=234, ×4=30 | 1,189,600 |
 
 ## New issues since last run: 0
 
@@ -45,8 +45,8 @@
 | 16 | edehvictor | 13,600 | 68 |
 | 17 | success-OG | 13,600 | 68 |
 | 18 | aniokedianne | 13,400 | 67 |
-| 19 | gboigwe | 13,300 | 68 |
-| 20 | KingFRANKHOOD | 13,200 | 66 |
+| 19 | amanosiadnan-cmyk | 13,000 | 65 |
+| 20 | Chigozie8876 | 12,900 | 63 |
 
 ## Data quality
 
@@ -54,22 +54,22 @@ Closed-in-wave basis used: **resolved** (requested: auto)
 
 | Definition | Issues | Rewarded | Points scored | Total points |
 |:--|--:|--:|--:|--:|
-| resolved | 59,568 | 59,568 | 11,701,550 | 11,701,550 |
-| closed | 41,949 | 41,867 | 8,186,850 | 8,186,850 |
-| completed | 41,864 | 41,864 | 8,186,250 | 8,186,250 |
+| resolved | 59,160 | 59,160 | 11,620,800 | 11,620,800 |
+| closed | 41,349 | 41,270 | 8,067,600 | 8,067,600 |
+| completed | 41,267 | 41,267 | 8,067,000 | 8,067,000 |
 
-resolvedInWave values seen: [("{'id': '36ee4785-3a2c-4cde-a893-25fa48f0931e', 'waveProgramId': 'fdc01c95-806f-4", 59568), ("{'id': '4927b67c-6bfc-4bad-8cee-bf29702b16ee', 'waveProgramId': 'fdc01c95-806f-4", 43), ("{'id': '0ce1fc63-8654-4cab-8ae2-6f4e785fc5ce', 'waveProgramId': 'fdc01c95-806f-4", 37), ("{'id': '25c87af5-ed75-4a77-a932-f7f135d52881', 'waveProgramId': 'fdc01c95-806f-4", 11), ("{'id': '2f4b5cbc-add5-4c79-82e2-3f132975090c', 'waveProgramId': 'fdc01c95-806f-4", 8), ("{'id': 'd2b15ecf-e1f6-4999-a671-39c660d8c846', 'waveProgramId': 'fdc01c95-806f-4", 4)]
+resolvedInWave values seen: [("{'id': '36ee4785-3a2c-4cde-a893-25fa48f0931e', 'waveProgramId': 'fdc01c95-806f-4", 59160), ("{'id': '4927b67c-6bfc-4bad-8cee-bf29702b16ee', 'waveProgramId': 'fdc01c95-806f-4", 44), ("{'id': '0ce1fc63-8654-4cab-8ae2-6f4e785fc5ce', 'waveProgramId': 'fdc01c95-806f-4", 37), ("{'id': '25c87af5-ed75-4a77-a932-f7f135d52881', 'waveProgramId': 'fdc01c95-806f-4", 12), ("{'id': 'd2b15ecf-e1f6-4999-a671-39c660d8c846', 'waveProgramId': 'fdc01c95-806f-4", 8), ("{'id': '2f4b5cbc-add5-4c79-82e2-3f132975090c', 'waveProgramId': 'fdc01c95-806f-4", 8)]
 
-- prReview: {'prsReferenced': 493, 'fetchedThisRun': 0, 'pending': 0, 'skipped': None, 'rateRemaining': None}
+- prReview: {'prsReferenced': 478, 'fetchedThisRun': 178, 'pending': 0, 'skipped': None, 'rateRemaining': 4994}
 - paginationCursorPages: 599
-- openFetched: 9179
-- openReportedTotal: 9179
+- openFetched: 8582
+- openReportedTotal: 8582
 - openDuplicatesRemoved: 0
 - closedScanned: 60000
 - closedPagesScanned: 600
 - closedScanStoppedEarly: False
-- enrollments: 933
+- enrollments: 932
 - countsStale: False
 - ⚠ closed scan hit the page limit; closed-in-wave totals may be incomplete
 - ⚠ 13 rewarded issues (2,500 pts) have no assignee and are excluded from contributor tables
-- ⚠ scored points differ by definition of "closed in wave": resolved=11,701,550, closed=8,186,850, completed=8,186,250; using resolved
+- ⚠ scored points differ by definition of "closed in wave": resolved=11,620,800, closed=8,067,600, completed=8,067,000; using resolved
