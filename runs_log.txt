@@ -1,6 +1,6 @@
-=== Drips Wave 11 bot — run at 2026-12-05T06:01:28+00:00 ===
+=== Drips Wave 11 bot — run at 2026-12-05T09:01:23+00:00 ===
 
-[0] Loaded last run state (run at 2026-12-05T03:01:24+00:00, open=8303)
+[0] Loaded last run state (run at 2026-12-05T06:01:28+00:00, open=8303)
 Wave 11: 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  status=ended  budget=$75,000
 
 [1/6] Fetching all open Wave issues...
@@ -56,21 +56,20 @@ Wave 11: 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  status=ended  bu
   → 931 enrollments
 [5/6] Computing metrics...
   Reviewing PRs of rewarded issues...
-  PR review: 205 PRs to read (max 600 this run)
   WARN: closed scan hit the page limit; closed-in-wave totals may be incomplete
   WARN: 13 rewarded issues (2,500 pts) have no assignee and are excluded from contributor tables
   WARN: scored points differ by definition of "closed in wave": resolved=11,585,400, closed=8,028,800, completed=8,028,000; using resolved
 [6/6] Writing outputs...
   wrote flagged_prs.csv (58950 flagged PRs)
-  pruned old run: 2026-12-04T00-01Z
+  pruned old run: 2026-12-04T03-01Z
   wrote runs.json (10 runs)
 
 === RUN SUMMARY ===
-Run at (UTC)      : 2026-12-05T06:01:28+00:00   in window now: False
+Run at (UTC)      : 2026-12-05T09:01:23+00:00   in window now: False
 Open issues       : 8,303  (1,507,550 pts)
 Closed in wave    : 58,985  (11,585,400 pts)
 Max / scored / left: 13,092,950 / 11,585,400 / 1,507,550
 USD per point     : $0.006474 (budget ÷ scored points)   floor at max $0.005728
-Contributors      : 3470   new issues: 4   repos: 855
+Contributors      : 3470   new issues: 0   repos: 855
 Warnings          : 3
 === END ===
