@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-04T06:01:37+00:00",
+  "runAt": "2026-12-05T12:01:38+00:00",
   "wave": {
     "waveNumber": 11,
     "startDate": "2026-11-18T14:00:35.145Z",
@@ -9,39 +9,39 @@
     "inWaveWindowNow": false
   },
   "openIssues": {
-    "total": 8361,
-    "totalPoints": 1520650,
+    "total": 8333,
+    "totalPoints": 1513550,
     "distribution": [
       {
         "complexity": "small",
         "basePoints": 100,
-        "count": 2183,
-        "sharePct": 26.11,
-        "currentContribution": 251500,
+        "count": 2187,
+        "sharePct": 26.25,
+        "currentContribution": 253100,
         "multiplierBreakdown": {
           "1": 1901,
           "2": 257,
-          "4": 25
+          "4": 29
         },
         "actualPointsBreakdown": {
           "100": 1901,
           "200": 257,
-          "400": 25
+          "400": 29
         }
       },
       {
         "complexity": "medium",
         "basePoints": 150,
-        "count": 721,
-        "sharePct": 8.62,
-        "currentContribution": 115350,
+        "count": 719,
+        "sharePct": 8.63,
+        "currentContribution": 115050,
         "multiplierBreakdown": {
-          "1": 689,
+          "1": 687,
           "2": 24,
           "4": 8
         },
         "actualPointsBreakdown": {
-          "150": 689,
+          "150": 687,
           "300": 24,
           "600": 8
         }
@@ -49,37 +49,258 @@
       {
         "complexity": "large",
         "basePoints": 200,
-        "count": 5457,
-        "sharePct": 65.27,
-        "currentContribution": 1153800,
+        "count": 5427,
+        "sharePct": 65.13,
+        "currentContribution": 1145400,
         "multiplierBreakdown": {
-          "1": 5197,
+          "1": 5171,
           "2": 234,
-          "4": 26
+          "4": 22
         },
         "actualPointsBreakdown": {
-          "200": 5197,
+          "200": 5171,
           "400": 234,
-          "800": 26
+          "800": 22
         }
       }
     ]
   },
   "closedInWave11": {
-    "uniqueIssues": 59023,
-    "closedTotalPoints": 11593000,
-    "scoredPoints": 11593000,
+    "uniqueIssues": 58975,
+    "closedTotalPoints": 11583400,
+    "scoredPoints": 11583400,
     "remainingClosedPoints": 0
   },
-  "maxTotalPoints": 13113650,
-  "scoredPoints": 11593000,
-  "remainingPoints": 1520650,
+  "maxTotalPoints": 13096950,
+  "scoredPoints": 11583400,
+  "remainingPoints": 1513550,
   "unawardedOnClosedPoints": 0,
   "newIssuesSinceLastRun": {
-    "newSinceLastRun": 0,
-    "prevOpenCount": 8363,
-    "currentOpenCount": 8361,
-    "newIssuesSample": []
+    "newSinceLastRun": 35,
+    "prevOpenCount": 8303,
+    "currentOpenCount": 8333,
+    "newIssuesSample": [
+      {
+        "number": 565,
+        "title": "test(e2e): Add 1,000+ Concurrent User Load Suite (k6), Multi-Wallet Playwright Matrix, and DR Restore Drill",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/565",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:53.000Z"
+      },
+      {
+        "number": 564,
+        "title": "feat(cross-chain): Design Cross-Chain Collateral & Canonical Debt Messaging Bridge (Wormhole / Hyperlane OSS)",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/564",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:50.000Z"
+      },
+      {
+        "number": 563,
+        "title": "feat(solana): Build Solana ChainAdapter, Compute-Unit / Priority-Fee Estimator, and Transaction Simulator",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/563",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:47.000Z"
+      },
+      {
+        "number": 562,
+        "title": "feat(solana): Implement Solana Lending Pool, PDA Collateral Vault, and Flash-Loan Program in Rust (Anchor)",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/562",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:45.000Z"
+      },
+      {
+        "number": 561,
+        "title": "feat(infra): Add Multi-Chain Community RPC Failover Pool, Circuit Breakers, and Cursor Block/Ledger Indexer",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/561",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:42.000Z"
+      },
+      {
+        "number": 560,
+        "title": "feat(evm): Build viem EVM ChainAdapter, Permit2 Repayment Flow, and Multi-Chain Event Indexer",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/560",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:38.000Z"
+      },
+      {
+        "number": 559,
+        "title": "feat(evm): Add EVM Governance Timelock, Multisig Controls, Foundry Invariant/Fuzz Suite, and Slither CI Workflow",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/559",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:35.000Z"
+      },
+      {
+        "number": 558,
+        "title": "feat(evm): Implement EVM Lending, Collateral Vault, and Flash-Loan Contracts in Solidity (Foundry)",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/558",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:33.000Z"
+      },
+      {
+        "number": 557,
+        "title": "feat(oracle): Expand Collateral Price Oracle Keeper to Multi-Chain Assets (ETH, WBTC, SOL, USDC, XLM) via Pyth Hermes",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/557",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:30.000Z"
+      },
+      {
+        "number": 556,
+        "title": "refactor(architecture): Introduce Chain-Agnostic ChainAdapter Interface Across Loans, Pools, and Verification",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/556",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:27.000Z"
+      },
+      {
+        "number": 555,
+        "title": "feat(wallet): Integrate Phantom, Solflare, and Solana Wallet Standard with Ed25519 SIWS-Solana Auth",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/555",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:24.000Z"
+      },
+      {
+        "number": 554,
+        "title": "feat(wallet): Integrate MetaMask and EVM Wallets via EIP-6963, wagmi v2, viem, and SIWE (EIP-4361)",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/554",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:20.000Z"
+      },
+      {
+        "number": 553,
+        "title": "feat(auth): Extend Database Identity & JWT Session Model for Multi-Chain Wallet Linking",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/553",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:17.000Z"
+      },
+      {
+        "number": 552,
+        "title": "feat(ui): Build Unified Chain Selector & Multi-Network Balance Switcher Shell in Header & Auth",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/552",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:14.000Z"
+      },
+      {
+        "number": 551,
+        "title": "feat(ui): Upgrade Transaction Simulation Preview, Health Factor Simulator, and Real-Time Finality Tracking",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/551",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:12.000Z"
+      },
+      {
+        "number": 550,
+        "title": "feat(ui): Add Consistent Loading Skeletons, Route Error Boundaries, and Retryable Empty States",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/550",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:09.000Z"
+      },
+      {
+        "number": 549,
+        "title": "fix(ui): Resolve React set-state-in-effect Warnings, ESLint Unused Vars, and WCAG Keyboard Focus Gaps",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/549",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:06.000Z"
+      },
+      {
+        "number": 548,
+        "title": "fix(ui): Fix Mobile Responsive Table Overflow and Navigation Ergonomics Across Dashboards",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/548",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:03.000Z"
+      },
+      {
+        "number": 547,
+        "title": "feat(ui): Add Server-Backed Search, Multi-Criteria Filtering, and Pagination Controls to Marketplace & Admin Tables",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/547",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:26:00.000Z"
+      },
+      {
+        "number": 546,
+        "title": "fix(wallet): Remove Leftover Freighter Identifiers and Complete Clean Native Varial Connector Migration",
+        "repo": "thisisouvik/trustlend-stellar",
+        "url": "https://github.com/thisisouvik/trustlend-stellar/issues/546",
+        "complexity": "large",
+        "points": 200,
+        "pointsMultiplier": 1,
+        "totalPoints": 200,
+        "createdAt": "2026-12-05T11:25:57.000Z"
+      }
+    ]
   },
   "topContributors": [
     {
@@ -1356,43 +1577,6 @@
       "pointsAtRisk": 12600
     },
     {
-      "contributor": "gboigwe",
-      "profileUrl": "https://github.com/gboigwe",
-      "pointsEarned": 12500,
-      "issuesClosed": 64,
-      "avgPointsPerIssue": 195.3,
-      "reposCount": 16,
-      "reposContributedTo": [
-        "JSE-ORG/trust-link-backend",
-        "Neurowealth/Backend",
-        "Novatip/novatip-web",
-        "Soroban-escrow/escrow-contracts",
-        "StellaBridge/Bridge-Watch",
-        "StreamFi-x/streamfi-frontend",
-        "StreamGive/streamgive-contracts",
-        "Vellar-Wallet/vellar-dapp",
-        "accesslayerorg/accesslayer-server",
-        "cocor-tech/moistello-frontend",
-        "milepost-labs/milepost",
-        "mind-vault-1/mindvault_mobile",
-        "privexlabs/BrandBlitz",
-        "soroban-testkit/testkit-blockchain",
-        "stellarmarket-labs/stellar-market",
-        "zkpayroll/zk-payroll-sdk"
-      ],
-      "complexityBreakdown": {
-        "large": 61,
-        "small": 3
-      },
-      "firstClosedAt": "2026-11-21T09:37:54.000Z",
-      "lastClosedAt": "2026-11-24T20:40:14.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 64,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 12500
-    },
-    {
       "contributor": "blesship",
       "profileUrl": "https://github.com/blesship",
       "pointsEarned": 12400,
@@ -2106,6 +2290,42 @@
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 11800
+    },
+    {
+      "contributor": "gboigwe",
+      "profileUrl": "https://github.com/gboigwe",
+      "pointsEarned": 11700,
+      "issuesClosed": 60,
+      "avgPointsPerIssue": 195.0,
+      "reposCount": 15,
+      "reposContributedTo": [
+        "JSE-ORG/trust-link-backend",
+        "Neurowealth/Backend",
+        "Novatip/novatip-web",
+        "Soroban-escrow/escrow-contracts",
+        "StellaBridge/Bridge-Watch",
+        "StreamGive/streamgive-contracts",
+        "Vellar-Wallet/vellar-dapp",
+        "accesslayerorg/accesslayer-server",
+        "cocor-tech/moistello-frontend",
+        "milepost-labs/milepost",
+        "mind-vault-1/mindvault_mobile",
+        "privexlabs/BrandBlitz",
+        "soroban-testkit/testkit-blockchain",
+        "stellarmarket-labs/stellar-market",
+        "zkpayroll/zk-payroll-sdk"
+      ],
+      "complexityBreakdown": {
+        "large": 57,
+        "small": 3
+      },
+      "firstClosedAt": "2026-11-21T09:37:54.000Z",
+      "lastClosedAt": "2026-11-24T20:40:14.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 60,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 11700
     },
     {
       "contributor": "CemAyyildiz",
@@ -2861,6 +3081,41 @@
       "flagsLow": 1,
       "prsUnchecked": 0,
       "pointsAtRisk": 11000
+    },
+    {
+      "contributor": "zisannuhu-stack",
+      "profileUrl": "https://github.com/zisannuhu-stack",
+      "pointsEarned": 11200,
+      "issuesClosed": 56,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 15,
+      "reposContributedTo": [
+        "Agri-fund/agri-fi",
+        "ComplyRail/complyrail-contracts",
+        "EziAgric/EziAgric",
+        "Haroldwonder/AnchorKit",
+        "SoroTags/SoroTags",
+        "SorobanLard/SLFrontend",
+        "SorobanTags/STfrontend",
+        "StellarGrapher/StellarGrapher",
+        "Trellis-Ecosystem/trellis",
+        "WHEELBACK/COMEBACKHERE",
+        "ethos-protocol/ethos-contracts-backend",
+        "kellymusk/Aframp-backend",
+        "mux-labs/mux-contracts",
+        "soroban-forge-labs/soroban-lens",
+        "stellar-compliance-kit/compliance-adapters"
+      ],
+      "complexityBreakdown": {
+        "large": 56
+      },
+      "firstClosedAt": "2026-11-21T08:25:48.000Z",
+      "lastClosedAt": "2026-11-30T11:18:29.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 56,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 11200
     },
     {
       "contributor": "Caneryy",
@@ -3701,40 +3956,6 @@
       },
       "firstClosedAt": "2026-11-21T15:27:07.000Z",
       "lastClosedAt": "2026-11-30T08:30:40.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 53,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 10600
-    },
-    {
-      "contributor": "zisannuhu-stack",
-      "profileUrl": "https://github.com/zisannuhu-stack",
-      "pointsEarned": 10600,
-      "issuesClosed": 53,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 14,
-      "reposContributedTo": [
-        "ComplyRail/complyrail-contracts",
-        "EziAgric/EziAgric",
-        "Haroldwonder/AnchorKit",
-        "SoroTags/SoroTags",
-        "SorobanLard/SLFrontend",
-        "SorobanTags/STfrontend",
-        "StellarGrapher/StellarGrapher",
-        "Trellis-Ecosystem/trellis",
-        "WHEELBACK/COMEBACKHERE",
-        "ethos-protocol/ethos-contracts-backend",
-        "kellymusk/Aframp-backend",
-        "mux-labs/mux-contracts",
-        "soroban-forge-labs/soroban-lens",
-        "stellar-compliance-kit/compliance-adapters"
-      ],
-      "complexityBreakdown": {
-        "large": 53
-      },
-      "firstClosedAt": "2026-11-22T13:08:58.000Z",
-      "lastClosedAt": "2026-11-30T11:18:29.000Z",
       "flagsHigh": 0,
       "flagsMedium": 53,
       "flagsLow": 0,
@@ -4834,6 +5055,40 @@
       "pointsAtRisk": 10200
     },
     {
+      "contributor": "devdianax",
+      "profileUrl": "https://github.com/devdianax",
+      "pointsEarned": 10200,
+      "issuesClosed": 51,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 14,
+      "reposContributedTo": [
+        "Agri-fund/agri-fi",
+        "Epta-Node/Linkora-social",
+        "INVERSEARENA/inversearena-frontend",
+        "Iris-IV/ProofOfHeart-stellar",
+        "JSE-ORG/trust-link-backend",
+        "Lumeeena/lumina-contracts",
+        "Novatip/novatip-contracts",
+        "RetinaX-Org/RetinaX",
+        "SoroStream/sorostream-contracts",
+        "StellarPOS-App/contracts",
+        "accesslayerorg/accesslayer-server",
+        "chunks-labz/predinex-stellar",
+        "parkerwinner/Gpay-Remit",
+        "use-assay/Assay"
+      ],
+      "complexityBreakdown": {
+        "large": 51
+      },
+      "firstClosedAt": "2026-11-21T08:28:49.000Z",
+      "lastClosedAt": "2026-11-25T06:40:59.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 51,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 10200
+    },
+    {
       "contributor": "ikenna212",
       "profileUrl": "https://github.com/ikenna212",
       "pointsEarned": 10200,
@@ -5622,39 +5877,6 @@
       "pointsAtRisk": 9800
     },
     {
-      "contributor": "devdianax",
-      "profileUrl": "https://github.com/devdianax",
-      "pointsEarned": 9800,
-      "issuesClosed": 49,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 13,
-      "reposContributedTo": [
-        "Epta-Node/Linkora-social",
-        "INVERSEARENA/inversearena-frontend",
-        "Iris-IV/ProofOfHeart-stellar",
-        "JSE-ORG/trust-link-backend",
-        "Lumeeena/lumina-contracts",
-        "Novatip/novatip-contracts",
-        "RetinaX-Org/RetinaX",
-        "SoroStream/sorostream-contracts",
-        "StellarPOS-App/contracts",
-        "accesslayerorg/accesslayer-server",
-        "chunks-labz/predinex-stellar",
-        "parkerwinner/Gpay-Remit",
-        "use-assay/Assay"
-      ],
-      "complexityBreakdown": {
-        "large": 49
-      },
-      "firstClosedAt": "2026-11-21T12:13:26.000Z",
-      "lastClosedAt": "2026-11-25T06:40:59.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 49,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 9800
-    },
-    {
       "contributor": "devoclan",
       "profileUrl": "https://github.com/devoclan",
       "pointsEarned": 9800,
@@ -5681,40 +5903,6 @@
       },
       "firstClosedAt": "2026-11-23T08:42:54.000Z",
       "lastClosedAt": "2026-11-29T14:43:36.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 49,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 9800
-    },
-    {
-      "contributor": "k-deejah",
-      "profileUrl": "https://github.com/k-deejah",
-      "pointsEarned": 9800,
-      "issuesClosed": 49,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 14,
-      "reposContributedTo": [
-        "Agora-Events/agora",
-        "Arbitra-Lab/Arbitra",
-        "AudioBitsStellar/AudioBlocks_For_Artist",
-        "Novatip/novatip-web",
-        "Obiajulu-gif/vaultquest-archive",
-        "Rejira-Technologies/predictx-web",
-        "Savitura/Savitools",
-        "Savitura/crowdpay",
-        "ShippedLabs/soroban-upgrade-safeguard",
-        "StormSale/StormSale",
-        "StreamFi-x/streamfi-frontend",
-        "TrusTrove/TrusTrove-app",
-        "stellar-optics/stellar-prism",
-        "sublime247/mobile-money"
-      ],
-      "complexityBreakdown": {
-        "large": 49
-      },
-      "firstClosedAt": "2026-11-23T16:27:19.000Z",
-      "lastClosedAt": "2026-11-29T07:55:41.000Z",
       "flagsHigh": 0,
       "flagsMedium": 49,
       "flagsLow": 0,
@@ -6687,38 +6875,6 @@
       "pointsAtRisk": 8800
     },
     {
-      "contributor": "Abdulwasiu45",
-      "profileUrl": "https://github.com/Abdulwasiu45",
-      "pointsEarned": 9400,
-      "issuesClosed": 47,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 12,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "AudioBitsStellar/AudioBlocks_For_Artist",
-        "Neurowealth/Backend",
-        "Rejira-Technologies/predictx-web",
-        "Savitura/Savitools",
-        "ShippedLabs/soroban-upgrade-safeguard",
-        "StreamFi-x/streamfi-frontend",
-        "StreamGive/streamgive-backend",
-        "TrusTrove/TrusTrove-app",
-        "stellar-alerts-labs/stellar-alerts",
-        "stellar-optics/stellar-prism",
-        "sublime247/mobile-money"
-      ],
-      "complexityBreakdown": {
-        "large": 47
-      },
-      "firstClosedAt": "2026-11-23T06:36:32.000Z",
-      "lastClosedAt": "2026-11-29T07:52:10.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 47,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 9400
-    },
-    {
       "contributor": "elfelf2",
       "profileUrl": "https://github.com/elfelf2",
       "pointsEarned": 9400,
@@ -7073,38 +7229,6 @@
       "pointsAtRisk": 9200
     },
     {
-      "contributor": "Mutech939",
-      "profileUrl": "https://github.com/Mutech939",
-      "pointsEarned": 9200,
-      "issuesClosed": 46,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 12,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "AudioBitsStellar/AudioBlocks_For_Artist",
-        "JSE-ORG/trust-link-contract",
-        "Neurowealth/NeuroWealth-Frontend",
-        "Obiajulu-gif/vaultquest-archive",
-        "ShippedLabs/soroban-upgrade-safeguard",
-        "StreamFi-x/streamfi-frontend",
-        "StreamGive/streamgive-backend",
-        "TrusTrove/TrusTrove-app",
-        "stellar-alerts-labs/stellar-alerts",
-        "stellar-optics/stellar-prism",
-        "sublime247/mobile-money"
-      ],
-      "complexityBreakdown": {
-        "large": 46
-      },
-      "firstClosedAt": "2026-11-23T11:43:50.000Z",
-      "lastClosedAt": "2026-11-27T17:22:09.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 46,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 9200
-    },
-    {
       "contributor": "Onomah1010",
       "profileUrl": "https://github.com/Onomah1010",
       "pointsEarned": 9200,
@@ -7293,6 +7417,39 @@
       },
       "firstClosedAt": "2026-11-21T10:14:20.000Z",
       "lastClosedAt": "2026-11-29T14:58:32.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 45,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 9000
+    },
+    {
+      "contributor": "k-deejah",
+      "profileUrl": "https://github.com/k-deejah",
+      "pointsEarned": 9000,
+      "issuesClosed": 45,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 13,
+      "reposContributedTo": [
+        "Agora-Events/agora",
+        "Arbitra-Lab/Arbitra",
+        "AudioBitsStellar/AudioBlocks_For_Artist",
+        "Novatip/novatip-web",
+        "Obiajulu-gif/vaultquest-archive",
+        "Rejira-Technologies/predictx-web",
+        "Savitura/Savitools",
+        "Savitura/crowdpay",
+        "ShippedLabs/soroban-upgrade-safeguard",
+        "StormSale/StormSale",
+        "TrusTrove/TrusTrove-app",
+        "stellar-optics/stellar-prism",
+        "sublime247/mobile-money"
+      ],
+      "complexityBreakdown": {
+        "large": 45
+      },
+      "firstClosedAt": "2026-11-23T16:27:19.000Z",
+      "lastClosedAt": "2026-11-29T07:55:41.000Z",
       "flagsHigh": 0,
       "flagsMedium": 45,
       "flagsLow": 0,
@@ -8332,6 +8489,37 @@
       "pointsAtRisk": 8800
     },
     {
+      "contributor": "Abdulwasiu45",
+      "profileUrl": "https://github.com/Abdulwasiu45",
+      "pointsEarned": 8600,
+      "issuesClosed": 43,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 11,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "AudioBitsStellar/AudioBlocks_For_Artist",
+        "Neurowealth/Backend",
+        "Rejira-Technologies/predictx-web",
+        "Savitura/Savitools",
+        "ShippedLabs/soroban-upgrade-safeguard",
+        "StreamGive/streamgive-backend",
+        "TrusTrove/TrusTrove-app",
+        "stellar-alerts-labs/stellar-alerts",
+        "stellar-optics/stellar-prism",
+        "sublime247/mobile-money"
+      ],
+      "complexityBreakdown": {
+        "large": 43
+      },
+      "firstClosedAt": "2026-11-23T06:36:32.000Z",
+      "lastClosedAt": "2026-11-29T07:52:10.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 43,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 8600
+    },
+    {
       "contributor": "cryptBeckley",
       "profileUrl": "https://github.com/cryptBeckley",
       "pointsEarned": 8600,
@@ -8419,6 +8607,37 @@
       },
       "firstClosedAt": "2026-11-22T12:39:03.000Z",
       "lastClosedAt": "2026-11-29T14:44:42.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 43,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 8600
+    },
+    {
+      "contributor": "Mutech939",
+      "profileUrl": "https://github.com/Mutech939",
+      "pointsEarned": 8600,
+      "issuesClosed": 43,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 11,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "AudioBitsStellar/AudioBlocks_For_Artist",
+        "JSE-ORG/trust-link-contract",
+        "Neurowealth/NeuroWealth-Frontend",
+        "Obiajulu-gif/vaultquest-archive",
+        "ShippedLabs/soroban-upgrade-safeguard",
+        "StreamGive/streamgive-backend",
+        "TrusTrove/TrusTrove-app",
+        "stellar-alerts-labs/stellar-alerts",
+        "stellar-optics/stellar-prism",
+        "sublime247/mobile-money"
+      ],
+      "complexityBreakdown": {
+        "large": 43
+      },
+      "firstClosedAt": "2026-11-23T11:43:50.000Z",
+      "lastClosedAt": "2026-11-27T17:22:09.000Z",
       "flagsHigh": 0,
       "flagsMedium": 43,
       "flagsLow": 0,
@@ -12487,6 +12706,35 @@
       "pointsAtRisk": 7200
     },
     {
+      "contributor": "Omoboi-dev",
+      "profileUrl": "https://github.com/Omoboi-dev",
+      "pointsEarned": 7200,
+      "issuesClosed": 36,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 9,
+      "reposContributedTo": [
+        "AstronLabs/remitMortage",
+        "Betta-Pay/BettaPay-Contract",
+        "Lumeeena/lumina-frontend",
+        "Novatip/novatip-contracts",
+        "Orbit-xyz/Orbit",
+        "RetinaX-Org/RetinaX",
+        "Smartdevs17/agenticpay",
+        "ThinkLikeAFounder/pulsartrack",
+        "milepost-labs/milepost"
+      ],
+      "complexityBreakdown": {
+        "large": 36
+      },
+      "firstClosedAt": "2026-11-21T08:27:31.000Z",
+      "lastClosedAt": "2026-11-23T10:38:58.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 36,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 7200
+    },
+    {
       "contributor": "opepraise",
       "profileUrl": "https://github.com/opepraise",
       "pointsEarned": 7200,
@@ -13466,37 +13714,6 @@
       "pointsAtRisk": 7000
     },
     {
-      "contributor": "pre-cious-Igwealor",
-      "profileUrl": "https://github.com/pre-cious-Igwealor",
-      "pointsEarned": 7000,
-      "issuesClosed": 35,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 11,
-      "reposContributedTo": [
-        "Dev-AdeTutu/Stellar-Solar-Grid",
-        "El-Chapo-Npm/Soroban-Identity",
-        "Sorokit/core",
-        "StellarState/SS-frontend",
-        "StreamFi-x/streamfi-frontend",
-        "TevaLabs/Xelma-Backend",
-        "Vellar-Wallet/vellar-dapp",
-        "Yormee-103/PayLoop",
-        "nextellarlabs/nextellar-docs",
-        "soroban-tooling/soroban-keeper-network",
-        "sublime247/mobile-money"
-      ],
-      "complexityBreakdown": {
-        "large": 35
-      },
-      "firstClosedAt": "2026-11-22T08:48:44.000Z",
-      "lastClosedAt": "2026-11-27T02:48:04.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 35,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 7000
-    },
-    {
       "contributor": "sheriffuhud",
       "profileUrl": "https://github.com/sheriffuhud",
       "pointsEarned": 7000,
@@ -13577,35 +13794,6 @@
       },
       "firstClosedAt": "2026-11-21T15:54:05.000Z",
       "lastClosedAt": "2026-11-25T12:57:43.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 35,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 7000
-    },
-    {
-      "contributor": "Y33t-dev",
-      "profileUrl": "https://github.com/Y33t-dev",
-      "pointsEarned": 7000,
-      "issuesClosed": 35,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 9,
-      "reposContributedTo": [
-        "0xLizTech/stellarforge",
-        "EF-CHAIN/SendAm",
-        "Kaycee276/Chesster",
-        "LumenRoute/lumenbazaar-contracts",
-        "Stanley471/FantasyXI",
-        "StreamFi-x/streamfi-frontend",
-        "emdevelopa/Stellar_Payment_API",
-        "ezedike-evan/stellar-intel",
-        "nextellarlabs/nextellar"
-      ],
-      "complexityBreakdown": {
-        "large": 35
-      },
-      "firstClosedAt": "2026-11-22T13:48:54.000Z",
-      "lastClosedAt": "2026-11-26T15:08:14.000Z",
       "flagsHigh": 0,
       "flagsMedium": 35,
       "flagsLow": 0,
@@ -13807,36 +13995,6 @@
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 6800
-    },
-    {
-      "contributor": "arandomogg",
-      "profileUrl": "https://github.com/arandomogg",
-      "pointsEarned": 6700,
-      "issuesClosed": 34,
-      "avgPointsPerIssue": 197.1,
-      "reposCount": 9,
-      "reposContributedTo": [
-        "0xLizTech/stellarforge",
-        "EF-CHAIN/SendAm",
-        "Kaycee276/Chesster",
-        "LumenRoute/lumenbazaar-contracts",
-        "Stanley471/FantasyXI",
-        "StreamFi-x/streamfi-frontend",
-        "emdevelopa/Stellar_Payment_API",
-        "ezedike-evan/stellar-intel",
-        "vjuliaife/TariffShield"
-      ],
-      "complexityBreakdown": {
-        "large": 33,
-        "small": 1
-      },
-      "firstClosedAt": "2026-11-22T15:32:59.000Z",
-      "lastClosedAt": "2026-11-26T16:41:15.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 34,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 6700
     },
     {
       "contributor": "cyfer-codes",
@@ -14252,34 +14410,6 @@
       "pointsAtRisk": 6400
     },
     {
-      "contributor": "Andreschuks101",
-      "profileUrl": "https://github.com/Andreschuks101",
-      "pointsEarned": 6400,
-      "issuesClosed": 32,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 8,
-      "reposContributedTo": [
-        "0xLizTech/stellarforge",
-        "EF-CHAIN/SendAm",
-        "LumenRoute/lumenbazaar-contracts",
-        "Stanley471/FantasyXI",
-        "StreamFi-x/streamfi-frontend",
-        "emdevelopa/Stellar_Payment_API",
-        "promisszn/soroban-amm",
-        "vjuliaife/TariffShield"
-      ],
-      "complexityBreakdown": {
-        "large": 32
-      },
-      "firstClosedAt": "2026-11-22T10:13:01.000Z",
-      "lastClosedAt": "2026-11-24T13:38:24.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 32,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 6400
-    },
-    {
       "contributor": "anumukul",
       "profileUrl": "https://github.com/anumukul",
       "pointsEarned": 6400,
@@ -14613,34 +14743,6 @@
       },
       "firstClosedAt": "2026-11-21T12:39:42.000Z",
       "lastClosedAt": "2026-11-27T01:59:28.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 32,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 6400
-    },
-    {
-      "contributor": "Elizabethxxx",
-      "profileUrl": "https://github.com/Elizabethxxx",
-      "pointsEarned": 6400,
-      "issuesClosed": 32,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 8,
-      "reposContributedTo": [
-        "EF-CHAIN/SendAm",
-        "Kaycee276/Chesster",
-        "LumenRoute/lumenbazaar-contracts",
-        "StreamFi-x/streamfi-frontend",
-        "emdevelopa/Stellar_Payment_API",
-        "nextellarlabs/nextellar",
-        "promisszn/soroban-amm",
-        "soroban-tooling/soroban-keeper-network"
-      ],
-      "complexityBreakdown": {
-        "large": 32
-      },
-      "firstClosedAt": "2026-11-22T15:22:13.000Z",
-      "lastClosedAt": "2026-11-25T07:49:02.000Z",
       "flagsHigh": 0,
       "flagsMedium": 32,
       "flagsLow": 0,
@@ -15381,34 +15483,6 @@
       },
       "firstClosedAt": "2026-11-24T16:14:16.000Z",
       "lastClosedAt": "2026-11-26T13:06:26.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 32,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 6400
-    },
-    {
-      "contributor": "Omoboi-dev",
-      "profileUrl": "https://github.com/Omoboi-dev",
-      "pointsEarned": 6400,
-      "issuesClosed": 32,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 8,
-      "reposContributedTo": [
-        "Betta-Pay/BettaPay-Contract",
-        "Lumeeena/lumina-frontend",
-        "Novatip/novatip-contracts",
-        "Orbit-xyz/Orbit",
-        "RetinaX-Org/RetinaX",
-        "Smartdevs17/agenticpay",
-        "ThinkLikeAFounder/pulsartrack",
-        "milepost-labs/milepost"
-      ],
-      "complexityBreakdown": {
-        "large": 32
-      },
-      "firstClosedAt": "2026-11-21T08:47:12.000Z",
-      "lastClosedAt": "2026-11-23T10:38:58.000Z",
       "flagsHigh": 0,
       "flagsMedium": 32,
       "flagsLow": 0,
@@ -16567,6 +16641,36 @@
       "pointsAtRisk": 6200
     },
     {
+      "contributor": "pre-cious-Igwealor",
+      "profileUrl": "https://github.com/pre-cious-Igwealor",
+      "pointsEarned": 6200,
+      "issuesClosed": 31,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 10,
+      "reposContributedTo": [
+        "Dev-AdeTutu/Stellar-Solar-Grid",
+        "El-Chapo-Npm/Soroban-Identity",
+        "Sorokit/core",
+        "StellarState/SS-frontend",
+        "TevaLabs/Xelma-Backend",
+        "Vellar-Wallet/vellar-dapp",
+        "Yormee-103/PayLoop",
+        "nextellarlabs/nextellar-docs",
+        "soroban-tooling/soroban-keeper-network",
+        "sublime247/mobile-money"
+      ],
+      "complexityBreakdown": {
+        "large": 31
+      },
+      "firstClosedAt": "2026-11-22T08:48:44.000Z",
+      "lastClosedAt": "2026-11-27T02:48:04.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 31,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 6200
+    },
+    {
       "contributor": "precious-akpan",
       "profileUrl": "https://github.com/precious-akpan",
       "pointsEarned": 6200,
@@ -16701,6 +16805,34 @@
       },
       "firstClosedAt": "2026-11-21T12:05:16.000Z",
       "lastClosedAt": "2026-11-28T06:07:08.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 31,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 6200
+    },
+    {
+      "contributor": "Y33t-dev",
+      "profileUrl": "https://github.com/Y33t-dev",
+      "pointsEarned": 6200,
+      "issuesClosed": 31,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 8,
+      "reposContributedTo": [
+        "0xLizTech/stellarforge",
+        "EF-CHAIN/SendAm",
+        "Kaycee276/Chesster",
+        "LumenRoute/lumenbazaar-contracts",
+        "Stanley471/FantasyXI",
+        "emdevelopa/Stellar_Payment_API",
+        "ezedike-evan/stellar-intel",
+        "nextellarlabs/nextellar"
+      ],
+      "complexityBreakdown": {
+        "large": 31
+      },
+      "firstClosedAt": "2026-11-22T13:48:54.000Z",
+      "lastClosedAt": "2026-11-26T15:08:14.000Z",
       "flagsHigh": 0,
       "flagsMedium": 31,
       "flagsLow": 0,
@@ -16882,34 +17014,6 @@
       "pointsAtRisk": 6000
     },
     {
-      "contributor": "noevidence1017",
-      "profileUrl": "https://github.com/noevidence1017",
-      "pointsEarned": 6000,
-      "issuesClosed": 30,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 8,
-      "reposContributedTo": [
-        "0xLizTech/stellarforge",
-        "EF-CHAIN/SendAm",
-        "Kaycee276/Chesster",
-        "LumenRoute/lumenbazaar-contracts",
-        "Stanley471/FantasyXI",
-        "StreamFi-x/streamfi-frontend",
-        "ezedike-evan/stellar-intel",
-        "vjuliaife/TariffShield"
-      ],
-      "complexityBreakdown": {
-        "large": 30
-      },
-      "firstClosedAt": "2026-11-22T10:15:15.000Z",
-      "lastClosedAt": "2026-11-25T14:41:00.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 30,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 6000
-    },
-    {
       "contributor": "Oluwa-Laughter",
       "profileUrl": "https://github.com/Oluwa-Laughter",
       "pointsEarned": 6000,
@@ -16967,6 +17071,35 @@
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 6000
+    },
+    {
+      "contributor": "arandomogg",
+      "profileUrl": "https://github.com/arandomogg",
+      "pointsEarned": 5900,
+      "issuesClosed": 30,
+      "avgPointsPerIssue": 196.7,
+      "reposCount": 8,
+      "reposContributedTo": [
+        "0xLizTech/stellarforge",
+        "EF-CHAIN/SendAm",
+        "Kaycee276/Chesster",
+        "LumenRoute/lumenbazaar-contracts",
+        "Stanley471/FantasyXI",
+        "emdevelopa/Stellar_Payment_API",
+        "ezedike-evan/stellar-intel",
+        "vjuliaife/TariffShield"
+      ],
+      "complexityBreakdown": {
+        "large": 29,
+        "small": 1
+      },
+      "firstClosedAt": "2026-11-22T15:32:59.000Z",
+      "lastClosedAt": "2026-11-26T16:41:15.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 30,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 5900
     },
     {
       "contributor": "dimka90",
@@ -17425,6 +17558,34 @@
       "pointsAtRisk": 5800
     },
     {
+      "contributor": "whiteghost0001",
+      "profileUrl": "https://github.com/whiteghost0001",
+      "pointsEarned": 5800,
+      "issuesClosed": 29,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 8,
+      "reposContributedTo": [
+        "Agri-fund/agri-fi",
+        "BrainTease/Brain-Storm",
+        "Core-Foundry/Notify-Chain",
+        "Fund-My-Cause/Fund-My-Cause",
+        "SoroWill/sorowill-app",
+        "Stellar-Hive/stellar-stream-hive-api",
+        "WHEELBACK/COMEBACKHERE-contracts",
+        "joromi1/splitvault-contracts"
+      ],
+      "complexityBreakdown": {
+        "large": 29
+      },
+      "firstClosedAt": "2026-11-21T08:29:23.000Z",
+      "lastClosedAt": "2026-11-26T04:11:53.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 29,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 5800
+    },
+    {
       "contributor": "Zarmaijemimah",
       "profileUrl": "https://github.com/Zarmaijemimah",
       "pointsEarned": 5800,
@@ -17725,33 +17886,6 @@
       "pointsAtRisk": 5600
     },
     {
-      "contributor": "Adeolu01",
-      "profileUrl": "https://github.com/Adeolu01",
-      "pointsEarned": 5600,
-      "issuesClosed": 28,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "0xLizTech/stellarforge",
-        "EF-CHAIN/SendAm",
-        "LumenRoute/lumenbazaar-contracts",
-        "StreamFi-x/streamfi-frontend",
-        "emdevelopa/Stellar_Payment_API",
-        "promisszn/soroban-amm",
-        "soroban-tooling/soroban-keeper-network"
-      ],
-      "complexityBreakdown": {
-        "large": 28
-      },
-      "firstClosedAt": "2026-11-22T10:14:58.000Z",
-      "lastClosedAt": "2026-11-24T19:09:59.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 28,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 5600
-    },
-    {
       "contributor": "adetomiwa21",
       "profileUrl": "https://github.com/adetomiwa21",
       "pointsEarned": 5600,
@@ -17826,6 +17960,33 @@
       },
       "firstClosedAt": "2026-11-21T12:08:43.000Z",
       "lastClosedAt": "2026-11-29T21:00:22.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 28,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 5600
+    },
+    {
+      "contributor": "Andreschuks101",
+      "profileUrl": "https://github.com/Andreschuks101",
+      "pointsEarned": 5600,
+      "issuesClosed": 28,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 7,
+      "reposContributedTo": [
+        "0xLizTech/stellarforge",
+        "EF-CHAIN/SendAm",
+        "LumenRoute/lumenbazaar-contracts",
+        "Stanley471/FantasyXI",
+        "emdevelopa/Stellar_Payment_API",
+        "promisszn/soroban-amm",
+        "vjuliaife/TariffShield"
+      ],
+      "complexityBreakdown": {
+        "large": 28
+      },
+      "firstClosedAt": "2026-11-22T10:13:01.000Z",
+      "lastClosedAt": "2026-11-24T13:38:24.000Z",
       "flagsHigh": 0,
       "flagsMedium": 28,
       "flagsLow": 0,
@@ -18468,6 +18629,33 @@
       "pointsAtRisk": 5600
     },
     {
+      "contributor": "Elizabethxxx",
+      "profileUrl": "https://github.com/Elizabethxxx",
+      "pointsEarned": 5600,
+      "issuesClosed": 28,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 7,
+      "reposContributedTo": [
+        "EF-CHAIN/SendAm",
+        "Kaycee276/Chesster",
+        "LumenRoute/lumenbazaar-contracts",
+        "emdevelopa/Stellar_Payment_API",
+        "nextellarlabs/nextellar",
+        "promisszn/soroban-amm",
+        "soroban-tooling/soroban-keeper-network"
+      ],
+      "complexityBreakdown": {
+        "large": 28
+      },
+      "firstClosedAt": "2026-11-22T15:22:13.000Z",
+      "lastClosedAt": "2026-11-25T07:49:02.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 28,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 5600
+    },
+    {
       "contributor": "emdy9008",
       "profileUrl": "https://github.com/emdy9008",
       "pointsEarned": 5600,
@@ -18868,33 +19056,6 @@
       },
       "firstClosedAt": "2026-11-21T14:46:54.000Z",
       "lastClosedAt": "2026-11-25T17:15:28.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 28,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 5600
-    },
-    {
-      "contributor": "Jess52487",
-      "profileUrl": "https://github.com/Jess52487",
-      "pointsEarned": 5600,
-      "issuesClosed": 28,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "Invoice-Liquidity-Network/ILN-Smart-Contract",
-        "Obiajulu-gif/Prompt-Hash-Stellar",
-        "OphirPay/OphirPay",
-        "RetinaX-Org/RetinaX",
-        "StreamFi-x/streamfi-frontend",
-        "use-assay/Assay",
-        "vatal-system/Decentralized-Freelance-Payment-Platform"
-      ],
-      "complexityBreakdown": {
-        "large": 28
-      },
-      "firstClosedAt": "2026-11-21T09:10:12.000Z",
-      "lastClosedAt": "2026-11-25T12:22:31.000Z",
       "flagsHigh": 0,
       "flagsMedium": 28,
       "flagsLow": 0,
@@ -19632,33 +19793,6 @@
       "pointsAtRisk": 5600
     },
     {
-      "contributor": "Olorunfemi20",
-      "profileUrl": "https://github.com/Olorunfemi20",
-      "pointsEarned": 5600,
-      "issuesClosed": 28,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "0xLizTech/stellarforge",
-        "EF-CHAIN/SendAm",
-        "Kaycee276/Chesster",
-        "LumenRoute/lumenbazaar-contracts",
-        "Stanley471/FantasyXI",
-        "StreamFi-x/streamfi-frontend",
-        "emdevelopa/Stellar_Payment_API"
-      ],
-      "complexityBreakdown": {
-        "large": 28
-      },
-      "firstClosedAt": "2026-11-22T15:21:53.000Z",
-      "lastClosedAt": "2026-11-25T10:03:39.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 28,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 5600
-    },
-    {
       "contributor": "onoja24cash-code",
       "profileUrl": "https://github.com/onoja24cash-code",
       "pointsEarned": 5600,
@@ -20355,33 +20489,6 @@
       "pointsAtRisk": 5600
     },
     {
-      "contributor": "whiteghost0001",
-      "profileUrl": "https://github.com/whiteghost0001",
-      "pointsEarned": 5600,
-      "issuesClosed": 28,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "BrainTease/Brain-Storm",
-        "Core-Foundry/Notify-Chain",
-        "Fund-My-Cause/Fund-My-Cause",
-        "SoroWill/sorowill-app",
-        "Stellar-Hive/stellar-stream-hive-api",
-        "WHEELBACK/COMEBACKHERE-contracts",
-        "joromi1/splitvault-contracts"
-      ],
-      "complexityBreakdown": {
-        "large": 28
-      },
-      "firstClosedAt": "2026-11-21T12:05:22.000Z",
-      "lastClosedAt": "2026-11-26T04:11:53.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 28,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 5600
-    },
-    {
       "contributor": "Williams-1604",
       "profileUrl": "https://github.com/Williams-1604",
       "pointsEarned": 5600,
@@ -20599,6 +20706,34 @@
       },
       "firstClosedAt": "2026-11-21T12:07:32.000Z",
       "lastClosedAt": "2026-11-25T14:07:02.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 27,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 5400
+    },
+    {
+      "contributor": "ajulaybeeb",
+      "profileUrl": "https://github.com/ajulaybeeb",
+      "pointsEarned": 5400,
+      "issuesClosed": 27,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 8,
+      "reposContributedTo": [
+        "AudioBitsStellar/AudioBlocks_For_Artist",
+        "Neziahtech/streampay",
+        "Savitura/crowdpay",
+        "TevaLabs/Xelma-Blockchain",
+        "accensa/accensa-app",
+        "posture-sec/airlock",
+        "safetrustcr/dApp-SafeTrust",
+        "sublime247/mobile-money"
+      ],
+      "complexityBreakdown": {
+        "large": 27
+      },
+      "firstClosedAt": "2026-11-21T08:28:34.000Z",
+      "lastClosedAt": "2026-11-30T21:33:49.000Z",
       "flagsHigh": 0,
       "flagsMedium": 27,
       "flagsLow": 0,
@@ -21785,34 +21920,6 @@
       "pointsAtRisk": 5300
     },
     {
-      "contributor": "strngecloud",
-      "profileUrl": "https://github.com/strngecloud",
-      "pointsEarned": 5300,
-      "issuesClosed": 28,
-      "avgPointsPerIssue": 189.3,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "Facil-Pay/facilpay-api",
-        "Sorokit/ui",
-        "StreamFi-x/streamfi-frontend",
-        "chioma-housing-protocol-I/chioma",
-        "nextellarlabs/nextellar",
-        "ussyalfaks/ahjoorxmr-frontend"
-      ],
-      "complexityBreakdown": {
-        "large": 25,
-        "small": 3
-      },
-      "firstClosedAt": "2026-11-21T11:13:46.000Z",
-      "lastClosedAt": "2026-11-25T06:15:04.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 28,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 5300
-    },
-    {
       "contributor": "Ose-we",
       "profileUrl": "https://github.com/Ose-we",
       "pointsEarned": 5250,
@@ -22252,6 +22359,33 @@
       "pointsAtRisk": 5200
     },
     {
+      "contributor": "noevidence1017",
+      "profileUrl": "https://github.com/noevidence1017",
+      "pointsEarned": 5200,
+      "issuesClosed": 26,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 7,
+      "reposContributedTo": [
+        "0xLizTech/stellarforge",
+        "EF-CHAIN/SendAm",
+        "Kaycee276/Chesster",
+        "LumenRoute/lumenbazaar-contracts",
+        "Stanley471/FantasyXI",
+        "ezedike-evan/stellar-intel",
+        "vjuliaife/TariffShield"
+      ],
+      "complexityBreakdown": {
+        "large": 26
+      },
+      "firstClosedAt": "2026-11-22T10:15:15.000Z",
+      "lastClosedAt": "2026-11-25T14:41:00.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 26,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 5200
+    },
+    {
       "contributor": "Otfrugger",
       "profileUrl": "https://github.com/Otfrugger",
       "pointsEarned": 5200,
@@ -22300,33 +22434,6 @@
       },
       "firstClosedAt": "2026-11-21T12:53:52.000Z",
       "lastClosedAt": "2026-11-23T14:58:16.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 26,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 5200
-    },
-    {
-      "contributor": "Tyreenn",
-      "profileUrl": "https://github.com/Tyreenn",
-      "pointsEarned": 5200,
-      "issuesClosed": 26,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "0xLizTech/stellarforge",
-        "EF-CHAIN/SendAm",
-        "Kaycee276/Chesster",
-        "LumenRoute/lumenbazaar-contracts",
-        "StreamFi-x/streamfi-frontend",
-        "emdevelopa/Stellar_Payment_API",
-        "ezedike-evan/stellar-intel"
-      ],
-      "complexityBreakdown": {
-        "large": 26
-      },
-      "firstClosedAt": "2026-11-22T10:41:44.000Z",
-      "lastClosedAt": "2026-11-25T17:28:13.000Z",
       "flagsHigh": 0,
       "flagsMedium": 26,
       "flagsLow": 0,
@@ -22648,34 +22755,6 @@
       "lastClosedAt": "2026-11-28T03:56:00.000Z",
       "flagsHigh": 0,
       "flagsMedium": 28,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 5000
-    },
-    {
-      "contributor": "dorismaduegbunam",
-      "profileUrl": "https://github.com/dorismaduegbunam",
-      "pointsEarned": 5000,
-      "issuesClosed": 27,
-      "avgPointsPerIssue": 185.2,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "CareConstellation/Heliora",
-        "Disciplr-Org/Disciplr-backend",
-        "Obiajulu-gif/vaultquest-archive",
-        "OphirPay/OphirPay",
-        "Sorokit/core",
-        "StreamFi-x/streamfi-frontend",
-        "vatal-system/Decentralized-Freelance-Payment-Platform"
-      ],
-      "complexityBreakdown": {
-        "large": 23,
-        "small": 4
-      },
-      "firstClosedAt": "2026-11-21T10:58:44.000Z",
-      "lastClosedAt": "2026-11-26T20:00:01.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 27,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 5000
@@ -23534,6 +23613,32 @@
       "pointsAtRisk": 4800
     },
     {
+      "contributor": "Adeolu01",
+      "profileUrl": "https://github.com/Adeolu01",
+      "pointsEarned": 4800,
+      "issuesClosed": 24,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 6,
+      "reposContributedTo": [
+        "0xLizTech/stellarforge",
+        "EF-CHAIN/SendAm",
+        "LumenRoute/lumenbazaar-contracts",
+        "emdevelopa/Stellar_Payment_API",
+        "promisszn/soroban-amm",
+        "soroban-tooling/soroban-keeper-network"
+      ],
+      "complexityBreakdown": {
+        "large": 24
+      },
+      "firstClosedAt": "2026-11-22T10:14:58.000Z",
+      "lastClosedAt": "2026-11-24T19:09:59.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 24,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4800
+    },
+    {
       "contributor": "adetunmobiadetayo861",
       "profileUrl": "https://github.com/adetunmobiadetayo861",
       "pointsEarned": 4800,
@@ -23917,32 +24022,6 @@
       },
       "firstClosedAt": "2026-11-21T12:16:34.000Z",
       "lastClosedAt": "2026-11-25T07:33:12.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 24,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4800
-    },
-    {
-      "contributor": "caxtonacollins",
-      "profileUrl": "https://github.com/caxtonacollins",
-      "pointsEarned": 4800,
-      "issuesClosed": 24,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 6,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "MentorsMind/MentorsMind-Contract",
-        "StreamFi-x/streamfi-frontend",
-        "nextellarlabs/nextellar-docs",
-        "shakurJJ/chainsettle-frontend",
-        "ussyalfaks/ahjoorxmr-frontend"
-      ],
-      "complexityBreakdown": {
-        "large": 24
-      },
-      "firstClosedAt": "2026-11-22T14:04:39.000Z",
-      "lastClosedAt": "2026-11-25T06:13:36.000Z",
       "flagsHigh": 0,
       "flagsMedium": 24,
       "flagsLow": 0,
@@ -24873,33 +24952,6 @@
       "pointsAtRisk": 4800
     },
     {
-      "contributor": "jaynomyaks",
-      "profileUrl": "https://github.com/jaynomyaks",
-      "pointsEarned": 4800,
-      "issuesClosed": 24,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "Facil-Pay/facilpay-api",
-        "MentorsMind/MentorsMind-Contract",
-        "Sorokit/ui",
-        "StreamFi-x/streamfi-frontend",
-        "Yormee-103/PayLoop",
-        "chioma-housing-protocol-I/chioma"
-      ],
-      "complexityBreakdown": {
-        "large": 24
-      },
-      "firstClosedAt": "2026-11-21T20:08:25.000Z",
-      "lastClosedAt": "2026-11-24T11:05:37.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 24,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4800
-    },
-    {
       "contributor": "jerrybatman",
       "profileUrl": "https://github.com/jerrybatman",
       "pointsEarned": 4800,
@@ -24919,6 +24971,32 @@
       },
       "firstClosedAt": "2026-11-21T14:08:00.000Z",
       "lastClosedAt": "2026-11-23T21:19:21.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 24,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4800
+    },
+    {
+      "contributor": "Jess52487",
+      "profileUrl": "https://github.com/Jess52487",
+      "pointsEarned": 4800,
+      "issuesClosed": 24,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 6,
+      "reposContributedTo": [
+        "Invoice-Liquidity-Network/ILN-Smart-Contract",
+        "Obiajulu-gif/Prompt-Hash-Stellar",
+        "OphirPay/OphirPay",
+        "RetinaX-Org/RetinaX",
+        "use-assay/Assay",
+        "vatal-system/Decentralized-Freelance-Payment-Platform"
+      ],
+      "complexityBreakdown": {
+        "large": 24
+      },
+      "firstClosedAt": "2026-11-21T09:10:12.000Z",
+      "lastClosedAt": "2026-11-25T12:22:31.000Z",
       "flagsHigh": 0,
       "flagsMedium": 24,
       "flagsLow": 0,
@@ -25695,6 +25773,32 @@
       "pointsAtRisk": 4800
     },
     {
+      "contributor": "Olorunfemi20",
+      "profileUrl": "https://github.com/Olorunfemi20",
+      "pointsEarned": 4800,
+      "issuesClosed": 24,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 6,
+      "reposContributedTo": [
+        "0xLizTech/stellarforge",
+        "EF-CHAIN/SendAm",
+        "Kaycee276/Chesster",
+        "LumenRoute/lumenbazaar-contracts",
+        "Stanley471/FantasyXI",
+        "emdevelopa/Stellar_Payment_API"
+      ],
+      "complexityBreakdown": {
+        "large": 24
+      },
+      "firstClosedAt": "2026-11-22T15:21:53.000Z",
+      "lastClosedAt": "2026-11-25T10:03:39.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 24,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4800
+    },
+    {
       "contributor": "oluwagbemigaphilip",
       "profileUrl": "https://github.com/oluwagbemigaphilip",
       "pointsEarned": 4800,
@@ -26325,32 +26429,6 @@
       "lastClosedAt": "2026-11-29T21:14:03.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4800
-    },
-    {
-      "contributor": "tech-adrian",
-      "profileUrl": "https://github.com/tech-adrian",
-      "pointsEarned": 4800,
-      "issuesClosed": 24,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 6,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "MentorsMind/MentorsMind-Contract",
-        "StreamFi-x/streamfi-frontend",
-        "shakurJJ/chainsettle-frontend",
-        "ussyalfaks/ahjoorxmr-frontend",
-        "zkpayroll/zk-payroll-dashboard"
-      ],
-      "complexityBreakdown": {
-        "large": 24
-      },
-      "firstClosedAt": "2026-11-22T14:04:43.000Z",
-      "lastClosedAt": "2026-11-25T06:14:08.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 24,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 4800
@@ -27073,33 +27151,6 @@
       "pointsAtRisk": 4600
     },
     {
-      "contributor": "ajulaybeeb",
-      "profileUrl": "https://github.com/ajulaybeeb",
-      "pointsEarned": 4600,
-      "issuesClosed": 23,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "AudioBitsStellar/AudioBlocks_For_Artist",
-        "Neziahtech/streampay",
-        "Savitura/crowdpay",
-        "TevaLabs/Xelma-Blockchain",
-        "accensa/accensa-app",
-        "safetrustcr/dApp-SafeTrust",
-        "sublime247/mobile-money"
-      ],
-      "complexityBreakdown": {
-        "large": 23
-      },
-      "firstClosedAt": "2026-11-22T19:14:08.000Z",
-      "lastClosedAt": "2026-11-30T21:33:49.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 23,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4600
-    },
-    {
       "contributor": "Anonymous2Anonymous",
       "profileUrl": "https://github.com/Anonymous2Anonymous",
       "pointsEarned": 4600,
@@ -27589,32 +27640,6 @@
       },
       "firstClosedAt": "2026-11-25T13:53:09.000Z",
       "lastClosedAt": "2026-11-28T21:17:11.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 23,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4600
-    },
-    {
-      "contributor": "OCHI199",
-      "profileUrl": "https://github.com/OCHI199",
-      "pointsEarned": 4600,
-      "issuesClosed": 23,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 6,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "Sorokit/ui",
-        "StreamFi-x/streamfi-frontend",
-        "shakurJJ/chainsettle-frontend",
-        "ussyalfaks/ahjoorxmr-frontend",
-        "zkpayroll/zk-payroll-dashboard"
-      ],
-      "complexityBreakdown": {
-        "large": 23
-      },
-      "firstClosedAt": "2026-11-21T11:13:35.000Z",
-      "lastClosedAt": "2026-11-25T06:14:37.000Z",
       "flagsHigh": 0,
       "flagsMedium": 23,
       "flagsLow": 0,
@@ -28133,6 +28158,33 @@
       "lastClosedAt": "2026-12-02T12:19:27.000Z",
       "flagsHigh": 0,
       "flagsMedium": 21,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4500
+    },
+    {
+      "contributor": "strngecloud",
+      "profileUrl": "https://github.com/strngecloud",
+      "pointsEarned": 4500,
+      "issuesClosed": 24,
+      "avgPointsPerIssue": 187.5,
+      "reposCount": 6,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "Facil-Pay/facilpay-api",
+        "Sorokit/ui",
+        "chioma-housing-protocol-I/chioma",
+        "nextellarlabs/nextellar",
+        "ussyalfaks/ahjoorxmr-frontend"
+      ],
+      "complexityBreakdown": {
+        "large": 21,
+        "small": 3
+      },
+      "firstClosedAt": "2026-11-22T07:17:57.000Z",
+      "lastClosedAt": "2026-11-25T06:15:04.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 24,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 4500
@@ -28940,6 +28992,32 @@
       "pointsAtRisk": 4400
     },
     {
+      "contributor": "Tyreenn",
+      "profileUrl": "https://github.com/Tyreenn",
+      "pointsEarned": 4400,
+      "issuesClosed": 22,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 6,
+      "reposContributedTo": [
+        "0xLizTech/stellarforge",
+        "EF-CHAIN/SendAm",
+        "Kaycee276/Chesster",
+        "LumenRoute/lumenbazaar-contracts",
+        "emdevelopa/Stellar_Payment_API",
+        "ezedike-evan/stellar-intel"
+      ],
+      "complexityBreakdown": {
+        "large": 22
+      },
+      "firstClosedAt": "2026-11-22T15:38:42.000Z",
+      "lastClosedAt": "2026-11-25T17:28:13.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 22,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4400
+    },
+    {
       "contributor": "vicajohn",
       "profileUrl": "https://github.com/vicajohn",
       "pointsEarned": 4400,
@@ -29314,6 +29392,34 @@
       "pointsAtRisk": 4200
     },
     {
+      "contributor": "alabiopeyemi",
+      "profileUrl": "https://github.com/alabiopeyemi",
+      "pointsEarned": 4200,
+      "issuesClosed": 21,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 8,
+      "reposContributedTo": [
+        "Ac0rdP/AccordProtocol",
+        "AstronLabs/remitMortage",
+        "JSE-ORG/trust-link-contract",
+        "StreamGive/streamgive-contracts",
+        "StreamGive/streamgive-frontend",
+        "TevaLabs/Xelma-Frontend",
+        "TrusTrove/TrusTrove-app",
+        "zendvolabs/zendvo"
+      ],
+      "complexityBreakdown": {
+        "large": 21
+      },
+      "firstClosedAt": "2026-11-21T08:27:51.000Z",
+      "lastClosedAt": "2026-11-27T02:42:07.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 21,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4200
+    },
+    {
       "contributor": "Anthony97-source",
       "profileUrl": "https://github.com/Anthony97-source",
       "pointsEarned": 4200,
@@ -29443,6 +29549,33 @@
       "lastClosedAt": "2026-11-26T15:58:37.000Z",
       "flagsHigh": 0,
       "flagsMedium": 21,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4200
+    },
+    {
+      "contributor": "dorismaduegbunam",
+      "profileUrl": "https://github.com/dorismaduegbunam",
+      "pointsEarned": 4200,
+      "issuesClosed": 23,
+      "avgPointsPerIssue": 182.6,
+      "reposCount": 6,
+      "reposContributedTo": [
+        "CareConstellation/Heliora",
+        "Disciplr-Org/Disciplr-backend",
+        "Obiajulu-gif/vaultquest-archive",
+        "OphirPay/OphirPay",
+        "Sorokit/core",
+        "vatal-system/Decentralized-Freelance-Payment-Platform"
+      ],
+      "complexityBreakdown": {
+        "large": 19,
+        "small": 4
+      },
+      "firstClosedAt": "2026-11-21T10:58:44.000Z",
+      "lastClosedAt": "2026-11-26T20:00:01.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 23,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 4200
@@ -29993,33 +30126,6 @@
       "pointsAtRisk": 4100
     },
     {
-      "contributor": "daniel506432-prog",
-      "profileUrl": "https://github.com/daniel506432-prog",
-      "pointsEarned": 4100,
-      "issuesClosed": 22,
-      "avgPointsPerIssue": 186.4,
-      "reposCount": 6,
-      "reposContributedTo": [
-        "Disciplr-Org/Disciplr-Frontend",
-        "Epta-Node/Linkora-social",
-        "Obiajulu-gif/vaultquest-archive",
-        "OphirPay/OphirPay",
-        "StellarQuorum/StellarQuorum",
-        "StreamFi-x/streamfi-frontend"
-      ],
-      "complexityBreakdown": {
-        "large": 19,
-        "small": 3
-      },
-      "firstClosedAt": "2026-11-21T14:24:07.000Z",
-      "lastClosedAt": "2026-11-26T05:03:18.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 22,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4100
-    },
-    {
       "contributor": "David-Isaac-dev",
       "profileUrl": "https://github.com/David-Isaac-dev",
       "pointsEarned": 4100,
@@ -30450,31 +30556,6 @@
       },
       "firstClosedAt": "2026-11-21T09:06:17.000Z",
       "lastClosedAt": "2026-11-25T15:39:00.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 20,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4000
-    },
-    {
-      "contributor": "aboisamcrypto",
-      "profileUrl": "https://github.com/aboisamcrypto",
-      "pointsEarned": 4000,
-      "issuesClosed": 20,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 5,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "MentorsMind/MentorsMind-Contract",
-        "StreamFi-x/streamfi-frontend",
-        "shakurJJ/chainsettle-frontend",
-        "zkpayroll/zk-payroll-dashboard"
-      ],
-      "complexityBreakdown": {
-        "large": 20
-      },
-      "firstClosedAt": "2026-11-21T11:12:56.000Z",
-      "lastClosedAt": "2026-11-24T06:23:53.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
       "flagsLow": 0,
@@ -31103,6 +31184,31 @@
       },
       "firstClosedAt": "2026-11-21T15:16:01.000Z",
       "lastClosedAt": "2026-11-23T16:50:19.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 20,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4000
+    },
+    {
+      "contributor": "caxtonacollins",
+      "profileUrl": "https://github.com/caxtonacollins",
+      "pointsEarned": 4000,
+      "issuesClosed": 20,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 5,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "MentorsMind/MentorsMind-Contract",
+        "nextellarlabs/nextellar-docs",
+        "shakurJJ/chainsettle-frontend",
+        "ussyalfaks/ahjoorxmr-frontend"
+      ],
+      "complexityBreakdown": {
+        "large": 20
+      },
+      "firstClosedAt": "2026-11-22T22:42:24.000Z",
+      "lastClosedAt": "2026-11-25T06:13:36.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
       "flagsLow": 0,
@@ -32458,6 +32564,31 @@
       "pointsAtRisk": 4000
     },
     {
+      "contributor": "Imole203",
+      "profileUrl": "https://github.com/Imole203",
+      "pointsEarned": 4000,
+      "issuesClosed": 20,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 5,
+      "reposContributedTo": [
+        "Agri-fund/agri-fi",
+        "SoroWill/sorowill-app",
+        "Stellar-Hive/stellar-stream-hive-api",
+        "WHEELBACK/COMEBACKHERE-contracts",
+        "joromi1/splitvault-contracts"
+      ],
+      "complexityBreakdown": {
+        "large": 20
+      },
+      "firstClosedAt": "2026-11-21T08:26:58.000Z",
+      "lastClosedAt": "2026-11-23T16:05:37.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 20,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4000
+    },
+    {
       "contributor": "infimum90",
       "profileUrl": "https://github.com/infimum90",
       "pointsEarned": 4000,
@@ -32551,6 +32682,32 @@
       },
       "firstClosedAt": "2026-11-21T08:50:20.000Z",
       "lastClosedAt": "2026-11-21T14:20:47.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 20,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4000
+    },
+    {
+      "contributor": "jaynomyaks",
+      "profileUrl": "https://github.com/jaynomyaks",
+      "pointsEarned": 4000,
+      "issuesClosed": 20,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 6,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "Facil-Pay/facilpay-api",
+        "MentorsMind/MentorsMind-Contract",
+        "Sorokit/ui",
+        "Yormee-103/PayLoop",
+        "chioma-housing-protocol-I/chioma"
+      ],
+      "complexityBreakdown": {
+        "large": 20
+      },
+      "firstClosedAt": "2026-11-22T07:19:38.000Z",
+      "lastClosedAt": "2026-11-24T11:05:37.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
       "flagsLow": 0,
@@ -32726,6 +32883,31 @@
       },
       "firstClosedAt": "2026-11-25T10:42:09.000Z",
       "lastClosedAt": "2026-11-30T06:02:54.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 20,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4000
+    },
+    {
+      "contributor": "Joseph0156",
+      "profileUrl": "https://github.com/Joseph0156",
+      "pointsEarned": 4000,
+      "issuesClosed": 20,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 5,
+      "reposContributedTo": [
+        "DelegoLabs/Delego",
+        "Elcare-care/elcare-care-app",
+        "Obiajulu-gif/vaultquest-archive",
+        "Parcel-Protocol/inqutum",
+        "pugsley76/glassbox"
+      ],
+      "complexityBreakdown": {
+        "large": 20
+      },
+      "firstClosedAt": "2026-11-21T08:23:53.000Z",
+      "lastClosedAt": "2026-11-22T01:52:32.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
       "flagsLow": 0,
@@ -32996,31 +33178,6 @@
       },
       "firstClosedAt": "2026-11-24T10:54:29.000Z",
       "lastClosedAt": "2026-11-25T10:34:38.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 20,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4000
-    },
-    {
-      "contributor": "Luchi5544",
-      "profileUrl": "https://github.com/Luchi5544",
-      "pointsEarned": 4000,
-      "issuesClosed": 20,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 5,
-      "reposContributedTo": [
-        "Obiajulu-gif/Prompt-Hash-Stellar",
-        "OphirPay/OphirPay",
-        "StreamFi-x/streamfi-frontend",
-        "StreamGive/streamgive-backend",
-        "vatal-system/Decentralized-Freelance-Payment-Platform"
-      ],
-      "complexityBreakdown": {
-        "large": 20
-      },
-      "firstClosedAt": "2026-11-21T09:26:57.000Z",
-      "lastClosedAt": "2026-11-25T09:41:39.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
       "flagsLow": 0,
@@ -33604,6 +33761,31 @@
       "pointsAtRisk": 4000
     },
     {
+      "contributor": "OCHI199",
+      "profileUrl": "https://github.com/OCHI199",
+      "pointsEarned": 4000,
+      "issuesClosed": 20,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 5,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "Sorokit/ui",
+        "shakurJJ/chainsettle-frontend",
+        "ussyalfaks/ahjoorxmr-frontend",
+        "zkpayroll/zk-payroll-dashboard"
+      ],
+      "complexityBreakdown": {
+        "large": 20
+      },
+      "firstClosedAt": "2026-11-23T12:12:33.000Z",
+      "lastClosedAt": "2026-11-25T06:14:37.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 20,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4000
+    },
+    {
       "contributor": "octaviapeter35-beep",
       "profileUrl": "https://github.com/octaviapeter35-beep",
       "pointsEarned": 4000,
@@ -34023,31 +34205,6 @@
       },
       "firstClosedAt": "2026-11-24T07:07:01.000Z",
       "lastClosedAt": "2026-11-30T05:38:58.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 20,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 4000
-    },
-    {
-      "contributor": "OsagieCynthia",
-      "profileUrl": "https://github.com/OsagieCynthia",
-      "pointsEarned": 4000,
-      "issuesClosed": 20,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 5,
-      "reposContributedTo": [
-        "MentorsMind/MentorsMind-Contract",
-        "StreamFi-x/streamfi-frontend",
-        "Yormee-103/PayLoop",
-        "shakurJJ/chainsettle-frontend",
-        "ussyalfaks/ahjoorxmr-frontend"
-      ],
-      "complexityBreakdown": {
-        "large": 20
-      },
-      "firstClosedAt": "2026-11-21T11:13:13.000Z",
-      "lastClosedAt": "2026-11-25T06:14:22.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
       "flagsLow": 0,
@@ -34865,6 +35022,31 @@
       "pointsAtRisk": 4000
     },
     {
+      "contributor": "tech-adrian",
+      "profileUrl": "https://github.com/tech-adrian",
+      "pointsEarned": 4000,
+      "issuesClosed": 20,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 5,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "MentorsMind/MentorsMind-Contract",
+        "shakurJJ/chainsettle-frontend",
+        "ussyalfaks/ahjoorxmr-frontend",
+        "zkpayroll/zk-payroll-dashboard"
+      ],
+      "complexityBreakdown": {
+        "large": 20
+      },
+      "firstClosedAt": "2026-11-22T22:17:48.000Z",
+      "lastClosedAt": "2026-11-25T06:14:08.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 20,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4000
+    },
+    {
       "contributor": "temma02",
       "profileUrl": "https://github.com/temma02",
       "pointsEarned": 4000,
@@ -35034,6 +35216,31 @@
       },
       "firstClosedAt": "2026-11-22T13:59:36.000Z",
       "lastClosedAt": "2026-11-26T10:11:56.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 20,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 4000
+    },
+    {
+      "contributor": "whiteghostdev1",
+      "profileUrl": "https://github.com/whiteghostdev1",
+      "pointsEarned": 4000,
+      "issuesClosed": 20,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 5,
+      "reposContributedTo": [
+        "Agri-fund/agri-fi",
+        "OpenLedger-Foundation/Kora-Frontend",
+        "SoroWill/sorowill-app",
+        "Stellar-Hive/stellar-stream-hive-api",
+        "WHEELBACK/COMEBACKHERE-contracts"
+      ],
+      "complexityBreakdown": {
+        "large": 20
+      },
+      "firstClosedAt": "2026-11-21T08:26:09.000Z",
+      "lastClosedAt": "2026-11-26T08:56:05.000Z",
       "flagsHigh": 0,
       "flagsMedium": 20,
       "flagsLow": 0,
@@ -36291,31 +36498,6 @@
       "pointsAtRisk": 3800
     },
     {
-      "contributor": "patience-dabo",
-      "profileUrl": "https://github.com/patience-dabo",
-      "pointsEarned": 3800,
-      "issuesClosed": 19,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 5,
-      "reposContributedTo": [
-        "Arbitra-Lab/Arbitra",
-        "MentorsMind/MentorsMind-Contract",
-        "StreamFi-x/streamfi-frontend",
-        "shakurJJ/chainsettle-frontend",
-        "zkpayroll/zk-payroll-dashboard"
-      ],
-      "complexityBreakdown": {
-        "large": 19
-      },
-      "firstClosedAt": "2026-11-21T11:13:25.000Z",
-      "lastClosedAt": "2026-11-24T06:24:35.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 19,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 3800
-    },
-    {
       "contributor": "Peolite1",
       "profileUrl": "https://github.com/Peolite1",
       "pointsEarned": 3800,
@@ -36744,34 +36926,6 @@
       "lastClosedAt": "2026-11-25T11:49:13.000Z",
       "flagsHigh": 2,
       "flagsMedium": 16,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 3600
-    },
-    {
-      "contributor": "alabiopeyemi",
-      "profileUrl": "https://github.com/alabiopeyemi",
-      "pointsEarned": 3600,
-      "issuesClosed": 18,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 8,
-      "reposContributedTo": [
-        "Ac0rdP/AccordProtocol",
-        "AstronLabs/remitMortage",
-        "JSE-ORG/trust-link-contract",
-        "StreamGive/streamgive-contracts",
-        "StreamGive/streamgive-frontend",
-        "TevaLabs/Xelma-Frontend",
-        "TrusTrove/TrusTrove-app",
-        "zendvolabs/zendvo"
-      ],
-      "complexityBreakdown": {
-        "large": 18
-      },
-      "firstClosedAt": "2026-11-21T08:35:10.000Z",
-      "lastClosedAt": "2026-11-27T02:42:07.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 18,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 3600
@@ -39343,6 +39497,60 @@
       "pointsAtRisk": 3350
     },
     {
+      "contributor": "daniel506432-prog",
+      "profileUrl": "https://github.com/daniel506432-prog",
+      "pointsEarned": 3300,
+      "issuesClosed": 18,
+      "avgPointsPerIssue": 183.3,
+      "reposCount": 5,
+      "reposContributedTo": [
+        "Disciplr-Org/Disciplr-Frontend",
+        "Epta-Node/Linkora-social",
+        "Obiajulu-gif/vaultquest-archive",
+        "OphirPay/OphirPay",
+        "StellarQuorum/StellarQuorum"
+      ],
+      "complexityBreakdown": {
+        "large": 15,
+        "small": 3
+      },
+      "firstClosedAt": "2026-11-21T14:24:07.000Z",
+      "lastClosedAt": "2026-11-26T05:03:18.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 18,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 3300
+    },
+    {
+      "contributor": "Nwapu-TrustJah",
+      "profileUrl": "https://github.com/Nwapu-TrustJah",
+      "pointsEarned": 3300,
+      "issuesClosed": 17,
+      "avgPointsPerIssue": 194.1,
+      "reposCount": 7,
+      "reposContributedTo": [
+        "DevTobis/ballast",
+        "DocForum/docforum-core",
+        "Miracle656/veil",
+        "Neziahtech/streampay",
+        "corridor-in-a-box/corridor-in-a-box",
+        "determined-001/Quay",
+        "gloam-labs/wraith"
+      ],
+      "complexityBreakdown": {
+        "large": 15,
+        "medium": 2
+      },
+      "firstClosedAt": "2026-11-22T13:48:52.000Z",
+      "lastClosedAt": "2026-12-04T06:24:14.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 17,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 3300
+    },
+    {
       "contributor": "pchieneye",
       "profileUrl": "https://github.com/pchieneye",
       "pointsEarned": 3300,
@@ -39530,6 +39738,30 @@
       },
       "firstClosedAt": "2026-11-23T08:47:32.000Z",
       "lastClosedAt": "2026-11-26T10:09:01.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 16,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 3200
+    },
+    {
+      "contributor": "aboisamcrypto",
+      "profileUrl": "https://github.com/aboisamcrypto",
+      "pointsEarned": 3200,
+      "issuesClosed": 16,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 4,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "MentorsMind/MentorsMind-Contract",
+        "shakurJJ/chainsettle-frontend",
+        "zkpayroll/zk-payroll-dashboard"
+      ],
+      "complexityBreakdown": {
+        "large": 16
+      },
+      "firstClosedAt": "2026-11-23T09:25:09.000Z",
+      "lastClosedAt": "2026-11-24T06:23:53.000Z",
       "flagsHigh": 0,
       "flagsMedium": 16,
       "flagsLow": 0,
@@ -40108,30 +40340,6 @@
       },
       "firstClosedAt": "2026-11-21T10:32:40.000Z",
       "lastClosedAt": "2026-11-25T12:22:38.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 16,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 3200
-    },
-    {
-      "contributor": "Bless-code847",
-      "profileUrl": "https://github.com/Bless-code847",
-      "pointsEarned": 3200,
-      "issuesClosed": 16,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 4,
-      "reposContributedTo": [
-        "StreamFi-x/streamfi-frontend",
-        "Vellar-Wallet/vellar-dapp",
-        "davedumto/LancePay",
-        "gear5labs/chenpilot-client"
-      ],
-      "complexityBreakdown": {
-        "large": 16
-      },
-      "firstClosedAt": "2026-11-22T16:17:52.000Z",
-      "lastClosedAt": "2026-11-26T19:11:03.000Z",
       "flagsHigh": 0,
       "flagsMedium": 16,
       "flagsLow": 0,
@@ -41699,23 +41907,23 @@
       "pointsAtRisk": 3200
     },
     {
-      "contributor": "Imole203",
-      "profileUrl": "https://github.com/Imole203",
+      "contributor": "ikez-creator",
+      "profileUrl": "https://github.com/ikez-creator",
       "pointsEarned": 3200,
       "issuesClosed": 16,
       "avgPointsPerIssue": 200.0,
       "reposCount": 4,
       "reposContributedTo": [
-        "SoroWill/sorowill-app",
-        "Stellar-Hive/stellar-stream-hive-api",
-        "WHEELBACK/COMEBACKHERE-contracts",
-        "joromi1/splitvault-contracts"
+        "ASTROIDX556/astroid-contract",
+        "OGRoute/openajo-contract",
+        "Tallybook-Org/tallybook",
+        "plimsoll-protocol/plimsoll-contracts"
       ],
       "complexityBreakdown": {
         "large": 16
       },
-      "firstClosedAt": "2026-11-21T11:54:15.000Z",
-      "lastClosedAt": "2026-11-23T16:05:37.000Z",
+      "firstClosedAt": "2026-11-21T08:33:37.000Z",
+      "lastClosedAt": "2026-11-23T05:13:36.000Z",
       "flagsHigh": 0,
       "flagsMedium": 16,
       "flagsLow": 0,
@@ -42348,6 +42556,30 @@
       },
       "firstClosedAt": "2026-11-22T18:04:37.000Z",
       "lastClosedAt": "2026-11-25T11:08:14.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 16,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 3200
+    },
+    {
+      "contributor": "Luchi5544",
+      "profileUrl": "https://github.com/Luchi5544",
+      "pointsEarned": 3200,
+      "issuesClosed": 16,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 4,
+      "reposContributedTo": [
+        "Obiajulu-gif/Prompt-Hash-Stellar",
+        "OphirPay/OphirPay",
+        "StreamGive/streamgive-backend",
+        "vatal-system/Decentralized-Freelance-Payment-Platform"
+      ],
+      "complexityBreakdown": {
+        "large": 16
+      },
+      "firstClosedAt": "2026-11-21T09:26:57.000Z",
+      "lastClosedAt": "2026-11-25T09:41:39.000Z",
       "flagsHigh": 0,
       "flagsMedium": 16,
       "flagsLow": 0,
@@ -43062,6 +43294,30 @@
       },
       "firstClosedAt": "2026-11-21T20:36:07.000Z",
       "lastClosedAt": "2026-11-30T05:40:13.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 16,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 3200
+    },
+    {
+      "contributor": "OsagieCynthia",
+      "profileUrl": "https://github.com/OsagieCynthia",
+      "pointsEarned": 3200,
+      "issuesClosed": 16,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 4,
+      "reposContributedTo": [
+        "MentorsMind/MentorsMind-Contract",
+        "Yormee-103/PayLoop",
+        "shakurJJ/chainsettle-frontend",
+        "ussyalfaks/ahjoorxmr-frontend"
+      ],
+      "complexityBreakdown": {
+        "large": 16
+      },
+      "firstClosedAt": "2026-11-23T10:14:48.000Z",
+      "lastClosedAt": "2026-11-25T06:14:22.000Z",
       "flagsHigh": 0,
       "flagsMedium": 16,
       "flagsLow": 0,
@@ -44424,30 +44680,6 @@
       "pointsAtRisk": 3200
     },
     {
-      "contributor": "whiteghostdev1",
-      "profileUrl": "https://github.com/whiteghostdev1",
-      "pointsEarned": 3200,
-      "issuesClosed": 16,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 4,
-      "reposContributedTo": [
-        "OpenLedger-Foundation/Kora-Frontend",
-        "SoroWill/sorowill-app",
-        "Stellar-Hive/stellar-stream-hive-api",
-        "WHEELBACK/COMEBACKHERE-contracts"
-      ],
-      "complexityBreakdown": {
-        "large": 16
-      },
-      "firstClosedAt": "2026-11-22T00:36:28.000Z",
-      "lastClosedAt": "2026-11-26T08:56:05.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 16,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 3200
-    },
-    {
       "contributor": "woodlonestar-lang",
       "profileUrl": "https://github.com/woodlonestar-lang",
       "pointsEarned": 3200,
@@ -44791,34 +45023,6 @@
       "lastClosedAt": "2026-11-30T13:35:42.000Z",
       "flagsHigh": 0,
       "flagsMedium": 18,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 3100
-    },
-    {
-      "contributor": "Nwapu-TrustJah",
-      "profileUrl": "https://github.com/Nwapu-TrustJah",
-      "pointsEarned": 3100,
-      "issuesClosed": 16,
-      "avgPointsPerIssue": 193.8,
-      "reposCount": 7,
-      "reposContributedTo": [
-        "DevTobis/ballast",
-        "DocForum/docforum-core",
-        "Miracle656/veil",
-        "Neziahtech/streampay",
-        "corridor-in-a-box/corridor-in-a-box",
-        "determined-001/Quay",
-        "gloam-labs/wraith"
-      ],
-      "complexityBreakdown": {
-        "large": 14,
-        "medium": 2
-      },
-      "firstClosedAt": "2026-11-22T13:48:52.000Z",
-      "lastClosedAt": "2026-12-01T15:53:21.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 16,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 3100
@@ -46073,6 +46277,30 @@
       "pointsAtRisk": 3000
     },
     {
+      "contributor": "patience-dabo",
+      "profileUrl": "https://github.com/patience-dabo",
+      "pointsEarned": 3000,
+      "issuesClosed": 15,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 4,
+      "reposContributedTo": [
+        "Arbitra-Lab/Arbitra",
+        "MentorsMind/MentorsMind-Contract",
+        "shakurJJ/chainsettle-frontend",
+        "zkpayroll/zk-payroll-dashboard"
+      ],
+      "complexityBreakdown": {
+        "large": 15
+      },
+      "firstClosedAt": "2026-11-23T10:48:07.000Z",
+      "lastClosedAt": "2026-11-24T06:24:35.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 15,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 3000
+    },
+    {
       "contributor": "paulumanyi",
       "profileUrl": "https://github.com/paulumanyi",
       "pointsEarned": 3000,
@@ -47173,6 +47401,30 @@
       "lastClosedAt": "2026-11-27T18:14:15.000Z",
       "flagsHigh": 0,
       "flagsMedium": 16,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 2800
+    },
+    {
+      "contributor": "Ebuka321",
+      "profileUrl": "https://github.com/Ebuka321",
+      "pointsEarned": 2800,
+      "issuesClosed": 14,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 4,
+      "reposContributedTo": [
+        "Agri-fund/agri-fi",
+        "Gildado/PayD",
+        "Smartdevs17/SubTrackr",
+        "SoroStream/sorostream-app"
+      ],
+      "complexityBreakdown": {
+        "large": 14
+      },
+      "firstClosedAt": "2026-11-21T08:28:39.000Z",
+      "lastClosedAt": "2026-11-25T19:36:12.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 14,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 2800
@@ -50088,6 +50340,29 @@
       "pointsAtRisk": 2400
     },
     {
+      "contributor": "Bless-code847",
+      "profileUrl": "https://github.com/Bless-code847",
+      "pointsEarned": 2400,
+      "issuesClosed": 12,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 3,
+      "reposContributedTo": [
+        "Vellar-Wallet/vellar-dapp",
+        "davedumto/LancePay",
+        "gear5labs/chenpilot-client"
+      ],
+      "complexityBreakdown": {
+        "large": 12
+      },
+      "firstClosedAt": "2026-11-22T16:17:52.000Z",
+      "lastClosedAt": "2026-11-26T19:11:03.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 12,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 2400
+    },
+    {
       "contributor": "boluwacodes",
       "profileUrl": "https://github.com/boluwacodes",
       "pointsEarned": 2400,
@@ -50575,29 +50850,6 @@
       "pointsAtRisk": 2400
     },
     {
-      "contributor": "Dahniehl",
-      "profileUrl": "https://github.com/Dahniehl",
-      "pointsEarned": 2400,
-      "issuesClosed": 12,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 3,
-      "reposContributedTo": [
-        "BrainTease/Brain-Storm",
-        "Fund-My-Cause/Fund-My-Cause",
-        "Xoulomon/Stellar-Save"
-      ],
-      "complexityBreakdown": {
-        "large": 12
-      },
-      "firstClosedAt": "2026-11-21T15:52:33.000Z",
-      "lastClosedAt": "2026-11-22T17:34:54.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 12,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 2400
-    },
-    {
       "contributor": "Damilola1407",
       "profileUrl": "https://github.com/Damilola1407",
       "pointsEarned": 2400,
@@ -50829,6 +51081,29 @@
       "pointsAtRisk": 2400
     },
     {
+      "contributor": "devv-richard",
+      "profileUrl": "https://github.com/devv-richard",
+      "pointsEarned": 2400,
+      "issuesClosed": 12,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 3,
+      "reposContributedTo": [
+        "Betta-Pay/BettaPay-Backend",
+        "Feyisara2108/stellargive",
+        "Orbit-xyz/Orbit"
+      ],
+      "complexityBreakdown": {
+        "large": 12
+      },
+      "firstClosedAt": "2026-11-21T08:32:07.000Z",
+      "lastClosedAt": "2026-11-21T17:42:04.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 12,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 2400
+    },
+    {
       "contributor": "Dexperiencee",
       "profileUrl": "https://github.com/Dexperiencee",
       "pointsEarned": 2400,
@@ -51029,29 +51304,6 @@
       },
       "firstClosedAt": "2026-11-26T14:48:20.000Z",
       "lastClosedAt": "2026-11-27T08:58:06.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 12,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 2400
-    },
-    {
-      "contributor": "Ebuka321",
-      "profileUrl": "https://github.com/Ebuka321",
-      "pointsEarned": 2400,
-      "issuesClosed": 12,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 3,
-      "reposContributedTo": [
-        "Gildado/PayD",
-        "Smartdevs17/SubTrackr",
-        "SoroStream/sorostream-app"
-      ],
-      "complexityBreakdown": {
-        "large": 12
-      },
-      "firstClosedAt": "2026-11-22T18:08:05.000Z",
-      "lastClosedAt": "2026-11-25T19:36:12.000Z",
       "flagsHigh": 0,
       "flagsMedium": 12,
       "flagsLow": 0,
@@ -51877,29 +52129,6 @@
       "pointsAtRisk": 2400
     },
     {
-      "contributor": "ikez-creator",
-      "profileUrl": "https://github.com/ikez-creator",
-      "pointsEarned": 2400,
-      "issuesClosed": 12,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 3,
-      "reposContributedTo": [
-        "ASTROIDX556/astroid-contract",
-        "OGRoute/openajo-contract",
-        "Tallybook-Org/tallybook"
-      ],
-      "complexityBreakdown": {
-        "large": 12
-      },
-      "firstClosedAt": "2026-11-22T09:05:19.000Z",
-      "lastClosedAt": "2026-11-23T05:13:36.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 12,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 2400
-    },
-    {
       "contributor": "ikufidelade1-cpu",
       "profileUrl": "https://github.com/ikufidelade1-cpu",
       "pointsEarned": 2400,
@@ -52216,29 +52445,6 @@
       },
       "firstClosedAt": "2026-11-24T06:34:07.000Z",
       "lastClosedAt": "2026-11-27T09:30:21.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 12,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 2400
-    },
-    {
-      "contributor": "Joseph0156",
-      "profileUrl": "https://github.com/Joseph0156",
-      "pointsEarned": 2400,
-      "issuesClosed": 12,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 3,
-      "reposContributedTo": [
-        "DelegoLabs/Delego",
-        "Elcare-care/elcare-care-app",
-        "pugsley76/glassbox"
-      ],
-      "complexityBreakdown": {
-        "large": 12
-      },
-      "firstClosedAt": "2026-11-21T10:14:50.000Z",
-      "lastClosedAt": "2026-11-22T01:52:32.000Z",
       "flagsHigh": 0,
       "flagsMedium": 12,
       "flagsLow": 0,
@@ -54416,6 +54622,29 @@
       },
       "firstClosedAt": "2026-11-27T02:15:21.000Z",
       "lastClosedAt": "2026-11-29T12:50:39.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 12,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 2400
+    },
+    {
+      "contributor": "X-dev06",
+      "profileUrl": "https://github.com/X-dev06",
+      "pointsEarned": 2400,
+      "issuesClosed": 12,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 3,
+      "reposContributedTo": [
+        "BrainTease/Brain-Storm",
+        "Fund-My-Cause/Fund-My-Cause",
+        "Xoulomon/Stellar-Save"
+      ],
+      "complexityBreakdown": {
+        "large": 12
+      },
+      "firstClosedAt": "2026-11-21T15:52:33.000Z",
+      "lastClosedAt": "2026-11-22T17:34:54.000Z",
       "flagsHigh": 0,
       "flagsMedium": 12,
       "flagsLow": 0,
@@ -57532,6 +57761,30 @@
       "pointsAtRisk": 2000
     },
     {
+      "contributor": "Ghoost-404",
+      "profileUrl": "https://github.com/Ghoost-404",
+      "pointsEarned": 2000,
+      "issuesClosed": 10,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 4,
+      "reposContributedTo": [
+        "Betta-Pay/BettaPay-Backend",
+        "Feyisara2108/stellargive",
+        "Orbit-xyz/Orbit",
+        "ScholarMarket/scholarmarket"
+      ],
+      "complexityBreakdown": {
+        "large": 10
+      },
+      "firstClosedAt": "2026-11-21T08:30:29.000Z",
+      "lastClosedAt": "2026-11-21T17:29:03.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 10,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 2000
+    },
+    {
       "contributor": "godwinmendos1763-ctrl",
       "profileUrl": "https://github.com/godwinmendos1763-ctrl",
       "pointsEarned": 2000,
@@ -59303,29 +59556,6 @@
       },
       "firstClosedAt": "2026-11-22T03:59:09.000Z",
       "lastClosedAt": "2026-11-26T10:28:40.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 9,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 1800
-    },
-    {
-      "contributor": "Ghoost-404",
-      "profileUrl": "https://github.com/Ghoost-404",
-      "pointsEarned": 1800,
-      "issuesClosed": 9,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 3,
-      "reposContributedTo": [
-        "Betta-Pay/BettaPay-Backend",
-        "Orbit-xyz/Orbit",
-        "ScholarMarket/scholarmarket"
-      ],
-      "complexityBreakdown": {
-        "large": 9
-      },
-      "firstClosedAt": "2026-11-21T08:56:52.000Z",
-      "lastClosedAt": "2026-11-21T17:29:03.000Z",
       "flagsHigh": 0,
       "flagsMedium": 9,
       "flagsLow": 0,
@@ -62014,6 +62244,28 @@
       "pointsAtRisk": 1600
     },
     {
+      "contributor": "dev-marvel",
+      "profileUrl": "https://github.com/dev-marvel",
+      "pointsEarned": 1600,
+      "issuesClosed": 8,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 2,
+      "reposContributedTo": [
+        "Betta-Pay/BettaPay-Backend",
+        "Feyisara2108/stellargive"
+      ],
+      "complexityBreakdown": {
+        "large": 8
+      },
+      "firstClosedAt": "2026-11-21T08:34:10.000Z",
+      "lastClosedAt": "2026-11-21T09:38:09.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 8,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 1600
+    },
+    {
       "contributor": "Dev-Vik-Tor",
       "profileUrl": "https://github.com/Dev-Vik-Tor",
       "pointsEarned": 1600,
@@ -62100,28 +62352,6 @@
       "flagsLow": 1,
       "prsUnchecked": 0,
       "pointsAtRisk": 1400
-    },
-    {
-      "contributor": "devv-richard",
-      "profileUrl": "https://github.com/devv-richard",
-      "pointsEarned": 1600,
-      "issuesClosed": 8,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 2,
-      "reposContributedTo": [
-        "Betta-Pay/BettaPay-Backend",
-        "Orbit-xyz/Orbit"
-      ],
-      "complexityBreakdown": {
-        "large": 8
-      },
-      "firstClosedAt": "2026-11-21T09:42:30.000Z",
-      "lastClosedAt": "2026-11-21T17:42:04.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 8,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 1600
     },
     {
       "contributor": "DevYunana",
@@ -64468,6 +64698,28 @@
       },
       "firstClosedAt": "2026-11-26T18:35:23.000Z",
       "lastClosedAt": "2026-11-27T02:31:19.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 8,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 1600
+    },
+    {
+      "contributor": "sammycee769",
+      "profileUrl": "https://github.com/sammycee769",
+      "pointsEarned": 1600,
+      "issuesClosed": 8,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 2,
+      "reposContributedTo": [
+        "ekwe7/soroban-sentinel",
+        "starboytiimz/procuresettle"
+      ],
+      "complexityBreakdown": {
+        "large": 8
+      },
+      "firstClosedAt": "2026-11-21T08:25:34.000Z",
+      "lastClosedAt": "2026-11-22T18:53:11.000Z",
       "flagsHigh": 0,
       "flagsMedium": 8,
       "flagsLow": 0,
@@ -67104,6 +67356,31 @@
       "pointsAtRisk": 1400
     },
     {
+      "contributor": "TechBroAfrica",
+      "profileUrl": "https://github.com/TechBroAfrica",
+      "pointsEarned": 1400,
+      "issuesClosed": 9,
+      "avgPointsPerIssue": 155.6,
+      "reposCount": 4,
+      "reposContributedTo": [
+        "Meet-hybrid/soroban-forge",
+        "StellarLend/stellarlend-contracts",
+        "ekwe7/soroban-sentinel",
+        "habi-bah/crabwise-web"
+      ],
+      "complexityBreakdown": {
+        "large": 5,
+        "small": 4
+      },
+      "firstClosedAt": "2026-11-21T08:27:37.000Z",
+      "lastClosedAt": "2026-11-23T09:00:22.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 9,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 1400
+    },
+    {
       "contributor": "The-medias-baby",
       "profileUrl": "https://github.com/The-medias-baby",
       "pointsEarned": 1400,
@@ -67274,31 +67551,6 @@
       "lastClosedAt": "2026-11-25T10:52:32.000Z",
       "flagsHigh": 0,
       "flagsMedium": 12,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 1350
-    },
-    {
-      "contributor": "radiiplus",
-      "profileUrl": "https://github.com/radiiplus",
-      "pointsEarned": 1350,
-      "issuesClosed": 4,
-      "avgPointsPerIssue": 337.5,
-      "reposCount": 4,
-      "reposContributedTo": [
-        "StreamFi-x/streamfi-frontend",
-        "akkuea/akkuea",
-        "drydocs/meridian",
-        "gloam-labs/wraith"
-      ],
-      "complexityBreakdown": {
-        "large": 3,
-        "medium": 1
-      },
-      "firstClosedAt": "2026-11-22T17:08:38.000Z",
-      "lastClosedAt": "2026-11-26T13:19:56.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 4,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 1350
@@ -68954,31 +69206,6 @@
       "pointsAtRisk": 1200
     },
     {
-      "contributor": "TechBroAfrica",
-      "profileUrl": "https://github.com/TechBroAfrica",
-      "pointsEarned": 1200,
-      "issuesClosed": 8,
-      "avgPointsPerIssue": 150.0,
-      "reposCount": 4,
-      "reposContributedTo": [
-        "Meet-hybrid/soroban-forge",
-        "StellarLend/stellarlend-contracts",
-        "ekwe7/soroban-sentinel",
-        "habi-bah/crabwise-web"
-      ],
-      "complexityBreakdown": {
-        "large": 4,
-        "small": 4
-      },
-      "firstClosedAt": "2026-11-21T10:06:42.000Z",
-      "lastClosedAt": "2026-11-23T09:00:22.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 8,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 1200
-    },
-    {
       "contributor": "Tofex-prog",
       "profileUrl": "https://github.com/Tofex-prog",
       "pointsEarned": 1200,
@@ -69190,6 +69417,30 @@
       "lastClosedAt": "2026-11-28T08:21:20.000Z",
       "flagsHigh": 0,
       "flagsMedium": 6,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 1150
+    },
+    {
+      "contributor": "radiiplus",
+      "profileUrl": "https://github.com/radiiplus",
+      "pointsEarned": 1150,
+      "issuesClosed": 3,
+      "avgPointsPerIssue": 383.3,
+      "reposCount": 3,
+      "reposContributedTo": [
+        "akkuea/akkuea",
+        "drydocs/meridian",
+        "gloam-labs/wraith"
+      ],
+      "complexityBreakdown": {
+        "large": 2,
+        "medium": 1
+      },
+      "firstClosedAt": "2026-11-22T17:08:38.000Z",
+      "lastClosedAt": "2026-11-26T13:19:56.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 3,
       "flagsLow": 0,
       "prsUnchecked": 0,
       "pointsAtRisk": 1150
@@ -69995,28 +70246,6 @@
       },
       "firstClosedAt": "2026-11-22T17:49:33.000Z",
       "lastClosedAt": "2026-11-23T10:19:31.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 5,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 1000
-    },
-    {
-      "contributor": "dev-marvel",
-      "profileUrl": "https://github.com/dev-marvel",
-      "pointsEarned": 1000,
-      "issuesClosed": 5,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 2,
-      "reposContributedTo": [
-        "Betta-Pay/BettaPay-Backend",
-        "Feyisara2108/stellargive"
-      ],
-      "complexityBreakdown": {
-        "large": 5
-      },
-      "firstClosedAt": "2026-11-21T08:34:13.000Z",
-      "lastClosedAt": "2026-11-21T09:38:09.000Z",
       "flagsHigh": 0,
       "flagsMedium": 5,
       "flagsLow": 0,
@@ -75671,27 +75900,6 @@
       },
       "firstClosedAt": "2026-11-21T10:28:29.000Z",
       "lastClosedAt": "2026-11-21T10:28:31.000Z",
-      "flagsHigh": 0,
-      "flagsMedium": 4,
-      "flagsLow": 0,
-      "prsUnchecked": 0,
-      "pointsAtRisk": 800
-    },
-    {
-      "contributor": "sammycee769",
-      "profileUrl": "https://github.com/sammycee769",
-      "pointsEarned": 800,
-      "issuesClosed": 4,
-      "avgPointsPerIssue": 200.0,
-      "reposCount": 1,
-      "reposContributedTo": [
-        "ekwe7/soroban-sentinel"
-      ],
-      "complexityBreakdown": {
-        "large": 4
-      },
-      "firstClosedAt": "2026-11-22T18:53:08.000Z",
-      "lastClosedAt": "2026-11-22T18:53:11.000Z",
       "flagsHigh": 0,
       "flagsMedium": 4,
       "flagsLow": 0,
@@ -81424,6 +81632,27 @@
       },
       "firstClosedAt": "2026-11-21T17:33:50.000Z",
       "lastClosedAt": "2026-11-23T02:18:27.000Z",
+      "flagsHigh": 0,
+      "flagsMedium": 2,
+      "flagsLow": 0,
+      "prsUnchecked": 0,
+      "pointsAtRisk": 400
+    },
+    {
+      "contributor": "jeffyyyoo",
+      "profileUrl": "https://github.com/jeffyyyoo",
+      "pointsEarned": 400,
+      "issuesClosed": 2,
+      "avgPointsPerIssue": 200.0,
+      "reposCount": 1,
+      "reposContributedTo": [
+        "StellarState/SS-backend"
+      ],
+      "complexityBreakdown": {
+        "large": 2
+      },
+      "firstClosedAt": "2026-11-21T08:22:53.000Z",
+      "lastClosedAt": "2026-11-21T08:22:54.000Z",
       "flagsHigh": 0,
       "flagsMedium": 2,
       "flagsLow": 0,
@@ -88542,10 +88771,10 @@
       "pointsAtRisk": 100
     }
   ],
-  "contributorsCount": 3469,
+  "contributorsCount": 3470,
   "perRepo": {
-    "totalRepos": 856,
-    "enrolledRepos": 932,
+    "totalRepos": 855,
+    "enrolledRepos": 931,
     "topRepos": [
       {
         "repo": "ritik4ever/stellar-portfolio-rebalancer",
@@ -90318,24 +90547,6 @@
         "tags": []
       },
       {
-        "repo": "suplex-deal/Trustchain-contracts",
-        "repoUrl": "https://github.com/suplex-deal/Trustchain-contracts",
-        "org": "suplex-deal",
-        "openIssues": 4,
-        "unassignedOpen": 0,
-        "closedInWave": 121,
-        "pointsScored": 24200,
-        "distinctContributors": 32,
-        "avgTimeToCloseHours": 175.13,
-        "medianTimeToCloseHours": 175.11,
-        "pointsBudget": 25000,
-        "pointsUsed": 800,
-        "pointsRemaining": 24200,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "Konfirm-xyz/konfirm-backend",
         "repoUrl": "https://github.com/Konfirm-xyz/konfirm-backend",
         "org": "Konfirm-xyz",
@@ -90418,6 +90629,24 @@
         "distinctContributors": 31,
         "avgTimeToCloseHours": 71.84,
         "medianTimeToCloseHours": 78.18,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "suplex-deal/Trustchain-contracts",
+        "repoUrl": "https://github.com/suplex-deal/Trustchain-contracts",
+        "org": "suplex-deal",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 121,
+        "pointsScored": 24200,
+        "distinctContributors": 31,
+        "avgTimeToCloseHours": 175.13,
+        "medianTimeToCloseHours": 175.11,
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
@@ -91128,24 +91357,6 @@
         "tags": []
       },
       {
-        "repo": "godwinishaku506-hub/stellar-CrowdPay--Blockchain",
-        "repoUrl": "https://github.com/godwinishaku506-hub/stellar-CrowdPay--Blockchain",
-        "org": "godwinishaku506-hub",
-        "openIssues": 2,
-        "unassignedOpen": 0,
-        "closedInWave": 117,
-        "pointsScored": 23400,
-        "distinctContributors": 31,
-        "avgTimeToCloseHours": 137.36,
-        "medianTimeToCloseHours": 74.79,
-        "pointsBudget": 25000,
-        "pointsUsed": 400,
-        "pointsRemaining": 24600,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "EbzyJones/StellarFox",
         "repoUrl": "https://github.com/EbzyJones/StellarFox",
         "org": "EbzyJones",
@@ -91174,6 +91385,24 @@
         "distinctContributors": 37,
         "avgTimeToCloseHours": 353.6,
         "medianTimeToCloseHours": 306.46,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "godwinishaku506-hub/stellar-CrowdPay--Blockchain",
+        "repoUrl": "https://github.com/godwinishaku506-hub/stellar-CrowdPay--Blockchain",
+        "org": "godwinishaku506-hub",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 117,
+        "pointsScored": 23400,
+        "distinctContributors": 30,
+        "avgTimeToCloseHours": 137.36,
+        "medianTimeToCloseHours": 74.79,
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
@@ -91815,7 +92044,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "repoUrl": "https://github.com/zkpayroll/zk-payroll-contracts",
         "org": "zkpayroll",
-        "openIssues": 20,
+        "openIssues": 18,
         "unassignedOpen": 0,
         "closedInWave": 114,
         "pointsScored": 22200,
@@ -91823,8 +92052,8 @@
         "avgTimeToCloseHours": 348.29,
         "medianTimeToCloseHours": 94.6,
         "pointsBudget": 25000,
-        "pointsUsed": 3200,
-        "pointsRemaining": 21800,
+        "pointsUsed": 2800,
+        "pointsRemaining": 22200,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -92131,6 +92360,24 @@
         "pointsBudget": 25000,
         "pointsUsed": 2000,
         "pointsRemaining": 23000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "plimsoll-protocol/plimsoll-contracts",
+        "repoUrl": "https://github.com/plimsoll-protocol/plimsoll-contracts",
+        "org": "plimsoll-protocol",
+        "openIssues": 9,
+        "unassignedOpen": 0,
+        "closedInWave": 108,
+        "pointsScored": 21600,
+        "distinctContributors": 36,
+        "avgTimeToCloseHours": 100.01,
+        "medianTimeToCloseHours": 73.84,
+        "pointsBudget": 25000,
+        "pointsUsed": 1800,
+        "pointsRemaining": 23200,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -92748,24 +92995,6 @@
         "tags": []
       },
       {
-        "repo": "plimsoll-protocol/plimsoll-contracts",
-        "repoUrl": "https://github.com/plimsoll-protocol/plimsoll-contracts",
-        "org": "plimsoll-protocol",
-        "openIssues": 9,
-        "unassignedOpen": 0,
-        "closedInWave": 104,
-        "pointsScored": 20800,
-        "distinctContributors": 35,
-        "avgTimeToCloseHours": 98.48,
-        "medianTimeToCloseHours": 73.84,
-        "pointsBudget": 25000,
-        "pointsUsed": 1800,
-        "pointsRemaining": 23200,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "C-Address-Onboarding-Bridge/C-Address-Onboarding-Bridge--Contract",
         "repoUrl": "https://github.com/C-Address-Onboarding-Bridge/C-Address-Onboarding-Bridge--Contract",
         "org": "C-Address-Onboarding-Bridge",
@@ -92838,24 +93067,6 @@
         "tags": []
       },
       {
-        "repo": "StreamFi-x/streamfi-frontend",
-        "repoUrl": "https://github.com/StreamFi-x/streamfi-frontend",
-        "org": "StreamFi-x",
-        "openIssues": 13,
-        "unassignedOpen": 0,
-        "closedInWave": 103,
-        "pointsScored": 20600,
-        "distinctContributors": 36,
-        "avgTimeToCloseHours": 504.14,
-        "medianTimeToCloseHours": 763.07,
-        "pointsBudget": 25000,
-        "pointsUsed": 2350,
-        "pointsRemaining": 22650,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "ritik4ever/stellar-bounty-board",
         "repoUrl": "https://github.com/ritik4ever/stellar-bounty-board",
         "org": "ritik4ever",
@@ -92913,16 +93124,16 @@
         "repo": "zkpayroll/zk-payroll-dashboard",
         "repoUrl": "https://github.com/zkpayroll/zk-payroll-dashboard",
         "org": "zkpayroll",
-        "openIssues": 7,
+        "openIssues": 6,
         "unassignedOpen": 1,
         "closedInWave": 103,
         "pointsScored": 20400,
-        "distinctContributors": 47,
+        "distinctContributors": 46,
         "avgTimeToCloseHours": 531.66,
         "medianTimeToCloseHours": 769.36,
         "pointsBudget": 25000,
-        "pointsUsed": 400,
-        "pointsRemaining": 24600,
+        "pointsUsed": 200,
+        "pointsRemaining": 24800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -93291,16 +93502,16 @@
         "repo": "Stellar-songifi/lyricsflip-toolkit",
         "repoUrl": "https://github.com/Stellar-songifi/lyricsflip-toolkit",
         "org": "Stellar-songifi",
-        "openIssues": 7,
+        "openIssues": 3,
         "unassignedOpen": 0,
         "closedInWave": 99,
         "pointsScored": 19800,
-        "distinctContributors": 33,
+        "distinctContributors": 32,
         "avgTimeToCloseHours": 1002.95,
         "medianTimeToCloseHours": 983.11,
         "pointsBudget": 25000,
-        "pointsUsed": 1400,
-        "pointsRemaining": 23600,
+        "pointsUsed": 600,
+        "pointsRemaining": 24400,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -93720,19 +93931,37 @@
         "tags": []
       },
       {
+        "repo": "Feyisara2108/stellargive",
+        "repoUrl": "https://github.com/Feyisara2108/stellargive",
+        "org": "Feyisara2108",
+        "openIssues": 4,
+        "unassignedOpen": 0,
+        "closedInWave": 95,
+        "pointsScored": 19000,
+        "distinctContributors": 26,
+        "avgTimeToCloseHours": 213.14,
+        "medianTimeToCloseHours": 135.0,
+        "pointsBudget": 25000,
+        "pointsUsed": 800,
+        "pointsRemaining": 24200,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "accesslayerorg/accesslayer-client",
         "repoUrl": "https://github.com/accesslayerorg/accesslayer-client",
         "org": "accesslayerorg",
-        "openIssues": 31,
+        "openIssues": 30,
         "unassignedOpen": 10,
         "closedInWave": 104,
         "pointsScored": 18950,
-        "distinctContributors": 64,
+        "distinctContributors": 63,
         "avgTimeToCloseHours": 225.78,
         "medianTimeToCloseHours": 39.47,
         "pointsBudget": 25000,
-        "pointsUsed": 2950,
-        "pointsRemaining": 22050,
+        "pointsUsed": 2750,
+        "pointsRemaining": 22250,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -93751,6 +93980,24 @@
         "pointsBudget": 25000,
         "pointsUsed": 750,
         "pointsRemaining": 24250,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "starboytiimz/procuresettle",
+        "repoUrl": "https://github.com/starboytiimz/procuresettle",
+        "org": "starboytiimz",
+        "openIssues": 1,
+        "unassignedOpen": 0,
+        "closedInWave": 94,
+        "pointsScored": 18800,
+        "distinctContributors": 26,
+        "avgTimeToCloseHours": 71.45,
+        "medianTimeToCloseHours": 75.21,
+        "pointsBudget": 25000,
+        "pointsUsed": 200,
+        "pointsRemaining": 24800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -94003,24 +94250,6 @@
         "pointsBudget": 25000,
         "pointsUsed": 1000,
         "pointsRemaining": 24000,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "starboytiimz/procuresettle",
-        "repoUrl": "https://github.com/starboytiimz/procuresettle",
-        "org": "starboytiimz",
-        "openIssues": 1,
-        "unassignedOpen": 0,
-        "closedInWave": 90,
-        "pointsScored": 18000,
-        "distinctContributors": 25,
-        "avgTimeToCloseHours": 71.7,
-        "medianTimeToCloseHours": 75.23,
-        "pointsBudget": 25000,
-        "pointsUsed": 200,
-        "pointsRemaining": 24800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -94368,32 +94597,14 @@
         "tags": []
       },
       {
-        "repo": "Feyisara2108/stellargive",
-        "repoUrl": "https://github.com/Feyisara2108/stellargive",
-        "org": "Feyisara2108",
-        "openIssues": 4,
-        "unassignedOpen": 0,
-        "closedInWave": 87,
-        "pointsScored": 17400,
-        "distinctContributors": 24,
-        "avgTimeToCloseHours": 225.41,
-        "medianTimeToCloseHours": 135.06,
-        "pointsBudget": 25000,
-        "pointsUsed": 800,
-        "pointsRemaining": 24200,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "frienzy514-png/stellar-TrueStub",
         "repoUrl": "https://github.com/frienzy514-png/stellar-TrueStub",
         "org": "frienzy514-png",
         "openIssues": 1,
-        "unassignedOpen": 0,
+        "unassignedOpen": 1,
         "closedInWave": 87,
         "pointsScored": 17400,
-        "distinctContributors": 25,
+        "distinctContributors": 24,
         "avgTimeToCloseHours": 86.79,
         "medianTimeToCloseHours": 70.13,
         "pointsBudget": 25000,
@@ -94494,24 +94705,6 @@
         "tags": []
       },
       {
-        "repo": "StellarHyperion/stellarhyperion-contracts",
-        "repoUrl": "https://github.com/StellarHyperion/stellarhyperion-contracts",
-        "org": "StellarHyperion",
-        "openIssues": 2,
-        "unassignedOpen": 1,
-        "closedInWave": 85,
-        "pointsScored": 17000,
-        "distinctContributors": 39,
-        "avgTimeToCloseHours": 210.15,
-        "medianTimeToCloseHours": 194.32,
-        "pointsBudget": 25000,
-        "pointsUsed": 400,
-        "pointsRemaining": 24600,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "mux-labs/mux-contracts",
         "repoUrl": "https://github.com/mux-labs/mux-contracts",
         "org": "mux-labs",
@@ -94558,6 +94751,24 @@
         "distinctContributors": 22,
         "avgTimeToCloseHours": 21.74,
         "medianTimeToCloseHours": 20.63,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "StellarHyperion/stellarhyperion-contracts",
+        "repoUrl": "https://github.com/StellarHyperion/stellarhyperion-contracts",
+        "org": "StellarHyperion",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 85,
+        "pointsScored": 17000,
+        "distinctContributors": 38,
+        "avgTimeToCloseHours": 210.15,
+        "medianTimeToCloseHours": 194.32,
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
@@ -95038,7 +95249,7 @@
         "repoUrl": "https://github.com/StellerCraft/craft",
         "org": "StellerCraft",
         "openIssues": 5,
-        "unassignedOpen": 0,
+        "unassignedOpen": 3,
         "closedInWave": 83,
         "pointsScored": 16200,
         "distinctContributors": 26,
@@ -95307,7 +95518,7 @@
         "repo": "Savitura/crowdpay",
         "repoUrl": "https://github.com/Savitura/crowdpay",
         "org": "Savitura",
-        "openIssues": 70,
+        "openIssues": 68,
         "unassignedOpen": 2,
         "closedInWave": 78,
         "pointsScored": 15600,
@@ -95315,8 +95526,8 @@
         "avgTimeToCloseHours": 153.38,
         "medianTimeToCloseHours": 64.31,
         "pointsBudget": 25000,
-        "pointsUsed": 7500,
-        "pointsRemaining": 17500,
+        "pointsUsed": 7100,
+        "pointsRemaining": 17900,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -95443,6 +95654,42 @@
         "pointsBudget": 25000,
         "pointsUsed": 1000,
         "pointsRemaining": 24000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "Agri-fund/agri-fi",
+        "repoUrl": "https://github.com/Agri-fund/agri-fi",
+        "org": "Agri-fund",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 77,
+        "pointsScored": 15400,
+        "distinctContributors": 23,
+        "avgTimeToCloseHours": 221.6,
+        "medianTimeToCloseHours": 60.19,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "posture-sec/airlock",
+        "repoUrl": "https://github.com/posture-sec/airlock",
+        "org": "posture-sec",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 77,
+        "pointsScored": 15400,
+        "distinctContributors": 20,
+        "avgTimeToCloseHours": 203.7,
+        "medianTimeToCloseHours": 188.97,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -95952,24 +96199,6 @@
         "tags": []
       },
       {
-        "repo": "posture-sec/airlock",
-        "repoUrl": "https://github.com/posture-sec/airlock",
-        "org": "posture-sec",
-        "openIssues": 0,
-        "unassignedOpen": 0,
-        "closedInWave": 73,
-        "pointsScored": 14600,
-        "distinctContributors": 19,
-        "avgTimeToCloseHours": 204.96,
-        "medianTimeToCloseHours": 188.99,
-        "pointsBudget": 25000,
-        "pointsUsed": 0,
-        "pointsRemaining": 25000,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "RWA-ToolKit/stellar-rwa-api-docs",
         "repoUrl": "https://github.com/RWA-ToolKit/stellar-rwa-api-docs",
         "org": "RWA-ToolKit",
@@ -96153,16 +96382,16 @@
         "repo": "Savitura/Savitools",
         "repoUrl": "https://github.com/Savitura/Savitools",
         "org": "Savitura",
-        "openIssues": 58,
+        "openIssues": 56,
         "unassignedOpen": 6,
         "closedInWave": 71,
         "pointsScored": 14200,
-        "distinctContributors": 57,
+        "distinctContributors": 55,
         "avgTimeToCloseHours": 222.24,
         "medianTimeToCloseHours": 64.93,
         "pointsBudget": 25000,
-        "pointsUsed": 9800,
-        "pointsRemaining": 15200,
+        "pointsUsed": 9400,
+        "pointsRemaining": 15600,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -96415,6 +96644,24 @@
         "pointsBudget": 25000,
         "pointsUsed": 9400,
         "pointsRemaining": 15600,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "Obiajulu-gif/vaultquest-archive",
+        "repoUrl": "https://github.com/Obiajulu-gif/vaultquest-archive",
+        "org": "Obiajulu-gif",
+        "openIssues": 26,
+        "unassignedOpen": 7,
+        "closedInWave": 68,
+        "pointsScored": 13600,
+        "distinctContributors": 28,
+        "avgTimeToCloseHours": 109.79,
+        "medianTimeToCloseHours": 96.06,
+        "pointsBudget": 25000,
+        "pointsUsed": 4200,
+        "pointsRemaining": 20800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -96855,7 +97102,7 @@
         "repo": "ToluLabs/StellarCred",
         "repoUrl": "https://github.com/ToluLabs/StellarCred",
         "org": "ToluLabs",
-        "openIssues": 66,
+        "openIssues": 65,
         "unassignedOpen": 14,
         "closedInWave": 73,
         "pointsScored": 13100,
@@ -96863,8 +97110,8 @@
         "avgTimeToCloseHours": 333.26,
         "medianTimeToCloseHours": 81.38,
         "pointsBudget": 25000,
-        "pointsUsed": 9800,
-        "pointsRemaining": 15200,
+        "pointsUsed": 9600,
+        "pointsRemaining": 15400,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -96996,24 +97243,6 @@
         "tags": []
       },
       {
-        "repo": "Obiajulu-gif/vaultquest-archive",
-        "repoUrl": "https://github.com/Obiajulu-gif/vaultquest-archive",
-        "org": "Obiajulu-gif",
-        "openIssues": 26,
-        "unassignedOpen": 7,
-        "closedInWave": 64,
-        "pointsScored": 12800,
-        "distinctContributors": 27,
-        "avgTimeToCloseHours": 115.18,
-        "medianTimeToCloseHours": 97.53,
-        "pointsBudget": 25000,
-        "pointsUsed": 4200,
-        "pointsRemaining": 20800,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "StellarLock/StellarLock",
         "repoUrl": "https://github.com/StellarLock/StellarLock",
         "org": "StellarLock",
@@ -97078,6 +97307,24 @@
         "distinctContributors": 16,
         "avgTimeToCloseHours": 757.33,
         "medianTimeToCloseHours": 914.91,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "Meet-hybrid/soroban-forge",
+        "repoUrl": "https://github.com/Meet-hybrid/soroban-forge",
+        "org": "Meet-hybrid",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 64,
+        "pointsScored": 12800,
+        "distinctContributors": 21,
+        "avgTimeToCloseHours": 125.86,
+        "medianTimeToCloseHours": 104.01,
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
@@ -97248,24 +97495,6 @@
         "tags": []
       },
       {
-        "repo": "Meet-hybrid/soroban-forge",
-        "repoUrl": "https://github.com/Meet-hybrid/soroban-forge",
-        "org": "Meet-hybrid",
-        "openIssues": 0,
-        "unassignedOpen": 0,
-        "closedInWave": 63,
-        "pointsScored": 12600,
-        "distinctContributors": 21,
-        "avgTimeToCloseHours": 123.2,
-        "medianTimeToCloseHours": 104.01,
-        "pointsBudget": 25000,
-        "pointsUsed": 0,
-        "pointsRemaining": 25000,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "mercato-supply-chain/mercato-dapp",
         "repoUrl": "https://github.com/mercato-supply-chain/mercato-dapp",
         "org": "mercato-supply-chain",
@@ -97376,24 +97605,6 @@
         "tags": []
       },
       {
-        "repo": "Agri-fund/agri-fi",
-        "repoUrl": "https://github.com/Agri-fund/agri-fi",
-        "org": "Agri-fund",
-        "openIssues": 0,
-        "unassignedOpen": 0,
-        "closedInWave": 61,
-        "pointsScored": 12200,
-        "distinctContributors": 17,
-        "avgTimeToCloseHours": 271.1,
-        "medianTimeToCloseHours": 145.49,
-        "pointsBudget": 25000,
-        "pointsUsed": 0,
-        "pointsRemaining": 25000,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "Emmyt24/nova-launch",
         "repoUrl": "https://github.com/Emmyt24/nova-launch",
         "org": "Emmyt24",
@@ -97461,6 +97672,24 @@
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "Parcel-Protocol/inqutum",
+        "repoUrl": "https://github.com/Parcel-Protocol/inqutum",
+        "org": "Parcel-Protocol",
+        "openIssues": 41,
+        "unassignedOpen": 10,
+        "closedInWave": 60,
+        "pointsScored": 12000,
+        "distinctContributors": 28,
+        "avgTimeToCloseHours": 175.51,
+        "medianTimeToCloseHours": 67.01,
+        "pointsBudget": 25000,
+        "pointsUsed": 5000,
+        "pointsRemaining": 20000,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -97542,15 +97771,15 @@
         "repoUrl": "https://github.com/akkuea/akkuea",
         "org": "akkuea",
         "openIssues": 8,
-        "unassignedOpen": 1,
+        "unassignedOpen": 5,
         "closedInWave": 18,
         "pointsScored": 11800,
-        "distinctContributors": 19,
+        "distinctContributors": 18,
         "avgTimeToCloseHours": 233.81,
         "medianTimeToCloseHours": 189.18,
         "pointsBudget": 25000,
-        "pointsUsed": 1450,
-        "pointsRemaining": 23550,
+        "pointsUsed": 1050,
+        "pointsRemaining": 23950,
         "pointsMultiplier": 4,
         "isFeatured": true,
         "tags": []
@@ -97790,24 +98019,6 @@
         "tags": []
       },
       {
-        "repo": "Parcel-Protocol/inqutum",
-        "repoUrl": "https://github.com/Parcel-Protocol/inqutum",
-        "org": "Parcel-Protocol",
-        "openIssues": 41,
-        "unassignedOpen": 10,
-        "closedInWave": 56,
-        "pointsScored": 11200,
-        "distinctContributors": 27,
-        "avgTimeToCloseHours": 186.37,
-        "medianTimeToCloseHours": 69.64,
-        "pointsBudget": 25000,
-        "pointsUsed": 5000,
-        "pointsRemaining": 20000,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "FinesseStudioLab/Trivela",
         "repoUrl": "https://github.com/FinesseStudioLab/Trivela",
         "org": "FinesseStudioLab",
@@ -97829,16 +98040,16 @@
         "repo": "Traqora/Traqora",
         "repoUrl": "https://github.com/Traqora/Traqora",
         "org": "Traqora",
-        "openIssues": 25,
+        "openIssues": 22,
         "unassignedOpen": 1,
         "closedInWave": 56,
         "pointsScored": 11200,
-        "distinctContributors": 25,
+        "distinctContributors": 24,
         "avgTimeToCloseHours": 295.33,
         "medianTimeToCloseHours": 145.47,
         "pointsBudget": 25000,
-        "pointsUsed": 5000,
-        "pointsRemaining": 20000,
+        "pointsUsed": 4400,
+        "pointsRemaining": 20600,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -97955,16 +98166,16 @@
         "repo": "accesslayerorg/accesslayer-contracts",
         "repoUrl": "https://github.com/accesslayerorg/accesslayer-contracts",
         "org": "accesslayerorg",
-        "openIssues": 28,
+        "openIssues": 25,
         "unassignedOpen": 2,
         "closedInWave": 58,
         "pointsScored": 11050,
-        "distinctContributors": 45,
+        "distinctContributors": 42,
         "avgTimeToCloseHours": 492.7,
         "medianTimeToCloseHours": 63.85,
         "pointsBudget": 25000,
-        "pointsUsed": 3950,
-        "pointsRemaining": 21050,
+        "pointsUsed": 3400,
+        "pointsRemaining": 21600,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -98458,6 +98669,24 @@
         ]
       },
       {
+        "repo": "StellarState/SS-backend",
+        "repoUrl": "https://github.com/StellarState/SS-backend",
+        "org": "StellarState",
+        "openIssues": 8,
+        "unassignedOpen": 3,
+        "closedInWave": 58,
+        "pointsScored": 10000,
+        "distinctContributors": 23,
+        "avgTimeToCloseHours": 151.88,
+        "medianTimeToCloseHours": 115.66,
+        "pointsBudget": 25000,
+        "pointsUsed": 1100,
+        "pointsRemaining": 23900,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "Octo-Protocol-org/Octo-Protocol",
         "repoUrl": "https://github.com/Octo-Protocol-org/Octo-Protocol",
         "org": "Octo-Protocol-org",
@@ -98543,24 +98772,6 @@
         "pointsBudget": 25000,
         "pointsUsed": 4800,
         "pointsRemaining": 20200,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "StellarState/SS-backend",
-        "repoUrl": "https://github.com/StellarState/SS-backend",
-        "org": "StellarState",
-        "openIssues": 8,
-        "unassignedOpen": 3,
-        "closedInWave": 56,
-        "pointsScored": 9600,
-        "distinctContributors": 22,
-        "avgTimeToCloseHours": 156.5,
-        "medianTimeToCloseHours": 118.72,
-        "pointsBudget": 25000,
-        "pointsUsed": 1100,
-        "pointsRemaining": 23900,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -98928,24 +99139,6 @@
         "tags": []
       },
       {
-        "repo": "OracleDesk/OracleDesk-Backend",
-        "repoUrl": "https://github.com/OracleDesk/OracleDesk-Backend",
-        "org": "OracleDesk",
-        "openIssues": 9,
-        "unassignedOpen": 0,
-        "closedInWave": 46,
-        "pointsScored": 9000,
-        "distinctContributors": 15,
-        "avgTimeToCloseHours": 133.02,
-        "medianTimeToCloseHours": 69.44,
-        "pointsBudget": 25000,
-        "pointsUsed": 1800,
-        "pointsRemaining": 23200,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "StellarLend/stellarlend-contracts",
         "repoUrl": "https://github.com/StellarLend/stellarlend-contracts",
         "org": "StellarLend",
@@ -98959,6 +99152,24 @@
         "pointsBudget": 25000,
         "pointsUsed": 900,
         "pointsRemaining": 24100,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "OracleDesk/OracleDesk-Backend",
+        "repoUrl": "https://github.com/OracleDesk/OracleDesk-Backend",
+        "org": "OracleDesk",
+        "openIssues": 5,
+        "unassignedOpen": 0,
+        "closedInWave": 46,
+        "pointsScored": 9000,
+        "distinctContributors": 14,
+        "avgTimeToCloseHours": 133.02,
+        "medianTimeToCloseHours": 69.44,
+        "pointsBudget": 25000,
+        "pointsUsed": 1000,
+        "pointsRemaining": 24000,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -99221,16 +99432,16 @@
         "repo": "Neurowealth/NeuroWealth-Smartcontract",
         "repoUrl": "https://github.com/Neurowealth/NeuroWealth-Smartcontract",
         "org": "Neurowealth",
-        "openIssues": 21,
+        "openIssues": 17,
         "unassignedOpen": 2,
         "closedInWave": 42,
         "pointsScored": 8400,
-        "distinctContributors": 27,
+        "distinctContributors": 26,
         "avgTimeToCloseHours": 101.97,
         "medianTimeToCloseHours": 88.48,
         "pointsBudget": 25000,
-        "pointsUsed": 4000,
-        "pointsRemaining": 21000,
+        "pointsUsed": 3200,
+        "pointsRemaining": 21800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -99311,16 +99522,16 @@
         "repo": "Calebux/SYNCRO",
         "repoUrl": "https://github.com/Calebux/SYNCRO",
         "org": "Calebux",
-        "openIssues": 68,
+        "openIssues": 64,
         "unassignedOpen": 22,
         "closedInWave": 43,
         "pointsScored": 8300,
-        "distinctContributors": 43,
+        "distinctContributors": 42,
         "avgTimeToCloseHours": 170.85,
         "medianTimeToCloseHours": 178.67,
         "pointsBudget": 25000,
-        "pointsUsed": 9700,
-        "pointsRemaining": 15300,
+        "pointsUsed": 8900,
+        "pointsRemaining": 16100,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -99637,7 +99848,7 @@
         "repo": "Divinity-Labs/Lens",
         "repoUrl": "https://github.com/Divinity-Labs/Lens",
         "org": "Divinity-Labs",
-        "openIssues": 98,
+        "openIssues": 97,
         "unassignedOpen": 47,
         "closedInWave": 54,
         "pointsScored": 7450,
@@ -99645,8 +99856,8 @@
         "avgTimeToCloseHours": 261.38,
         "medianTimeToCloseHours": 182.32,
         "pointsBudget": 25000,
-        "pointsUsed": 12400,
-        "pointsRemaining": 12600,
+        "pointsUsed": 12200,
+        "pointsRemaining": 12800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -99683,6 +99894,24 @@
         "pointsBudget": 25000,
         "pointsUsed": 5200,
         "pointsRemaining": 19800,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "AstronLabs/remitMortage",
+        "repoUrl": "https://github.com/AstronLabs/remitMortage",
+        "org": "AstronLabs",
+        "openIssues": 4,
+        "unassignedOpen": 0,
+        "closedInWave": 36,
+        "pointsScored": 7200,
+        "distinctContributors": 10,
+        "avgTimeToCloseHours": 111.03,
+        "medianTimeToCloseHours": 81.71,
+        "pointsBudget": 25000,
+        "pointsUsed": 800,
+        "pointsRemaining": 24200,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -99997,16 +100226,16 @@
         "repo": "StellarHyperion/stellarhyperion-backend",
         "repoUrl": "https://github.com/StellarHyperion/stellarhyperion-backend",
         "org": "StellarHyperion",
-        "openIssues": 3,
+        "openIssues": 0,
         "unassignedOpen": 0,
         "closedInWave": 30,
         "pointsScored": 6000,
-        "distinctContributors": 16,
+        "distinctContributors": 15,
         "avgTimeToCloseHours": 226.16,
         "medianTimeToCloseHours": 234.76,
         "pointsBudget": 25000,
-        "pointsUsed": 600,
-        "pointsRemaining": 24400,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -100043,24 +100272,6 @@
         "pointsBudget": 25000,
         "pointsUsed": 18400,
         "pointsRemaining": 6600,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "AstronLabs/remitMortage",
-        "repoUrl": "https://github.com/AstronLabs/remitMortage",
-        "org": "AstronLabs",
-        "openIssues": 4,
-        "unassignedOpen": 0,
-        "closedInWave": 29,
-        "pointsScored": 5800,
-        "distinctContributors": 9,
-        "avgTimeToCloseHours": 120.45,
-        "medianTimeToCloseHours": 93.94,
-        "pointsBudget": 25000,
-        "pointsUsed": 800,
-        "pointsRemaining": 24200,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -100246,6 +100457,24 @@
         "tags": []
       },
       {
+        "repo": "Miracle656/veil",
+        "repoUrl": "https://github.com/Miracle656/veil",
+        "org": "Miracle656",
+        "openIssues": 121,
+        "unassignedOpen": 34,
+        "closedInWave": 38,
+        "pointsScored": 5400,
+        "distinctContributors": 66,
+        "avgTimeToCloseHours": 636.67,
+        "medianTimeToCloseHours": 582.12,
+        "pointsBudget": 25000,
+        "pointsUsed": 13950,
+        "pointsRemaining": 11050,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "CodeGirlsInc/FrieghtFlow",
         "repoUrl": "https://github.com/CodeGirlsInc/FrieghtFlow",
         "org": "CodeGirlsInc",
@@ -100295,24 +100524,6 @@
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "Miracle656/veil",
-        "repoUrl": "https://github.com/Miracle656/veil",
-        "org": "Miracle656",
-        "openIssues": 125,
-        "unassignedOpen": 34,
-        "closedInWave": 37,
-        "pointsScored": 5200,
-        "distinctContributors": 66,
-        "avgTimeToCloseHours": 632.55,
-        "medianTimeToCloseHours": 578.55,
-        "pointsBudget": 25000,
-        "pointsUsed": 14550,
-        "pointsRemaining": 10450,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -101278,6 +101489,24 @@
         "tags": []
       },
       {
+        "repo": "thisisouvik/trustlend-stellar",
+        "repoUrl": "https://github.com/thisisouvik/trustlend-stellar",
+        "org": "thisisouvik",
+        "openIssues": 40,
+        "unassignedOpen": 40,
+        "closedInWave": 15,
+        "pointsScored": 3000,
+        "distinctContributors": 4,
+        "avgTimeToCloseHours": 533.96,
+        "medianTimeToCloseHours": 740.47,
+        "pointsBudget": 25000,
+        "pointsUsed": 8000,
+        "pointsRemaining": 17000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "Agrisettle/HarvestLock",
         "repoUrl": "https://github.com/Agrisettle/HarvestLock",
         "org": "Agrisettle",
@@ -101324,24 +101553,6 @@
         "distinctContributors": 5,
         "avgTimeToCloseHours": 126.79,
         "medianTimeToCloseHours": 146.82,
-        "pointsBudget": 25000,
-        "pointsUsed": 0,
-        "pointsRemaining": 25000,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "thisisouvik/trustlend-stellar",
-        "repoUrl": "https://github.com/thisisouvik/trustlend-stellar",
-        "org": "thisisouvik",
-        "openIssues": 0,
-        "unassignedOpen": 0,
-        "closedInWave": 15,
-        "pointsScored": 3000,
-        "distinctContributors": 4,
-        "avgTimeToCloseHours": 533.96,
-        "medianTimeToCloseHours": 740.47,
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
@@ -101628,10 +101839,10 @@
         "repoUrl": "https://github.com/safetrustcr/landing-SafeTrust",
         "org": "safetrustcr",
         "openIssues": 2,
-        "unassignedOpen": 0,
+        "unassignedOpen": 2,
         "closedInWave": 10,
         "pointsScored": 2000,
-        "distinctContributors": 11,
+        "distinctContributors": 9,
         "avgTimeToCloseHours": 56.81,
         "medianTimeToCloseHours": 44.44,
         "pointsBudget": 25000,
@@ -101750,24 +101961,6 @@
         "tags": []
       },
       {
-        "repo": "dotandev/hintents",
-        "repoUrl": "https://github.com/dotandev/hintents",
-        "org": "dotandev",
-        "openIssues": 9,
-        "unassignedOpen": 0,
-        "closedInWave": 8,
-        "pointsScored": 1600,
-        "distinctContributors": 10,
-        "avgTimeToCloseHours": 263.56,
-        "medianTimeToCloseHours": 264.7,
-        "pointsBudget": 25000,
-        "pointsUsed": 1800,
-        "pointsRemaining": 23200,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "MergeFi/backend",
         "repoUrl": "https://github.com/MergeFi/backend",
         "org": "MergeFi",
@@ -101778,6 +101971,24 @@
         "distinctContributors": 7,
         "avgTimeToCloseHours": 238.64,
         "medianTimeToCloseHours": 238.64,
+        "pointsBudget": 25000,
+        "pointsUsed": 1000,
+        "pointsRemaining": 24000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "dotandev/hintents",
+        "repoUrl": "https://github.com/dotandev/hintents",
+        "org": "dotandev",
+        "openIssues": 5,
+        "unassignedOpen": 0,
+        "closedInWave": 8,
+        "pointsScored": 1600,
+        "distinctContributors": 10,
+        "avgTimeToCloseHours": 263.56,
+        "medianTimeToCloseHours": 264.7,
         "pointsBudget": 25000,
         "pointsUsed": 1000,
         "pointsRemaining": 24000,
@@ -102484,24 +102695,6 @@
         ]
       },
       {
-        "repo": "StellarHyperion/stellarhyperion-frontend",
-        "repoUrl": "https://github.com/StellarHyperion/stellarhyperion-frontend",
-        "org": "StellarHyperion",
-        "openIssues": 4,
-        "unassignedOpen": 0,
-        "closedInWave": 1,
-        "pointsScored": 200,
-        "distinctContributors": 2,
-        "avgTimeToCloseHours": 200.17,
-        "medianTimeToCloseHours": 200.17,
-        "pointsBudget": 25000,
-        "pointsUsed": 800,
-        "pointsRemaining": 24200,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "MindFlowInteractive/quest-service",
         "repoUrl": "https://github.com/MindFlowInteractive/quest-service",
         "org": "MindFlowInteractive",
@@ -102556,6 +102749,24 @@
         "tags": []
       },
       {
+        "repo": "StellarHyperion/stellarhyperion-frontend",
+        "repoUrl": "https://github.com/StellarHyperion/stellarhyperion-frontend",
+        "org": "StellarHyperion",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 1,
+        "pointsScored": 200,
+        "distinctContributors": 1,
+        "avgTimeToCloseHours": 200.17,
+        "medianTimeToCloseHours": 200.17,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "Dione-b/caatinga",
         "repoUrl": "https://github.com/Dione-b/caatinga",
         "org": "Dione-b",
@@ -102596,10 +102807,10 @@
         "repoUrl": "https://github.com/Emmy123222/Stellar-MarketPay-",
         "org": "Emmy123222",
         "openIssues": 133,
-        "unassignedOpen": 12,
+        "unassignedOpen": 13,
         "closedInWave": 0,
         "pointsScored": 0,
-        "distinctContributors": 65,
+        "distinctContributors": 64,
         "avgTimeToCloseHours": null,
         "medianTimeToCloseHours": null,
         "pointsBudget": 25000,
@@ -104013,21 +104224,21 @@
   },
   "waveEconomics": {
     "budgetUSD": 75000.0,
-    "usdPerPoint": 0.006469,
-    "usdPerPointAtMax": 0.005719,
-    "projectedFinalScoredPts": 11593000,
-    "projectedUsdPerPoint": 0.006469,
+    "usdPerPoint": 0.006475,
+    "usdPerPointAtMax": 0.005727,
+    "projectedFinalScoredPts": 11583400,
+    "projectedUsdPerPoint": 0.006475,
     "waveDurationHours": 168.0,
     "elapsedHours": 168.0,
     "concentration": {
       "top1pctShare": 4.1,
-      "top10pctShare": 29.29,
+      "top10pctShare": 29.3,
       "top3Share": 0.42,
       "top10Share": 1.3,
-      "medianPoints": 2600,
-      "meanPoints": 3341.16,
+      "medianPoints": 2600.0,
+      "meanPoints": 3337.44,
       "longTailUnder100pts": 0,
-      "attributedPoints": 11590500,
+      "attributedPoints": 11580900,
       "unattributedPoints": 2500,
       "unattributedIssues": 13
     },
@@ -104035,131 +104246,131 @@
       {
         "contributor": "nafiisatu",
         "pointsEarned": 16800,
-        "estimatedUSD": 108.69,
+        "estimatedUSD": 108.78,
         "shareOfScoredPct": 0.145
       },
       {
         "contributor": "Yormee-103",
         "pointsEarned": 16400,
-        "estimatedUSD": 106.1,
-        "shareOfScoredPct": 0.141
+        "estimatedUSD": 106.19,
+        "shareOfScoredPct": 0.142
       },
       {
         "contributor": "greyforreal",
         "pointsEarned": 15900,
-        "estimatedUSD": 102.86,
+        "estimatedUSD": 102.95,
         "shareOfScoredPct": 0.137
       },
       {
         "contributor": "Diyaq",
         "pointsEarned": 15200,
-        "estimatedUSD": 98.34,
+        "estimatedUSD": 98.42,
         "shareOfScoredPct": 0.131
       },
       {
         "contributor": "ussyalfaks",
         "pointsEarned": 15200,
-        "estimatedUSD": 98.34,
+        "estimatedUSD": 98.42,
         "shareOfScoredPct": 0.131
       },
       {
         "contributor": "dev-chinasa",
         "pointsEarned": 14400,
-        "estimatedUSD": 93.16,
+        "estimatedUSD": 93.24,
         "shareOfScoredPct": 0.124
       },
       {
         "contributor": "devsimze",
         "pointsEarned": 14400,
-        "estimatedUSD": 93.16,
+        "estimatedUSD": 93.24,
         "shareOfScoredPct": 0.124
       },
       {
         "contributor": "imagene-gene",
         "pointsEarned": 14400,
-        "estimatedUSD": 93.16,
+        "estimatedUSD": 93.24,
         "shareOfScoredPct": 0.124
       },
       {
         "contributor": "jayteemoney",
         "pointsEarned": 14400,
-        "estimatedUSD": 93.16,
+        "estimatedUSD": 93.24,
         "shareOfScoredPct": 0.124
       },
       {
         "contributor": "dreamgene-netizen",
         "pointsEarned": 14000,
-        "estimatedUSD": 90.57,
+        "estimatedUSD": 90.65,
         "shareOfScoredPct": 0.121
       },
       {
         "contributor": "fati-Onchain",
         "pointsEarned": 13800,
-        "estimatedUSD": 89.28,
+        "estimatedUSD": 89.35,
         "shareOfScoredPct": 0.119
       },
       {
         "contributor": "iamcracked-dev",
         "pointsEarned": 13800,
-        "estimatedUSD": 89.28,
+        "estimatedUSD": 89.35,
         "shareOfScoredPct": 0.119
       },
       {
         "contributor": "opascal221-design",
         "pointsEarned": 13800,
-        "estimatedUSD": 89.28,
+        "estimatedUSD": 89.35,
         "shareOfScoredPct": 0.119
       },
       {
         "contributor": "that-girl-kate",
         "pointsEarned": 13800,
-        "estimatedUSD": 89.28,
+        "estimatedUSD": 89.35,
         "shareOfScoredPct": 0.119
       },
       {
         "contributor": "daniel6yi8-gif",
         "pointsEarned": 13600,
-        "estimatedUSD": 87.98,
+        "estimatedUSD": 88.06,
         "shareOfScoredPct": 0.117
       },
       {
         "contributor": "edehvictor",
         "pointsEarned": 13600,
-        "estimatedUSD": 87.98,
+        "estimatedUSD": 88.06,
         "shareOfScoredPct": 0.117
       },
       {
         "contributor": "success-OG",
         "pointsEarned": 13600,
-        "estimatedUSD": 87.98,
+        "estimatedUSD": 88.06,
         "shareOfScoredPct": 0.117
       },
       {
         "contributor": "aniokedianne",
         "pointsEarned": 13400,
-        "estimatedUSD": 86.69,
+        "estimatedUSD": 86.76,
         "shareOfScoredPct": 0.116
       },
       {
         "contributor": "amanosiadnan-cmyk",
         "pointsEarned": 13000,
-        "estimatedUSD": 84.1,
+        "estimatedUSD": 84.17,
         "shareOfScoredPct": 0.112
       },
       {
         "contributor": "Chigozie8876",
         "pointsEarned": 12900,
-        "estimatedUSD": 83.46,
+        "estimatedUSD": 83.52,
         "shareOfScoredPct": 0.111
       }
     ],
-    "allPayoutsCount": 3469
+    "allPayoutsCount": 3470
   },
   "velocity": {
     "series": [
       {
         "hour": "2026-11-18T14:00Z",
-        "opened": 1438,
+        "opened": 1442,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104167,7 +104378,7 @@
       },
       {
         "hour": "2026-11-18T15:00Z",
-        "opened": 2103,
+        "opened": 2101,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104223,7 +104434,7 @@
       },
       {
         "hour": "2026-11-18T22:00Z",
-        "opened": 791,
+        "opened": 788,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104279,7 +104490,7 @@
       },
       {
         "hour": "2026-11-19T05:00Z",
-        "opened": 128,
+        "opened": 135,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104335,7 +104546,7 @@
       },
       {
         "hour": "2026-11-19T12:00Z",
-        "opened": 542,
+        "opened": 541,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104495,7 +104706,7 @@
       },
       {
         "hour": "2026-11-20T08:00Z",
-        "opened": 475,
+        "opened": 479,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104503,7 +104714,7 @@
       },
       {
         "hour": "2026-11-20T09:00Z",
-        "opened": 251,
+        "opened": 257,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104535,7 +104746,7 @@
       },
       {
         "hour": "2026-11-20T13:00Z",
-        "opened": 1449,
+        "opened": 1458,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104543,7 +104754,7 @@
       },
       {
         "hour": "2026-11-20T14:00Z",
-        "opened": 1820,
+        "opened": 1817,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104599,7 +104810,7 @@
       },
       {
         "hour": "2026-11-20T21:00Z",
-        "opened": 372,
+        "opened": 371,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104607,7 +104818,7 @@
       },
       {
         "hour": "2026-11-20T22:00Z",
-        "opened": 274,
+        "opened": 273,
         "closed": 0,
         "scoredPts": 0,
         "newContributors": 0,
@@ -104688,46 +104899,46 @@
       {
         "hour": "2026-11-21T08:00Z",
         "opened": 138,
-        "closed": 314,
-        "scoredPts": 62800,
-        "newContributors": 88,
-        "prs": 314
+        "closed": 368,
+        "scoredPts": 73600,
+        "newContributors": 101,
+        "prs": 368
       },
       {
         "hour": "2026-11-21T09:00Z",
         "opened": 338,
         "closed": 550,
         "scoredPts": 110050,
-        "newContributors": 131,
+        "newContributors": 130,
         "prs": 550
       },
       {
         "hour": "2026-11-21T10:00Z",
         "opened": 202,
-        "closed": 769,
-        "scoredPts": 153700,
-        "newContributors": 159,
-        "prs": 769
+        "closed": 765,
+        "scoredPts": 152900,
+        "newContributors": 157,
+        "prs": 765
       },
       {
         "hour": "2026-11-21T11:00Z",
         "opened": 240,
-        "closed": 991,
-        "scoredPts": 196050,
-        "newContributors": 196,
-        "prs": 991
+        "closed": 968,
+        "scoredPts": 191450,
+        "newContributors": 190,
+        "prs": 968
       },
       {
         "hour": "2026-11-21T12:00Z",
         "opened": 175,
         "closed": 1108,
         "scoredPts": 221900,
-        "newContributors": 147,
+        "newContributors": 145,
         "prs": 1108
       },
       {
         "hour": "2026-11-21T13:00Z",
-        "opened": 83,
+        "opened": 82,
         "closed": 442,
         "scoredPts": 87000,
         "newContributors": 73,
@@ -104767,11 +104978,11 @@
       },
       {
         "hour": "2026-11-21T18:00Z",
-        "opened": 105,
-        "closed": 419,
-        "scoredPts": 83650,
+        "opened": 101,
+        "closed": 411,
+        "scoredPts": 82050,
         "newContributors": 30,
-        "prs": 419
+        "prs": 411
       },
       {
         "hour": "2026-11-21T19:00Z",
@@ -104784,10 +104995,10 @@
       {
         "hour": "2026-11-21T20:00Z",
         "opened": 187,
-        "closed": 432,
-        "scoredPts": 86850,
-        "newContributors": 52,
-        "prs": 432
+        "closed": 428,
+        "scoredPts": 86050,
+        "newContributors": 51,
+        "prs": 428
       },
       {
         "hour": "2026-11-21T21:00Z",
@@ -104818,7 +105029,7 @@
         "opened": 90,
         "closed": 138,
         "scoredPts": 27550,
-        "newContributors": 3,
+        "newContributors": 2,
         "prs": 138
       },
       {
@@ -104874,7 +105085,7 @@
         "opened": 257,
         "closed": 384,
         "scoredPts": 76500,
-        "newContributors": 21,
+        "newContributors": 23,
         "prs": 384
       },
       {
@@ -104890,16 +105101,16 @@
         "opened": 157,
         "closed": 538,
         "scoredPts": 104300,
-        "newContributors": 75,
+        "newContributors": 74,
         "prs": 538
       },
       {
         "hour": "2026-11-22T10:00Z",
         "opened": 54,
-        "closed": 521,
-        "scoredPts": 110000,
-        "newContributors": 50,
-        "prs": 521
+        "closed": 513,
+        "scoredPts": 108400,
+        "newContributors": 49,
+        "prs": 513
       },
       {
         "hour": "2026-11-22T11:00Z",
@@ -104922,23 +105133,23 @@
         "opened": 62,
         "closed": 467,
         "scoredPts": 92900,
-        "newContributors": 26,
+        "newContributors": 25,
         "prs": 467
       },
       {
         "hour": "2026-11-22T14:00Z",
         "opened": 243,
-        "closed": 452,
-        "scoredPts": 90050,
-        "newContributors": 43,
-        "prs": 452
+        "closed": 444,
+        "scoredPts": 88450,
+        "newContributors": 41,
+        "prs": 444
       },
       {
         "hour": "2026-11-22T15:00Z",
         "opened": 182,
         "closed": 766,
         "scoredPts": 152750,
-        "newContributors": 42,
+        "newContributors": 43,
         "prs": 766
       },
       {
@@ -104952,17 +105163,17 @@
       {
         "hour": "2026-11-22T17:00Z",
         "opened": 85,
-        "closed": 611,
-        "scoredPts": 122200,
+        "closed": 607,
+        "scoredPts": 121400,
         "newContributors": 37,
-        "prs": 611
+        "prs": 607
       },
       {
         "hour": "2026-11-22T18:00Z",
         "opened": 141,
         "closed": 290,
         "scoredPts": 56750,
-        "newContributors": 24,
+        "newContributors": 22,
         "prs": 290
       },
       {
@@ -104970,7 +105181,7 @@
         "opened": 70,
         "closed": 396,
         "scoredPts": 61800,
-        "newContributors": 47,
+        "newContributors": 46,
         "prs": 396
       },
       {
@@ -104994,7 +105205,7 @@
         "opened": 24,
         "closed": 402,
         "scoredPts": 76450,
-        "newContributors": 39,
+        "newContributors": 41,
         "prs": 402
       },
       {
@@ -105064,10 +105275,10 @@
       {
         "hour": "2026-11-23T07:00Z",
         "opened": 197,
-        "closed": 391,
-        "scoredPts": 77600,
+        "closed": 383,
+        "scoredPts": 76000,
         "newContributors": 28,
-        "prs": 391
+        "prs": 383
       },
       {
         "hour": "2026-11-23T08:00Z",
@@ -105082,7 +105293,7 @@
         "opened": 80,
         "closed": 492,
         "scoredPts": 96300,
-        "newContributors": 35,
+        "newContributors": 36,
         "prs": 492
       },
       {
@@ -105090,7 +105301,7 @@
         "opened": 143,
         "closed": 871,
         "scoredPts": 144150,
-        "newContributors": 61,
+        "newContributors": 63,
         "prs": 871
       },
       {
@@ -105106,7 +105317,7 @@
         "opened": 66,
         "closed": 505,
         "scoredPts": 97000,
-        "newContributors": 25,
+        "newContributors": 26,
         "prs": 505
       },
       {
@@ -105136,18 +105347,18 @@
       {
         "hour": "2026-11-23T16:00Z",
         "opened": 45,
-        "closed": 811,
-        "scoredPts": 163550,
+        "closed": 807,
+        "scoredPts": 162750,
         "newContributors": 25,
-        "prs": 811
+        "prs": 807
       },
       {
         "hour": "2026-11-23T17:00Z",
-        "opened": 138,
-        "closed": 541,
-        "scoredPts": 107600,
+        "opened": 137,
+        "closed": 538,
+        "scoredPts": 107000,
         "newContributors": 35,
-        "prs": 541
+        "prs": 538
       },
       {
         "hour": "2026-11-23T18:00Z",
@@ -105264,18 +105475,18 @@
       {
         "hour": "2026-11-24T08:00Z",
         "opened": 105,
-        "closed": 485,
-        "scoredPts": 98450,
+        "closed": 478,
+        "scoredPts": 97050,
         "newContributors": 18,
-        "prs": 485
+        "prs": 478
       },
       {
         "hour": "2026-11-24T09:00Z",
         "opened": 140,
-        "closed": 582,
-        "scoredPts": 120200,
+        "closed": 580,
+        "scoredPts": 119800,
         "newContributors": 25,
-        "prs": 582
+        "prs": 580
       },
       {
         "hour": "2026-11-24T10:00Z",
@@ -105312,10 +105523,10 @@
       {
         "hour": "2026-11-24T14:00Z",
         "opened": 103,
-        "closed": 637,
-        "scoredPts": 137800,
+        "closed": 621,
+        "scoredPts": 134600,
         "newContributors": 31,
-        "prs": 637
+        "prs": 621
       },
       {
         "hour": "2026-11-24T15:00Z",
@@ -105351,7 +105562,7 @@
       },
       {
         "hour": "2026-11-24T19:00Z",
-        "opened": 194,
+        "opened": 191,
         "closed": 187,
         "scoredPts": 39750,
         "newContributors": 15,
@@ -105447,7 +105658,7 @@
       },
       {
         "hour": "2026-11-25T07:00Z",
-        "opened": 36,
+        "opened": 34,
         "closed": 496,
         "scoredPts": 97450,
         "newContributors": 15,
@@ -105487,7 +105698,7 @@
       },
       {
         "hour": "2026-11-25T12:00Z",
-        "opened": 168,
+        "opened": 165,
         "closed": 528,
         "scoredPts": 105050,
         "newContributors": 11,
@@ -105511,16 +105722,16 @@
       }
     ],
     "totals": {
-      "openedInWave": 34263,
-      "openedInWaveStillOpen": 2917,
-      "closedInWave": 41092,
-      "scoredInWave": 8032300,
-      "newContributorsInWave": 3125,
-      "prsInWave": 41092
+      "openedInWave": 34268,
+      "openedInWaveStillOpen": 2892,
+      "closedInWave": 41047,
+      "scoredInWave": 8023300,
+      "newContributorsInWave": 3126,
+      "prsInWave": 41047
     }
   },
   "applicationPipeline": {
-    "openAssigned": 5287,
+    "openAssigned": 5209,
     "openWithAppsNoAssignment": 0,
     "avgApplicationsPerOpen": 0.0,
     "mostCompetitionIssues": [],
@@ -105530,7 +105741,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "jobbykings",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/21"
       },
       {
@@ -105538,7 +105749,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "uracles",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/18"
       },
       {
@@ -105546,7 +105757,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Bosun-Josh121",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/101"
       },
       {
@@ -105554,7 +105765,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/98"
       },
       {
@@ -105562,7 +105773,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "jerrygeorge360",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/96"
       },
       {
@@ -105570,7 +105781,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/94"
       },
       {
@@ -105578,7 +105789,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "EmmanuelOloke",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/84"
       },
       {
@@ -105586,7 +105797,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/67"
       },
       {
@@ -105594,7 +105805,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/64"
       },
       {
@@ -105602,7 +105813,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "ikemHood",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/56"
       },
       {
@@ -105610,7 +105821,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Lynndabel",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/87"
       },
       {
@@ -105618,7 +105829,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "FabianSanchezD",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/86"
       },
       {
@@ -105626,7 +105837,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "MUFTIATBAKARE",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/85"
       },
       {
@@ -105634,7 +105845,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Henrichy",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/84"
       },
       {
@@ -105642,7 +105853,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Tybravo",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/83"
       },
       {
@@ -105650,7 +105861,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Allenade",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/74"
       },
       {
@@ -105658,7 +105869,7 @@
         "repo": "PayStell/paystell-website",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7361.0,
+        "overdueHours": 7391.0,
         "url": "https://github.com/PayStell/paystell-website/issues/114"
       },
       {
@@ -105666,7 +105877,7 @@
         "repo": "Gildado/PayD",
         "assignee": "Godbrand0",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/Gildado/PayD/issues/158"
       },
       {
@@ -105674,7 +105885,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/24"
       },
       {
@@ -105682,7 +105893,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/18"
       },
       {
@@ -105690,7 +105901,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/17"
       },
       {
@@ -105698,7 +105909,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/15"
       },
       {
@@ -105706,7 +105917,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/9"
       },
       {
@@ -105714,7 +105925,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/5"
       },
       {
@@ -105722,7 +105933,7 @@
         "repo": "parkerwinner/kor-AssetForge",
         "assignee": "Kevin737866",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/parkerwinner/kor-AssetForge/issues/9"
       },
       {
@@ -105730,7 +105941,7 @@
         "repo": "Gildado/PayD",
         "assignee": "EA10-lite",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/Gildado/PayD/issues/70"
       },
       {
@@ -105738,7 +105949,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Rajkoli145",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6737.0,
+        "overdueHours": 6767.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/149"
       },
       {
@@ -105746,7 +105957,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/80"
       },
       {
@@ -105754,7 +105965,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/79"
       },
       {
@@ -105762,7 +105973,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/78"
       },
       {
@@ -105770,7 +105981,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/361"
       },
       {
@@ -105778,7 +105989,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/357"
       },
       {
@@ -105786,7 +105997,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/351"
       },
       {
@@ -105794,7 +106005,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "JojoFlex1",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/49"
       },
       {
@@ -105802,7 +106013,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "Babigdk",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/41"
       },
       {
@@ -105810,7 +106021,7 @@
         "repo": "gear5labs/chenpilot-client",
         "assignee": "She-ge",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/gear5labs/chenpilot-client/issues/30"
       },
       {
@@ -105818,7 +106029,7 @@
         "repo": "LightForgeHub/SkillSphere-Contracts",
         "assignee": "clintjeff2",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/LightForgeHub/SkillSphere-Contracts/issues/31"
       },
       {
@@ -105826,7 +106037,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Onyinyechi-Gift",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/126"
       },
       {
@@ -105834,7 +106045,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/119"
       },
       {
@@ -105842,7 +106053,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/117"
       },
       {
@@ -105850,7 +106061,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "CharlesChinedum",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/115"
       },
       {
@@ -105858,7 +106069,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/28"
       },
       {
@@ -105866,7 +106077,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/9"
       },
       {
@@ -105874,7 +106085,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "samieazubike",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/26"
       },
       {
@@ -105882,7 +106093,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/95"
       },
       {
@@ -105890,7 +106101,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/94"
       },
       {
@@ -105898,7 +106109,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/91"
       },
       {
@@ -105906,7 +106117,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 5969.0,
+        "overdueHours": 5999.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/82"
       },
       {
@@ -105914,7 +106125,7 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5250.0,
+        "overdueHours": 5280.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/409"
       },
       {
@@ -105922,24 +106133,24 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5250.0,
+        "overdueHours": 5280.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/404"
       }
     ],
-    "staleAssignmentsCount": 5287
+    "staleAssignmentsCount": 5209
   },
   "issueQuality": {
-    "closedWithPR": 417464,
-    "closedWithoutPR": 15329,
-    "prToIssueRatio": 96.46,
-    "bounceRate": 3.54,
+    "closedWithPR": 416369,
+    "closedWithoutPR": 15313,
+    "prToIssueRatio": 96.45,
+    "bounceRate": 3.55,
     "countsScope": "program, all time",
     "countsStale": false,
-    "closedPrInWave": 41190,
-    "rewardedInWave": 59023,
-    "staleOpenIssues": 8206,
+    "closedPrInWave": 41145,
+    "rewardedInWave": 58975,
+    "staleOpenIssues": 8160,
     "staleThresholdDays": 7,
-    "recentlyActiveOpen": 1,
+    "recentlyActiveOpen": 41,
     "recentWindowHours": 2
   },
   "dataQuality": {
@@ -105948,28 +106159,28 @@
       "basisRequested": "auto",
       "bases": {
         "resolved": {
-          "issues": 59023,
-          "rewarded": 59023,
-          "scoredPoints": 11593000,
-          "totalPoints": 11593000
+          "issues": 58975,
+          "rewarded": 58975,
+          "scoredPoints": 11583400,
+          "totalPoints": 11583400
         },
         "closed": {
-          "issues": 41190,
-          "rewarded": 41111,
-          "scoredPoints": 8035800,
-          "totalPoints": 8035800
+          "issues": 41145,
+          "rewarded": 41066,
+          "scoredPoints": 8026800,
+          "totalPoints": 8026800
         },
         "completed": {
-          "issues": 41108,
-          "rewarded": 41108,
-          "scoredPoints": 8035200,
-          "totalPoints": 8035200
+          "issues": 41062,
+          "rewarded": 41062,
+          "scoredPoints": 8026000,
+          "totalPoints": 8026000
         }
       },
       "resolvedInWaveValues": [
         [
           "{'id': '36ee4785-3a2c-4cde-a893-25fa48f0931e', 'waveProgramId': 'fdc01c95-806f-4",
-          59023
+          58975
         ],
         [
           "{'id': '4927b67c-6bfc-4bad-8cee-bf29702b16ee', 'waveProgramId': 'fdc01c95-806f-4",
@@ -106006,26 +106217,26 @@
       }
     },
     "prReview": {
-      "prsReferenced": 495,
-      "fetchedThisRun": 195,
+      "prsReferenced": 489,
+      "fetchedThisRun": 190,
       "pending": 0,
       "skipped": null,
-      "rateRemaining": 4991
+      "rateRemaining": 4994
     },
     "paginationCursorPages": 599,
-    "openFetched": 8361,
-    "openReportedTotal": 8361,
+    "openFetched": 8333,
+    "openReportedTotal": 8333,
     "openDuplicatesRemoved": 0,
     "closedScanned": 60000,
     "closedPagesScanned": 600,
     "closedScanStoppedEarly": false,
-    "enrollments": 932,
+    "enrollments": 931,
     "countsStale": false,
     "warnings": [
       "closed scan hit the page limit; closed-in-wave totals may be incomplete",
       "13 rewarded issues (2,500 pts) have no assignee and are excluded from contributor tables",
-      "scored points differ by definition of \"closed in wave\": resolved=11,593,000, closed=8,035,800, completed=8,035,200; using resolved"
+      "scored points differ by definition of \"closed in wave\": resolved=11,583,400, closed=8,026,800, completed=8,026,000; using resolved"
     ]
   },
-  "finishedAt": "2026-12-04T06:05:52+00:00"
+  "finishedAt": "2026-12-05T12:06:54+00:00"
 }
