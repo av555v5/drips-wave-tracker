@@ -1,6 +1,6 @@
-=== Drips Wave 11 bot — run at 2026-12-07T21:01:22+00:00 ===
+=== Drips Wave 11 bot — run at 2026-12-07T23:59:07+00:00 ===
 
-[0] Loaded last run state (run at 2026-12-07T18:01:23+00:00, open=8292)
+[0] Loaded last run state (run at 2026-12-07T21:01:22+00:00, open=8292)
 Wave 11: 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  status=ended  budget=$75,000
 
 [1/6] Fetching all open Wave issues...
@@ -46,7 +46,7 @@ Wave 11: 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  status=ended  bu
   page 600: got 100, unique so far=60000, reported total=414932, hasNext=True
   WARN: max_pages reached, list may be truncated
   closed-in-wave by definition (rewarded issues / points scored):
-    resolved : 59,001 issues  11,591,600 pts   <-- used
+    resolved : 59,035 issues  11,599,500 pts   <-- used
     closed   : 41,051 issues   8,025,300 pts
     completed: 41,048 issues   8,024,700 pts
 [4/6] Fetching enrollments + filter counts...
@@ -56,21 +56,21 @@ Wave 11: 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  status=ended  bu
   → 929 enrollments
 [5/6] Computing metrics...
   Reviewing PRs of rewarded issues...
-  PR review: 187 PRs to read (max 600 this run)
+  PR review: 2 PRs to read (max 600 this run)
   WARN: closed scan hit the page limit; closed-in-wave totals may be incomplete
   WARN: 13 rewarded issues (2,500 pts) have no assignee and are excluded from contributor tables
-  WARN: scored points differ by definition of "closed in wave": resolved=11,591,600, closed=8,025,300, completed=8,024,700; using resolved
+  WARN: scored points differ by definition of "closed in wave": resolved=11,599,500, closed=8,025,300, completed=8,024,700; using resolved
 [6/6] Writing outputs...
-  wrote flagged_prs.csv (58965 flagged PRs)
-  pruned old run: 2026-12-06T15-01Z
+  wrote flagged_prs.csv (58999 flagged PRs)
+  pruned old run: 2026-12-06T18-01Z
   wrote runs.json (10 runs)
 
 === RUN SUMMARY ===
-Run at (UTC)      : 2026-12-07T21:01:22+00:00   in window now: False
+Run at (UTC)      : 2026-12-07T23:59:07+00:00   in window now: False
 Open issues       : 8,292  (1,504,050 pts)
-Closed in wave    : 59,001  (11,591,600 pts)
-Max / scored / left: 13,095,650 / 11,591,600 / 1,504,050
-USD per point     : $0.006470 (budget ÷ scored points)   floor at max $0.005727
+Closed in wave    : 59,035  (11,599,500 pts)
+Max / scored / left: 13,103,550 / 11,599,500 / 1,504,050
+USD per point     : $0.006466 (budget ÷ scored points)   floor at max $0.005724
 Contributors      : 3467   new issues: 0   repos: 853
 Warnings          : 3
 === END ===
