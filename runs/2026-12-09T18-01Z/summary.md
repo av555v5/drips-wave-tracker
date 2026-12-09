@@ -1,24 +1,24 @@
 # Drips Stellar Wave 11 — snapshot
 
-**Run at (UTC):** 2026-12-08T10:46:39+00:00  
+**Run at (UTC):** 2026-12-09T18:01:28+00:00  
 **Window:** 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  
 **Status:** ended  **Budget:** $75,000  
 **In window now?** NO
 
 ## Points (Σ points × pointsMultiplier per issue)
 
-- Open issues: 1,498,500 pts across 8,264 issues
-- Closed in Wave 11: 11,594,300 pts across 59,009 rewarded issues
-- **Max total:** 13,092,800   **Scored:** 11,594,300   **Remaining claimable:** 1,498,500
+- Open issues: 1,474,700 pts across 8,075 issues
+- Closed in Wave 11: 11,571,550 pts across 58,899 rewarded issues
+- **Max total:** 13,046,250   **Scored:** 11,571,550   **Remaining claimable:** 1,474,700
 - Closed but paid below full value: 0
 
 ## Distribution
 
 | Complexity | Base | Open | Share | Multipliers | Contribution |
 |:--|--:|--:|--:|---|--:|
-| small | 100 | 2,202 | 26.65% | ×1=1916, ×2=257, ×4=29 | 254,600 |
-| medium | 150 | 714 | 8.64% | ×1=682, ×2=24, ×4=8 | 114,300 |
-| large | 200 | 5,348 | 64.71% | ×1=5092, ×2=234, ×4=22 | 1,129,600 |
+| small | 100 | 2,048 | 25.36% | ×1=1771, ×2=252, ×4=25 | 237,500 |
+| medium | 150 | 699 | 8.66% | ×1=668, ×2=24, ×4=7 | 111,600 |
+| large | 200 | 5,328 | 65.98% | ×1=5072, ×2=234, ×4=22 | 1,125,600 |
 
 ## New issues since last run: 0
 
@@ -54,22 +54,22 @@ Closed-in-wave basis used: **resolved** (requested: auto)
 
 | Definition | Issues | Rewarded | Points scored | Total points |
 |:--|--:|--:|--:|--:|
-| resolved | 59,009 | 59,009 | 11,594,300 | 11,594,300 |
-| closed | 41,104 | 41,025 | 8,020,100 | 8,020,100 |
-| completed | 41,022 | 41,022 | 8,019,500 | 8,019,500 |
+| resolved | 58,899 | 58,899 | 11,571,550 | 11,571,550 |
+| closed | 40,985 | 40,906 | 7,996,300 | 7,996,300 |
+| completed | 40,905 | 40,905 | 7,995,950 | 7,995,950 |
 
-resolvedInWave values seen: [("{'id': '36ee4785-3a2c-4cde-a893-25fa48f0931e', 'waveProgramId': 'fdc01c95-806f-4", 59009), ("{'id': '4927b67c-6bfc-4bad-8cee-bf29702b16ee', 'waveProgramId': 'fdc01c95-806f-4", 45), ("{'id': '0ce1fc63-8654-4cab-8ae2-6f4e785fc5ce', 'waveProgramId': 'fdc01c95-806f-4", 37), ("{'id': '25c87af5-ed75-4a77-a932-f7f135d52881', 'waveProgramId': 'fdc01c95-806f-4", 12), ("{'id': 'd2b15ecf-e1f6-4999-a671-39c660d8c846', 'waveProgramId': 'fdc01c95-806f-4", 8), ("{'id': '2f4b5cbc-add5-4c79-82e2-3f132975090c', 'waveProgramId': 'fdc01c95-806f-4", 8)]
+resolvedInWave values seen: [("{'id': '36ee4785-3a2c-4cde-a893-25fa48f0931e', 'waveProgramId': 'fdc01c95-806f-4", 58899), ("{'id': '4927b67c-6bfc-4bad-8cee-bf29702b16ee', 'waveProgramId': 'fdc01c95-806f-4", 47), ("{'id': '0ce1fc63-8654-4cab-8ae2-6f4e785fc5ce', 'waveProgramId': 'fdc01c95-806f-4", 37), ("{'id': '25c87af5-ed75-4a77-a932-f7f135d52881', 'waveProgramId': 'fdc01c95-806f-4", 12), ("{'id': 'd2b15ecf-e1f6-4999-a671-39c660d8c846', 'waveProgramId': 'fdc01c95-806f-4", 8), ("{'id': '2f4b5cbc-add5-4c79-82e2-3f132975090c', 'waveProgramId': 'fdc01c95-806f-4", 8)]
 
-- prReview: {'prsReferenced': 486, 'fetchedThisRun': 0, 'pending': 0, 'skipped': None, 'rateRemaining': None}
+- prReview: {'prsReferenced': 483, 'fetchedThisRun': 0, 'pending': 0, 'skipped': None, 'rateRemaining': None}
 - paginationCursorPages: 599
-- openFetched: 8264
-- openReportedTotal: 8264
+- openFetched: 8075
+- openReportedTotal: 8075
 - openDuplicatesRemoved: 0
 - closedScanned: 60000
 - closedPagesScanned: 600
 - closedScanStoppedEarly: False
-- enrollments: 929
+- enrollments: 930
 - countsStale: False
 - ⚠ closed scan hit the page limit; closed-in-wave totals may be incomplete
-- ⚠ 14 rewarded issues (2,650 pts) have no assignee and are excluded from contributor tables
-- ⚠ scored points differ by definition of "closed in wave": resolved=11,594,300, closed=8,020,100, completed=8,019,500; using resolved
+- ⚠ 15 rewarded issues (2,800 pts) have no assignee and are excluded from contributor tables
+- ⚠ scored points differ by definition of "closed in wave": resolved=11,571,550, closed=7,996,300, completed=7,995,950; using resolved
