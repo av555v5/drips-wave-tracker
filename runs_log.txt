@@ -1,17 +1,17 @@
-=== Drips Wave 11 bot — run at 2026-12-14T08:12:44+00:00 ===
+=== Drips Wave 11 bot — run at 2026-12-14T12:01:32+00:00 ===
 
-[0] Loaded last run state (run at 2026-12-14T06:01:38+00:00, open=9740)
+[0] Loaded last run state (run at 2026-12-14T08:12:44+00:00, open=10461)
 Wave 11: 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  status=ended  budget=$75,000
 
 [1/6] Fetching all open Wave issues...
-  page 1: got 100, unique so far=100, reported total=10461, hasNext=True
-  page 20: got 100, unique so far=2000, reported total=10461, hasNext=True
-  page 40: got 100, unique so far=4000, reported total=10461, hasNext=True
-  page 60: got 100, unique so far=6000, reported total=10461, hasNext=True
-  page 80: got 100, unique so far=8000, reported total=10461, hasNext=True
-  page 100: got 100, unique so far=10000, reported total=10461, hasNext=True
-  page 105: got 61, unique so far=10461, reported total=10461, hasNext=False
-  open issues: 10461
+  page 1: got 100, unique so far=100, reported total=11483, hasNext=True
+  page 20: got 100, unique so far=2000, reported total=11483, hasNext=True
+  page 40: got 100, unique so far=4000, reported total=11483, hasNext=True
+  page 60: got 100, unique so far=6000, reported total=11483, hasNext=True
+  page 80: got 100, unique so far=8000, reported total=11483, hasNext=True
+  page 100: got 100, unique so far=10000, reported total=11483, hasNext=True
+  page 115: got 83, unique so far=11483, reported total=11483, hasNext=False
+  open issues: 11483
 
 [2/6] Scanning closed+PR issues for Wave 11 (2026-11-18T14:00:35.145000+00:00 → 2026-11-25T14:00:55.830000+00:00)...
   page 1: got 100, unique so far=100, reported total=412271, hasNext=True
@@ -52,25 +52,26 @@ Wave 11: 2026-11-18T14:00:35.145Z → 2026-11-25T14:00:55.830Z  status=ended  bu
     completed: 40,903 issues   7,995,850 pts
 [4/6] Fetching enrollments + filter counts...
   fetching enrollments...
-  page 1: got 100, unique so far=100, reported total=931, hasNext=True
-  page 10: got 31, unique so far=931, reported total=931, hasNext=False
-  → 931 enrollments
+  page 1: got 100, unique so far=100, reported total=932, hasNext=True
+  page 10: got 32, unique so far=932, reported total=932, hasNext=False
+  → 932 enrollments
 [5/6] Computing metrics...
   Reviewing PRs of rewarded issues...
+  PR review: 194 PRs to read (max 600 this run)
   WARN: closed scan hit the page limit; closed-in-wave totals may be incomplete
   WARN: 16 rewarded issues (3,000 pts) have no assignee and are excluded from contributor tables
   WARN: scored points differ by definition of "closed in wave": resolved=11,551,450, closed=7,996,100, completed=7,995,850; using resolved
 [6/6] Writing outputs...
   wrote flagged_prs.csv (58758 flagged PRs)
-  pruned old run: 2026-12-13T03-01Z
+  pruned old run: 2026-12-13T06-01Z
   wrote runs.json (10 runs)
 
 === RUN SUMMARY ===
-Run at (UTC)      : 2026-12-14T08:12:44+00:00   in window now: False
-Open issues       : 10,461  (1,887,650 pts)
+Run at (UTC)      : 2026-12-14T12:01:32+00:00   in window now: False
+Open issues       : 11,483  (2,061,650 pts)
 Closed in wave    : 58,797  (11,551,450 pts)
-Max / scored / left: 13,439,100 / 11,551,450 / 1,887,650
-USD per point     : $0.006493 (budget ÷ scored points)   floor at max $0.005581
-Contributors      : 3467   new issues: 96   repos: 851
+Max / scored / left: 13,613,100 / 11,551,450 / 2,061,650
+USD per point     : $0.006493 (budget ÷ scored points)   floor at max $0.005509
+Contributors      : 3467   new issues: 409   repos: 851
 Warnings          : 3
 === END ===
