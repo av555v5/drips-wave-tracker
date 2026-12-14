@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-14T18:01:30+00:00",
+  "runAt": "2026-12-14T21:01:32+00:00",
   "wave": {
     "waveNumber": 11,
     "startDate": "2026-11-18T14:00:35.145Z",
@@ -9,56 +9,56 @@
     "inWaveWindowNow": false
   },
   "openIssues": {
-    "total": 11603,
-    "totalPoints": 2096150,
+    "total": 12155,
+    "totalPoints": 2194450,
     "distribution": [
       {
         "complexity": "small",
         "basePoints": 100,
-        "count": 2938,
-        "sharePct": 25.32,
-        "currentContribution": 327700,
+        "count": 3108,
+        "sharePct": 25.57,
+        "currentContribution": 346800,
         "multiplierBreakdown": {
-          "1": 2641,
+          "1": 2804,
           "2": 276,
-          "4": 21
+          "4": 28
         },
         "actualPointsBreakdown": {
-          "100": 2641,
+          "100": 2804,
           "200": 276,
-          "400": 21
+          "400": 28
         }
       },
       {
         "complexity": "medium",
         "basePoints": 150,
-        "count": 674,
-        "sharePct": 5.81,
-        "currentContribution": 107850,
+        "count": 681,
+        "sharePct": 5.6,
+        "currentContribution": 112050,
         "multiplierBreakdown": {
           "1": 643,
           "2": 24,
-          "4": 7
+          "4": 14
         },
         "actualPointsBreakdown": {
           "150": 643,
           "300": 24,
-          "600": 7
+          "600": 14
         }
       },
       {
         "complexity": "large",
         "basePoints": 200,
-        "count": 7991,
-        "sharePct": 68.87,
-        "currentContribution": 1660600,
+        "count": 8366,
+        "sharePct": 68.83,
+        "currentContribution": 1735600,
         "multiplierBreakdown": {
-          "1": 7731,
+          "1": 8106,
           "2": 234,
           "4": 26
         },
         "actualPointsBreakdown": {
-          "200": 7731,
+          "200": 8106,
           "400": 234,
           "800": 26
         }
@@ -71,234 +71,234 @@
     "scoredPoints": 11551450,
     "remainingClosedPoints": 0
   },
-  "maxTotalPoints": 13647600,
+  "maxTotalPoints": 13745900,
   "scoredPoints": 11551450,
-  "remainingPoints": 2096150,
+  "remainingPoints": 2194450,
   "unawardedOnClosedPoints": 0,
   "newIssuesSinceLastRun": {
-    "newSinceLastRun": 185,
-    "prevOpenCount": 11378,
-    "currentOpenCount": 11603,
+    "newSinceLastRun": 552,
+    "prevOpenCount": 11603,
+    "currentOpenCount": 12155,
     "newIssuesSample": [
       {
-        "number": 979,
-        "title": "test: cover _scopedSearchParams in src/catalog/search.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/979",
-        "complexity": "large",
-        "points": 200,
+        "number": 759,
+        "title": "The stake modal's window-level Escape handler also fires while the wallet-connect dialog is open",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/759",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:48.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:03:07.000Z"
       },
       {
-        "number": 977,
-        "title": "test: cover searchCacheKey in src/catalog/search.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/977",
-        "complexity": "large",
-        "points": 200,
+        "number": 758,
+        "title": "`if (!open) return null` short-circuits the stake drawer's AnimatePresence, so it never animates out",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/758",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:44.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:03:03.000Z"
       },
       {
-        "number": 976,
-        "title": "test: cover toEpochMillis in src/catalog/search.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/976",
-        "complexity": "large",
-        "points": 200,
+        "number": 757,
+        "title": "The stake drawer does not lock body scroll, so the page behind it still scrolls on mobile",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/757",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:39.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:03:00.000Z"
       },
       {
-        "number": 975,
-        "title": "test: cover buildCatalogStore in src/catalog/postgres.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/975",
-        "complexity": "large",
-        "points": 200,
+        "number": 1622,
+        "title": "Enforce per-provider signal ingestion quotas",
+        "repo": "AgesEmpire/StellarSwipe-Backends",
+        "url": "https://github.com/AgesEmpire/StellarSwipe-Backends/issues/1622",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:35.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:03:00.000Z"
       },
       {
-        "number": 974,
-        "title": "test: cover encodeExtensionResponses in src/catalog/extension-responses.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/974",
-        "complexity": "large",
-        "points": 200,
+        "number": 756,
+        "title": "When the match lookup fails, `isPollLocked` returns false and an expired poll stays stakeable",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/756",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:30.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:56.000Z"
       },
       {
-        "number": 973,
-        "title": "test: cover applyDiscoveryCache in src/catalog/discovery-cache.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/973",
-        "complexity": "large",
-        "points": 200,
+        "number": 755,
+        "title": "StakeModal reads the match with `getState()` during render, so its lock target never reacts to store updates",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/755",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:26.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:52.000Z"
       },
       {
-        "number": 972,
-        "title": "test: cover discoveryETag in src/catalog/discovery-cache.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/972",
-        "complexity": "large",
-        "points": 200,
+        "number": 1621,
+        "title": "Record signal execution eligibility at decision time",
+        "repo": "AgesEmpire/StellarSwipe-Backends",
+        "url": "https://github.com/AgesEmpire/StellarSwipe-Backends/issues/1621",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:21.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:49.000Z"
       },
       {
-        "number": 971,
-        "title": "test: cover canonicalizeDiscoveryParams in src/catalog/discovery-cache.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/971",
-        "complexity": "large",
-        "points": 200,
+        "number": 754,
+        "title": "The copy-hash reset timer is not cleared when the success overlay unmounts",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/754",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:16.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:48.000Z"
       },
       {
-        "number": 970,
-        "title": "test: cover withSearchCache in src/catalog/cache.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/970",
-        "complexity": "large",
-        "points": 200,
+        "number": 753,
+        "title": "At a 50/50 pool both YES and NO are labelled 'Lower Risk'",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/753",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:11.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:45.000Z"
       },
       {
-        "number": 969,
-        "title": "test: cover createAuthMiddleware in src/auth.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/969",
-        "complexity": "large",
-        "points": 200,
+        "number": 1620,
+        "title": "Store provider performance snapshots by explicit time window",
+        "repo": "AgesEmpire/StellarSwipe-Backends",
+        "url": "https://github.com/AgesEmpire/StellarSwipe-Backends/issues/1620",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:07.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:45.000Z"
       },
       {
-        "number": 968,
-        "title": "test: cover verifyApiKey in src/auth.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/968",
-        "complexity": "large",
-        "points": 200,
+        "number": 752,
+        "title": "The 'Insufficient balance' validation branch in the stake modal is unreachable",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/752",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:25:03.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:42.000Z"
       },
       {
-        "number": 967,
-        "title": "test: cover createAuthMiddlewareWithJwt in src/auth-http.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/967",
-        "complexity": "large",
-        "points": 200,
+        "number": 751,
+        "title": "Poll card entrance delay grows 100 ms per item, so long categories take seconds to finish appearing",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/751",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:58.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:39.000Z"
       },
       {
-        "number": 966,
-        "title": "test: cover createJwtVerifier in src/auth-http.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/966",
-        "complexity": "large",
-        "points": 200,
+        "number": 750,
+        "title": "PollsList renders three skeletons on first paint and never includes the polls in server HTML",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/750",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:54.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:36.000Z"
       },
       {
-        "number": 965,
-        "title": "test: cover createAuditLogger in src/audit.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/965",
-        "complexity": "large",
-        "points": 200,
+        "number": 749,
+        "title": "The empty-category CTA calls `alert('Create Poll feature coming soon!')` even though CreatePollModal exists",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/749",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:50.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:32.000Z"
       },
       {
-        "number": 964,
-        "title": "test: cover createAssetDecimalsCache in src/asset-cache.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/964",
-        "complexity": "large",
-        "points": 200,
+        "number": 748,
+        "title": "'Closing Soon' sorts expired polls to the top because it sorts raw lock timestamps ascending",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/748",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:45.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:27.000Z"
       },
       {
-        "number": 963,
-        "title": "test: cover createApp in src/app.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/963",
-        "complexity": "large",
-        "points": 200,
+        "number": 747,
+        "title": "A resolved poll with no `outcome` is labelled 'NO WON'",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/747",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:38.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:23.000Z"
       },
       {
-        "number": 962,
-        "title": "test: cover createRateLimiterHealthCheck in src/app.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/962",
-        "complexity": "large",
-        "points": 200,
+        "number": 746,
+        "title": "`PollStatusBadge` renders 'Open' for polls whose countdown has already expired",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/746",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:35.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:21.000Z"
       },
       {
-        "number": 961,
-        "title": "test: cover createRedisHealthCheck in src/app.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/961",
-        "complexity": "large",
-        "points": 200,
+        "number": 745,
+        "title": "The 'Match has started' banner keys off `poll.status`, which never transitions on lock, so it never appears for time-locked polls",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/745",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:31.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:17.000Z"
       },
       {
-        "number": 960,
-        "title": "test: cover createDbHealthCheck in src/app.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/960",
-        "complexity": "large",
-        "points": 200,
+        "number": 744,
+        "title": "`showPreview` is missing from the create-poll reset, so the mobile preview stays open on the next visit",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/744",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:27.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:14.000Z"
       },
       {
-        "number": 959,
-        "title": "test: cover renderFullMetrics in src/app.js",
-        "repo": "accensa/x402-facilitator-stellar",
-        "url": "https://github.com/accensa/x402-facilitator-stellar/issues/959",
-        "complexity": "large",
-        "points": 200,
+        "number": 743,
+        "title": "Two identical 'Show preview' toggles share one boolean and expose no aria-expanded or aria-controls",
+        "repo": "Rejira-Technologies/predictx-web",
+        "url": "https://github.com/Rejira-Technologies/predictx-web/issues/743",
+        "complexity": "small",
+        "points": 100,
         "pointsMultiplier": 1,
-        "totalPoints": 200,
-        "createdAt": "2026-12-14T16:24:21.000Z"
+        "totalPoints": 100,
+        "createdAt": "2026-12-14T21:02:10.000Z"
       }
     ]
   },
@@ -88653,7 +88653,7 @@
   ],
   "contributorsCount": 3467,
   "perRepo": {
-    "totalRepos": 854,
+    "totalRepos": 859,
     "enrolledRepos": 988,
     "topRepos": [
       {
@@ -91723,6 +91723,24 @@
         "tags": []
       },
       {
+        "repo": "Rejira-Technologies/predictx-web",
+        "repoUrl": "https://github.com/Rejira-Technologies/predictx-web",
+        "org": "Rejira-Technologies",
+        "openIssues": 79,
+        "unassignedOpen": 78,
+        "closedInWave": 113,
+        "pointsScored": 22600,
+        "distinctContributors": 33,
+        "avgTimeToCloseHours": 119.5,
+        "medianTimeToCloseHours": 140.65,
+        "pointsBudget": 25000,
+        "pointsUsed": 12700,
+        "pointsRemaining": 12300,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "Yormee-103/PayLoop",
         "repoUrl": "https://github.com/Yormee-103/PayLoop",
         "org": "Yormee-103",
@@ -91754,24 +91772,6 @@
         "pointsBudget": 25000,
         "pointsUsed": 600,
         "pointsRemaining": 24400,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "Rejira-Technologies/predictx-web",
-        "repoUrl": "https://github.com/Rejira-Technologies/predictx-web",
-        "org": "Rejira-Technologies",
-        "openIssues": 1,
-        "unassignedOpen": 0,
-        "closedInWave": 113,
-        "pointsScored": 22600,
-        "distinctContributors": 33,
-        "avgTimeToCloseHours": 119.5,
-        "medianTimeToCloseHours": 140.65,
-        "pointsBudget": 25000,
-        "pointsUsed": 200,
-        "pointsRemaining": 24800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -93058,16 +93058,16 @@
         "repo": "AgesEmpire/StellarSwipe-FrontEnd",
         "repoUrl": "https://github.com/AgesEmpire/StellarSwipe-FrontEnd",
         "org": "AgesEmpire",
-        "openIssues": 47,
-        "unassignedOpen": 47,
+        "openIssues": 97,
+        "unassignedOpen": 97,
         "closedInWave": 102,
         "pointsScored": 20400,
         "distinctContributors": 27,
         "avgTimeToCloseHours": 397.23,
         "medianTimeToCloseHours": 90.23,
         "pointsBudget": 25000,
-        "pointsUsed": 9400,
-        "pointsRemaining": 15600,
+        "pointsUsed": 14400,
+        "pointsRemaining": 10600,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -97704,16 +97704,16 @@
         "repo": "AgesEmpire/StellarSwipe-Backends",
         "repoUrl": "https://github.com/AgesEmpire/StellarSwipe-Backends",
         "org": "AgesEmpire",
-        "openIssues": 51,
-        "unassignedOpen": 50,
+        "openIssues": 85,
+        "unassignedOpen": 84,
         "closedInWave": 59,
         "pointsScored": 11400,
         "distinctContributors": 16,
         "avgTimeToCloseHours": 430.29,
         "medianTimeToCloseHours": 134.57,
         "pointsBudget": 25000,
-        "pointsUsed": 10200,
-        "pointsRemaining": 14800,
+        "pointsUsed": 15200,
+        "pointsRemaining": 9800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -102559,6 +102559,60 @@
         ]
       },
       {
+        "repo": "SoroSentinel/Sorosentinel-guard",
+        "repoUrl": "https://github.com/SoroSentinel/Sorosentinel-guard",
+        "org": "SoroSentinel",
+        "openIssues": 125,
+        "unassignedOpen": 125,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 25000,
+        "pointsRemaining": 0,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "SoroSentinel/Sorosentinel-intel",
+        "repoUrl": "https://github.com/SoroSentinel/Sorosentinel-intel",
+        "org": "SoroSentinel",
+        "openIssues": 125,
+        "unassignedOpen": 125,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 25000,
+        "pointsRemaining": 0,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "SoroSentinel/Sorosentinel-scan",
+        "repoUrl": "https://github.com/SoroSentinel/Sorosentinel-scan",
+        "org": "SoroSentinel",
+        "openIssues": 125,
+        "unassignedOpen": 125,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 25000,
+        "pointsRemaining": 0,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "Tollcraft/soroban-cost-profiler",
         "repoUrl": "https://github.com/Tollcraft/soroban-cost-profiler",
         "org": "Tollcraft",
@@ -102995,6 +103049,26 @@
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
+      },
+      {
+        "repo": "davz7/MananaSeguro",
+        "repoUrl": "https://github.com/davz7/MananaSeguro",
+        "org": "davz7",
+        "openIssues": 14,
+        "unassignedOpen": 14,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 1750,
+        "pointsRemaining": 23250,
+        "pointsMultiplier": 4,
+        "isFeatured": true,
+        "tags": [
+          "C\u00f3digo Alebrije Hackathon"
+        ]
       },
       {
         "repo": "codepacct/codepact-conventions",
@@ -104029,6 +104103,24 @@
         "tags": []
       },
       {
+        "repo": "sorark-labs/sorark",
+        "repoUrl": "https://github.com/sorark-labs/sorark",
+        "org": "sorark-labs",
+        "openIssues": 1,
+        "unassignedOpen": 1,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 100,
+        "pointsRemaining": 24900,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "Soroban-Smart-Block-Explorer/Soroban-Smart-Block-Backend-",
         "repoUrl": "https://github.com/Soroban-Smart-Block-Explorer/Soroban-Smart-Block-Backend-",
         "org": "Soroban-Smart-Block-Explorer",
@@ -104087,7 +104179,7 @@
   "waveEconomics": {
     "budgetUSD": 75000.0,
     "usdPerPoint": 0.006493,
-    "usdPerPointAtMax": 0.005495,
+    "usdPerPointAtMax": 0.005456,
     "projectedFinalScoredPts": 11551450,
     "projectedUsdPerPoint": 0.006493,
     "waveDurationHours": 168.0,
@@ -105603,7 +105695,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "jobbykings",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/21"
       },
       {
@@ -105611,7 +105703,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "uracles",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/18"
       },
       {
@@ -105619,7 +105711,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Bosun-Josh121",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/101"
       },
       {
@@ -105627,7 +105719,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/98"
       },
       {
@@ -105635,7 +105727,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "jerrygeorge360",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/96"
       },
       {
@@ -105643,7 +105735,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/94"
       },
       {
@@ -105651,7 +105743,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "EmmanuelOloke",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/84"
       },
       {
@@ -105659,7 +105751,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/67"
       },
       {
@@ -105667,7 +105759,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/64"
       },
       {
@@ -105675,7 +105767,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "ikemHood",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/56"
       },
       {
@@ -105683,7 +105775,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Lynndabel",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/87"
       },
       {
@@ -105691,7 +105783,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "FabianSanchezD",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/86"
       },
       {
@@ -105699,7 +105791,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "MUFTIATBAKARE",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/85"
       },
       {
@@ -105707,7 +105799,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Henrichy",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/84"
       },
       {
@@ -105715,7 +105807,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Tybravo",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/83"
       },
       {
@@ -105723,7 +105815,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Allenade",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/74"
       },
       {
@@ -105731,7 +105823,7 @@
         "repo": "PayStell/paystell-website",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7613.0,
+        "overdueHours": 7616.0,
         "url": "https://github.com/PayStell/paystell-website/issues/114"
       },
       {
@@ -105739,7 +105831,7 @@
         "repo": "Gildado/PayD",
         "assignee": "Godbrand0",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/Gildado/PayD/issues/158"
       },
       {
@@ -105747,7 +105839,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/24"
       },
       {
@@ -105755,7 +105847,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/18"
       },
       {
@@ -105763,7 +105855,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/17"
       },
       {
@@ -105771,7 +105863,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/15"
       },
       {
@@ -105779,7 +105871,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/9"
       },
       {
@@ -105787,7 +105879,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/5"
       },
       {
@@ -105795,7 +105887,7 @@
         "repo": "parkerwinner/kor-AssetForge",
         "assignee": "Kevin737866",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/parkerwinner/kor-AssetForge/issues/9"
       },
       {
@@ -105803,7 +105895,7 @@
         "repo": "Gildado/PayD",
         "assignee": "EA10-lite",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/Gildado/PayD/issues/70"
       },
       {
@@ -105811,7 +105903,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Rajkoli145",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 6989.0,
+        "overdueHours": 6992.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/149"
       },
       {
@@ -105819,7 +105911,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/80"
       },
       {
@@ -105827,7 +105919,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/79"
       },
       {
@@ -105835,7 +105927,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/78"
       },
       {
@@ -105843,7 +105935,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/361"
       },
       {
@@ -105851,7 +105943,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/357"
       },
       {
@@ -105859,7 +105951,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/351"
       },
       {
@@ -105867,7 +105959,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "JojoFlex1",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/49"
       },
       {
@@ -105875,7 +105967,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "Babigdk",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/41"
       },
       {
@@ -105883,7 +105975,7 @@
         "repo": "gear5labs/chenpilot-client",
         "assignee": "She-ge",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/gear5labs/chenpilot-client/issues/30"
       },
       {
@@ -105891,7 +105983,7 @@
         "repo": "LightForgeHub/SkillSphere-Contracts",
         "assignee": "clintjeff2",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/LightForgeHub/SkillSphere-Contracts/issues/31"
       },
       {
@@ -105899,7 +105991,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Onyinyechi-Gift",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/126"
       },
       {
@@ -105907,7 +105999,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/119"
       },
       {
@@ -105915,7 +106007,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/117"
       },
       {
@@ -105923,7 +106015,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "CharlesChinedum",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/115"
       },
       {
@@ -105931,7 +106023,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/28"
       },
       {
@@ -105939,7 +106031,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/9"
       },
       {
@@ -105947,7 +106039,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "samieazubike",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/26"
       },
       {
@@ -105955,7 +106047,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/95"
       },
       {
@@ -105963,7 +106055,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/94"
       },
       {
@@ -105971,7 +106063,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/91"
       },
       {
@@ -105979,7 +106071,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6221.0,
+        "overdueHours": 6224.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/82"
       },
       {
@@ -105987,7 +106079,7 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5502.0,
+        "overdueHours": 5505.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/409"
       },
       {
@@ -105995,7 +106087,7 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5502.0,
+        "overdueHours": 5505.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/404"
       }
     ],
@@ -106012,7 +106104,7 @@
     "rewardedInWave": 58797,
     "staleOpenIssues": 7882,
     "staleThresholdDays": 7,
-    "recentlyActiveOpen": 186,
+    "recentlyActiveOpen": 552,
     "recentWindowHours": 2
   },
   "dataQuality": {
@@ -106080,14 +106172,14 @@
     },
     "prReview": {
       "prsReferenced": 465,
-      "fetchedThisRun": 0,
+      "fetchedThisRun": 189,
       "pending": 0,
       "skipped": null,
-      "rateRemaining": null
+      "rateRemaining": 4991
     },
     "paginationCursorPages": 599,
-    "openFetched": 11603,
-    "openReportedTotal": 11603,
+    "openFetched": 12155,
+    "openReportedTotal": 12163,
     "openDuplicatesRemoved": 0,
     "closedScanned": 60000,
     "closedPagesScanned": 600,
@@ -106095,10 +106187,11 @@
     "enrollments": 988,
     "countsStale": false,
     "warnings": [
+      "open issues: fetched 12155 but API reported 12163",
       "closed scan hit the page limit; closed-in-wave totals may be incomplete",
       "16 rewarded issues (3,000 pts) have no assignee and are excluded from contributor tables",
       "scored points differ by definition of \"closed in wave\": resolved=11,551,450, closed=7,996,100, completed=7,995,850; using resolved"
     ]
   },
-  "finishedAt": "2026-12-14T18:06:06+00:00"
+  "finishedAt": "2026-12-14T21:08:30+00:00"
 }
