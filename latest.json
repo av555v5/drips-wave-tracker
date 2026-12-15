@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-15T05:34:12+00:00",
+  "runAt": "2026-12-15T09:01:34+00:00",
   "wave": {
     "waveNumber": 11,
     "startDate": "2026-11-18T14:00:35.145Z",
@@ -9,22 +9,22 @@
     "inWaveWindowNow": false
   },
   "openIssues": {
-    "total": 12652,
-    "totalPoints": 2275850,
+    "total": 12825,
+    "totalPoints": 2295150,
     "distribution": [
       {
         "complexity": "small",
         "basePoints": 100,
-        "count": 3288,
-        "sharePct": 25.99,
-        "currentContribution": 364800,
+        "count": 3441,
+        "sharePct": 26.83,
+        "currentContribution": 380100,
         "multiplierBreakdown": {
-          "1": 2984,
+          "1": 3137,
           "2": 276,
           "4": 28
         },
         "actualPointsBreakdown": {
-          "100": 2984,
+          "100": 3137,
           "200": 276,
           "400": 28
         }
@@ -33,7 +33,7 @@
         "complexity": "medium",
         "basePoints": 150,
         "count": 681,
-        "sharePct": 5.38,
+        "sharePct": 5.31,
         "currentContribution": 112050,
         "multiplierBreakdown": {
           "1": 643,
@@ -49,16 +49,16 @@
       {
         "complexity": "large",
         "basePoints": 200,
-        "count": 8683,
-        "sharePct": 68.63,
-        "currentContribution": 1799000,
+        "count": 8703,
+        "sharePct": 67.86,
+        "currentContribution": 1803000,
         "multiplierBreakdown": {
-          "1": 8423,
+          "1": 8443,
           "2": 234,
           "4": 26
         },
         "actualPointsBreakdown": {
-          "200": 8423,
+          "200": 8443,
           "400": 234,
           "800": 26
         }
@@ -71,15 +71,236 @@
     "scoredPoints": 11551450,
     "remainingClosedPoints": 0
   },
-  "maxTotalPoints": 13827300,
+  "maxTotalPoints": 13846600,
   "scoredPoints": 11551450,
-  "remainingPoints": 2275850,
+  "remainingPoints": 2295150,
   "unawardedOnClosedPoints": 0,
   "newIssuesSinceLastRun": {
-    "newSinceLastRun": 0,
+    "newSinceLastRun": 153,
     "prevOpenCount": 12652,
-    "currentOpenCount": 12652,
-    "newIssuesSample": []
+    "currentOpenCount": 12825,
+    "newIssuesSample": [
+      {
+        "number": 1862,
+        "title": "[Contracts] Add package metadata to Cargo.toml",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1862",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:19:41.000Z"
+      },
+      {
+        "number": 1861,
+        "title": "[Contracts] Pin the Rust toolchain with a rust-toolchain.toml",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1861",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:19:34.000Z"
+      },
+      {
+        "number": 1860,
+        "title": "[Contracts] Add tests for list_gists_by_cell limit 0 and a cursor past the end",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1860",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:19:28.000Z"
+      },
+      {
+        "number": 1859,
+        "title": "[Contracts] list_gists_by_cell with limit 0 returns the same cursor forever",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1859",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:19:22.000Z"
+      },
+      {
+        "number": 1858,
+        "title": "[Contracts] set_hidden and remove_from_cell_index do not extend the TTL of what they write",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1858",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:19:15.000Z"
+      },
+      {
+        "number": 1857,
+        "title": "[Contracts] post_gist accepts an empty or unbounded location_cell and content_hash",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1857",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:19:09.000Z"
+      },
+      {
+        "number": 1856,
+        "title": "[Contracts] delete_gist and remove_gist leave the report records behind",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1856",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:19:02.000Z"
+      },
+      {
+        "number": 1855,
+        "title": "[Contracts] The Reported dedupe marker is never given a TTL extension",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1855",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:55.000Z"
+      },
+      {
+        "number": 1854,
+        "title": "[Contracts] cargo test does not compile: GistPage has no len()",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1854",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:49.000Z"
+      },
+      {
+        "number": 1853,
+        "title": "[Analytics] Upgrade vitest to clear the critical npm audit finding",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1853",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:42.000Z"
+      },
+      {
+        "number": 1852,
+        "title": "[Analytics] query-state.test.ts still has 2 type errors, so the CI typecheck fails",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1852",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:35.000Z"
+      },
+      {
+        "number": 1851,
+        "title": "[Analytics] npm run build fails: useSearchParams needs a Suspense boundary on /overview",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1851",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:29.000Z"
+      },
+      {
+        "number": 1850,
+        "title": "[Frontend] MapLoader creates the dynamic Map component inside useMemo",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1850",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:22.000Z"
+      },
+      {
+        "number": 1849,
+        "title": "[Frontend] Add page metadata and a metadataBase to the Frontend layout",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1849",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:16.000Z"
+      },
+      {
+        "number": 1848,
+        "title": "[Frontend] Add error.tsx and not-found.tsx to the app",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1848",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:09.000Z"
+      },
+      {
+        "number": 1847,
+        "title": "[Frontend] AddGistModal does not trap keyboard focus",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1847",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:18:02.000Z"
+      },
+      {
+        "number": 1846,
+        "title": "[Frontend] AddGistModal still runs its submit timer after the dialog is closed",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1846",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:17:56.000Z"
+      },
+      {
+        "number": 1845,
+        "title": "[Frontend] Run lint in the Frontend Build workflow",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1845",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:17:49.000Z"
+      },
+      {
+        "number": 1844,
+        "title": "[Frontend] next lint is deprecated: move to the ESLint CLI",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1844",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:17:43.000Z"
+      },
+      {
+        "number": 1843,
+        "title": "[Frontend] Add a Prettier config and format the 10 files that fail prettier --check",
+        "repo": "PinSpace-Org/GistPin",
+        "url": "https://github.com/PinSpace-Org/GistPin/issues/1843",
+        "complexity": "small",
+        "points": 100,
+        "pointsMultiplier": 1,
+        "totalPoints": 100,
+        "createdAt": "2026-12-15T06:17:36.000Z"
+      }
+    ]
   },
   "topContributors": [
     {
@@ -102318,6 +102539,24 @@
         "tags": []
       },
       {
+        "repo": "PinSpace-Org/GistPin",
+        "repoUrl": "https://github.com/PinSpace-Org/GistPin",
+        "org": "PinSpace-Org",
+        "openIssues": 156,
+        "unassignedOpen": 156,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 15500,
+        "pointsRemaining": 9500,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "Emmy123222/Stellar-MarketPay-",
         "repoUrl": "https://github.com/Emmy123222/Stellar-MarketPay-",
         "org": "Emmy123222",
@@ -102536,6 +102775,24 @@
         "tags": []
       },
       {
+        "repo": "Dorisio/backend",
+        "repoUrl": "https://github.com/Dorisio/backend",
+        "org": "Dorisio",
+        "openIssues": 61,
+        "unassignedOpen": 61,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 8100,
+        "pointsRemaining": 16900,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "crackedstudio/sharibo",
         "repoUrl": "https://github.com/crackedstudio/sharibo",
         "org": "crackedstudio",
@@ -102585,24 +102842,6 @@
         "pointsBudget": 25000,
         "pointsUsed": 5400,
         "pointsRemaining": 19600,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "Dorisio/backend",
-        "repoUrl": "https://github.com/Dorisio/backend",
-        "org": "Dorisio",
-        "openIssues": 41,
-        "unassignedOpen": 41,
-        "closedInWave": 0,
-        "pointsScored": 0,
-        "distinctContributors": 0,
-        "avgTimeToCloseHours": null,
-        "medianTimeToCloseHours": null,
-        "pointsBudget": 25000,
-        "pointsUsed": 4100,
-        "pointsRemaining": 20900,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -103428,24 +103667,6 @@
         "tags": []
       },
       {
-        "repo": "PinSpace-Org/GistPin",
-        "repoUrl": "https://github.com/PinSpace-Org/GistPin",
-        "org": "PinSpace-Org",
-        "openIssues": 3,
-        "unassignedOpen": 3,
-        "closedInWave": 0,
-        "pointsScored": 0,
-        "distinctContributors": 0,
-        "avgTimeToCloseHours": null,
-        "medianTimeToCloseHours": null,
-        "pointsBudget": 25000,
-        "pointsUsed": 200,
-        "pointsRemaining": 24800,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "3K1-Labs/latch-web-extension",
         "repoUrl": "https://github.com/3K1-Labs/latch-web-extension",
         "org": "3K1-Labs",
@@ -104030,7 +104251,7 @@
   "waveEconomics": {
     "budgetUSD": 75000.0,
     "usdPerPoint": 0.006493,
-    "usdPerPointAtMax": 0.005424,
+    "usdPerPointAtMax": 0.005416,
     "projectedFinalScoredPts": 11551450,
     "projectedUsdPerPoint": 0.006493,
     "waveDurationHours": 168.0,
@@ -105546,7 +105767,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "jobbykings",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/21"
       },
       {
@@ -105554,7 +105775,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "uracles",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/18"
       },
       {
@@ -105562,7 +105783,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Bosun-Josh121",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/101"
       },
       {
@@ -105570,7 +105791,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/98"
       },
       {
@@ -105578,7 +105799,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "jerrygeorge360",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/96"
       },
       {
@@ -105586,7 +105807,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/94"
       },
       {
@@ -105594,7 +105815,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "EmmanuelOloke",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/84"
       },
       {
@@ -105602,7 +105823,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/67"
       },
       {
@@ -105610,7 +105831,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/64"
       },
       {
@@ -105618,7 +105839,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "ikemHood",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/56"
       },
       {
@@ -105626,7 +105847,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Lynndabel",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/87"
       },
       {
@@ -105634,7 +105855,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "FabianSanchezD",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/86"
       },
       {
@@ -105642,7 +105863,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "MUFTIATBAKARE",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/85"
       },
       {
@@ -105650,7 +105871,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Henrichy",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/84"
       },
       {
@@ -105658,7 +105879,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Tybravo",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/83"
       },
       {
@@ -105666,7 +105887,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Allenade",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/74"
       },
       {
@@ -105674,7 +105895,7 @@
         "repo": "PayStell/paystell-website",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7624.6,
+        "overdueHours": 7628.0,
         "url": "https://github.com/PayStell/paystell-website/issues/114"
       },
       {
@@ -105682,7 +105903,7 @@
         "repo": "Gildado/PayD",
         "assignee": "Godbrand0",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/Gildado/PayD/issues/158"
       },
       {
@@ -105690,7 +105911,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/24"
       },
       {
@@ -105698,7 +105919,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/18"
       },
       {
@@ -105706,7 +105927,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/17"
       },
       {
@@ -105714,7 +105935,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/15"
       },
       {
@@ -105722,7 +105943,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/9"
       },
       {
@@ -105730,7 +105951,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/5"
       },
       {
@@ -105738,7 +105959,7 @@
         "repo": "parkerwinner/kor-AssetForge",
         "assignee": "Kevin737866",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/parkerwinner/kor-AssetForge/issues/9"
       },
       {
@@ -105746,7 +105967,7 @@
         "repo": "Gildado/PayD",
         "assignee": "EA10-lite",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/Gildado/PayD/issues/70"
       },
       {
@@ -105754,7 +105975,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Rajkoli145",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7000.6,
+        "overdueHours": 7004.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/149"
       },
       {
@@ -105762,7 +105983,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/80"
       },
       {
@@ -105770,7 +105991,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/79"
       },
       {
@@ -105778,7 +105999,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/78"
       },
       {
@@ -105786,7 +106007,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/361"
       },
       {
@@ -105794,7 +106015,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/357"
       },
       {
@@ -105802,7 +106023,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/351"
       },
       {
@@ -105810,7 +106031,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "JojoFlex1",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/49"
       },
       {
@@ -105818,7 +106039,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "Babigdk",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/41"
       },
       {
@@ -105826,7 +106047,7 @@
         "repo": "gear5labs/chenpilot-client",
         "assignee": "She-ge",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/gear5labs/chenpilot-client/issues/30"
       },
       {
@@ -105834,7 +106055,7 @@
         "repo": "LightForgeHub/SkillSphere-Contracts",
         "assignee": "clintjeff2",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/LightForgeHub/SkillSphere-Contracts/issues/31"
       },
       {
@@ -105842,7 +106063,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Onyinyechi-Gift",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/126"
       },
       {
@@ -105850,7 +106071,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/119"
       },
       {
@@ -105858,7 +106079,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/117"
       },
       {
@@ -105866,7 +106087,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "CharlesChinedum",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/115"
       },
       {
@@ -105874,7 +106095,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/28"
       },
       {
@@ -105882,7 +106103,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/9"
       },
       {
@@ -105890,7 +106111,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "samieazubike",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/26"
       },
       {
@@ -105898,7 +106119,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/95"
       },
       {
@@ -105906,7 +106127,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/94"
       },
       {
@@ -105914,7 +106135,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/91"
       },
       {
@@ -105922,7 +106143,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6232.6,
+        "overdueHours": 6236.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/82"
       },
       {
@@ -105930,7 +106151,7 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5513.6,
+        "overdueHours": 5517.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/409"
       },
       {
@@ -105938,7 +106159,7 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5513.6,
+        "overdueHours": 5517.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/404"
       }
     ],
@@ -106023,14 +106244,14 @@
     },
     "prReview": {
       "prsReferenced": 463,
-      "fetchedThisRun": 0,
+      "fetchedThisRun": 189,
       "pending": 0,
       "skipped": null,
-      "rateRemaining": null
+      "rateRemaining": 4994
     },
     "paginationCursorPages": 599,
-    "openFetched": 12652,
-    "openReportedTotal": 12652,
+    "openFetched": 12825,
+    "openReportedTotal": 12825,
     "openDuplicatesRemoved": 0,
     "closedScanned": 60000,
     "closedPagesScanned": 600,
@@ -106043,5 +106264,5 @@
       "scored points differ by definition of \"closed in wave\": resolved=11,551,450, closed=7,996,100, completed=7,995,850; using resolved"
     ]
   },
-  "finishedAt": "2026-12-15T05:37:19+00:00"
+  "finishedAt": "2026-12-15T09:07:11+00:00"
 }
