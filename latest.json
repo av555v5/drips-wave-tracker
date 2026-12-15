@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-15T12:01:38+00:00",
+  "runAt": "2026-12-15T15:01:41+00:00",
   "wave": {
     "waveNumber": 11,
     "startDate": "2026-11-18T14:00:35.145Z",
@@ -9,22 +9,22 @@
     "inWaveWindowNow": false
   },
   "openIssues": {
-    "total": 13328,
-    "totalPoints": 2380750,
+    "total": 13398,
+    "totalPoints": 2402050,
     "distribution": [
       {
         "complexity": "small",
         "basePoints": 100,
-        "count": 3591,
-        "sharePct": 26.94,
-        "currentContribution": 395100,
+        "count": 3518,
+        "sharePct": 26.26,
+        "currentContribution": 387800,
         "multiplierBreakdown": {
-          "1": 3287,
+          "1": 3214,
           "2": 276,
           "4": 28
         },
         "actualPointsBreakdown": {
-          "100": 3287,
+          "100": 3214,
           "200": 276,
           "400": 28
         }
@@ -33,7 +33,7 @@
         "complexity": "medium",
         "basePoints": 150,
         "count": 681,
-        "sharePct": 5.11,
+        "sharePct": 5.08,
         "currentContribution": 112050,
         "multiplierBreakdown": {
           "1": 643,
@@ -49,16 +49,16 @@
       {
         "complexity": "large",
         "basePoints": 200,
-        "count": 9056,
-        "sharePct": 67.95,
-        "currentContribution": 1873600,
+        "count": 9199,
+        "sharePct": 68.66,
+        "currentContribution": 1902200,
         "multiplierBreakdown": {
-          "1": 8796,
+          "1": 8939,
           "2": 234,
           "4": 26
         },
         "actualPointsBreakdown": {
-          "200": 8796,
+          "200": 8939,
           "400": 234,
           "800": 26
         }
@@ -71,234 +71,234 @@
     "scoredPoints": 11551450,
     "remainingClosedPoints": 0
   },
-  "maxTotalPoints": 13932200,
+  "maxTotalPoints": 13953500,
   "scoredPoints": 11551450,
-  "remainingPoints": 2380750,
+  "remainingPoints": 2402050,
   "unawardedOnClosedPoints": 0,
   "newIssuesSinceLastRun": {
-    "newSinceLastRun": 503,
-    "prevOpenCount": 12825,
-    "currentOpenCount": 13328,
+    "newSinceLastRun": 31,
+    "prevOpenCount": 13328,
+    "currentOpenCount": 13398,
     "newIssuesSample": [
       {
-        "number": 1747,
-        "title": "[ST-125] Introduce an AnchorBatch record instead of copying batch fields onto every audit entry",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1747",
-        "complexity": "small",
-        "points": 100,
+        "number": 43,
+        "title": "Record Wasm build provenance for verified deployments",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/43",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:25.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:18:14.000Z"
       },
       {
-        "number": 1746,
-        "title": "[ST-124] Document exactly what audit data goes on-chain and who can see Merkle sibling hashes",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1746",
-        "complexity": "small",
-        "points": 100,
+        "number": 42,
+        "title": "Establish a measured benchmark regression policy",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/42",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:22.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:18:02.000Z"
       },
       {
-        "number": 1745,
-        "title": "[ST-123] Tighten stellar-service tests that assert too little about anchoring and verification",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1745",
-        "complexity": "small",
-        "points": 100,
+        "number": 41,
+        "title": "Generate and verify a Soroban contract spec artifact in CI",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/41",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:19.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:18:00.000Z"
       },
       {
-        "number": 1744,
-        "title": "[ST-122] Prevent anchor results above the API JSON body limit from being re-anchored in a loop",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1744",
-        "complexity": "small",
-        "points": 100,
+        "number": 40,
+        "title": "Add complete event topic and payload compatibility tests",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/40",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:17.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:58.000Z"
       },
       {
-        "number": 1743,
-        "title": "[ST-121] Fix the audit detail pane so tampered results show the right anchor mode, hashes and roots",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1743",
-        "complexity": "small",
-        "points": 100,
+        "number": 39,
+        "title": "Add boundary and property tests for integer square root",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/39",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:14.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:57.000Z"
       },
       {
-        "number": 1742,
-        "title": "[ST-120] Validate each Merkle proof and the applied count when persisting an anchor result",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1742",
-        "complexity": "small",
-        "points": 100,
+        "number": 38,
+        "title": "Document event schemas and provide an indexer example",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/38",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:10.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:55.000Z"
       },
       {
-        "number": 1741,
-        "title": "[ST-119] Scope the anchoring health report so one clinic admin cannot see other tenants' queue data",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1741",
-        "complexity": "small",
-        "points": 100,
+        "number": 37,
+        "title": "Add read-only preflight checks before Testnet demo transactions",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/37",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:07.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:54.000Z"
       },
       {
-        "number": 1740,
-        "title": "[ST-118] Use one shared critical-action list so staff.role_changed is really anchored immediately",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1740",
-        "complexity": "small",
-        "points": 100,
+        "number": 36,
+        "title": "Validate deployment configuration before creating a contract",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/36",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:04.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:52.000Z"
       },
       {
-        "number": 1739,
-        "title": "[ST-117] End-to-end integration tests with fault injection (api, stellar-service, Stellar)",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1739",
-        "complexity": "small",
-        "points": 100,
+        "number": 35,
+        "title": "Set a reviewed coverage floor for contract CI",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/35",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:56:02.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:50.000Z"
       },
       {
-        "number": 1738,
-        "title": "[ST-116] Anchoring pipeline metrics",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1738",
-        "complexity": "small",
-        "points": 100,
+        "number": 34,
+        "title": "Verify state consistency when token transfers fail",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/34",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:59.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:49.000Z"
       },
       {
-        "number": 1737,
-        "title": "[ST-115] Timeouts, abort signals and bulkheads on every outbound `fetch`",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1737",
-        "complexity": "small",
-        "points": 100,
+        "number": 33,
+        "title": "Add shell linting and syntax checks for operational scripts",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/33",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:56.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:48.000Z"
       },
       {
-        "number": 1736,
-        "title": "[ST-114] Upgrade internal service-to-service auth beyond a static shared token",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1736",
-        "complexity": "small",
-        "points": 100,
+        "number": 32,
+        "title": "Define and verify the Rust minimum-version policy",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/32",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:53.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:47.000Z"
       },
       {
-        "number": 1735,
-        "title": "[ST-113] Expose independent time evidence in verification (ledger close time)",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1735",
-        "complexity": "small",
-        "points": 100,
+        "number": 31,
+        "title": "Publish benchmark output as a CI artifact",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/31",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:50.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:45.000Z"
       },
       {
-        "number": 1734,
-        "title": "[ST-112] Surface signing-key authorization in the portal, API and CLI output",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1734",
-        "complexity": "small",
-        "points": 100,
+        "number": 30,
+        "title": "Define a safe LP position expiry and recovery policy",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/30",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:47.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:44.000Z"
       },
       {
-        "number": 1733,
-        "title": "[ST-111] Remove Horizon history retention as a hidden dependency of verification",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1733",
-        "complexity": "small",
-        "points": 100,
+        "number": 29,
+        "title": "Add a reproducible Rust client integration example",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/29",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:45.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:43.000Z"
       },
       {
-        "number": 1732,
-        "title": "[ST-110] Record ledger evidence for each anchor (ledger sequence, close time, envelope and result XDR)",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1732",
-        "complexity": "small",
-        "points": 100,
+        "number": 28,
+        "title": "Pin GitHub Actions to immutable commit references",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/28",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:42.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:41.000Z"
       },
       {
-        "number": 1731,
-        "title": "[ST-109] Deliver scheduler alerts to real channels",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1731",
-        "complexity": "small",
-        "points": 100,
+        "number": 27,
+        "title": "Add regression tests for stable ContractError numeric codes",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/27",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:39.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:40.000Z"
       },
       {
-        "number": 1730,
-        "title": "[ST-108] Persist scheduler state so health survives restarts",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1730",
-        "complexity": "small",
-        "points": 100,
+        "number": 26,
+        "title": "Test quote functions near i128 arithmetic limits",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/26",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:36.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:39.000Z"
       },
       {
-        "number": 1729,
-        "title": "[ST-107] Leader election / distributed lock so multiple stellar-service instances are safe",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1729",
-        "complexity": "small",
-        "points": 100,
+        "number": 25,
+        "title": "Clarify total liquidity and provider amount accounting semantics",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/25",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:33.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:37.000Z"
       },
       {
-        "number": 1728,
-        "title": "[ST-106] Review Merkle construction for second-preimage resistance and odd-node handling",
-        "repo": "CIVRA-INC/LumenHealth",
-        "url": "https://github.com/CIVRA-INC/LumenHealth/issues/1728",
-        "complexity": "small",
-        "points": 100,
+        "number": 24,
+        "title": "Expand tests for ceiling division and reserve-ratio deposit rounding",
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "url": "https://github.com/blocksmith-forge/blocksmith-forge-contracts/issues/24",
+        "complexity": "large",
+        "points": 200,
         "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2026-12-15T11:55:30.000Z"
+        "totalPoints": 200,
+        "createdAt": "2026-12-15T14:17:35.000Z"
       }
     ]
   },
@@ -88653,7 +88653,7 @@
   ],
   "contributorsCount": 3467,
   "perRepo": {
-    "totalRepos": 863,
+    "totalRepos": 864,
     "enrolledRepos": 988,
     "topRepos": [
       {
@@ -92418,8 +92418,8 @@
         "avgTimeToCloseHours": 180.38,
         "medianTimeToCloseHours": 102.36,
         "pointsBudget": 25000,
-        "pointsUsed": 14700,
-        "pointsRemaining": 10300,
+        "pointsUsed": 19600,
+        "pointsRemaining": 5400,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -96223,24 +96223,6 @@
         "tags": []
       },
       {
-        "repo": "ANYTECHS/clips-frontend",
-        "repoUrl": "https://github.com/ANYTECHS/clips-frontend",
-        "org": "ANYTECHS",
-        "openIssues": 1,
-        "unassignedOpen": 0,
-        "closedInWave": 72,
-        "pointsScored": 14400,
-        "distinctContributors": 19,
-        "avgTimeToCloseHours": 179.0,
-        "medianTimeToCloseHours": 128.9,
-        "pointsBudget": 25000,
-        "pointsUsed": 200,
-        "pointsRemaining": 24800,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
         "repo": "anchor-tools/stellar-toml-lint",
         "repoUrl": "https://github.com/anchor-tools/stellar-toml-lint",
         "org": "anchor-tools",
@@ -96251,6 +96233,24 @@
         "distinctContributors": 22,
         "avgTimeToCloseHours": 166.31,
         "medianTimeToCloseHours": 167.04,
+        "pointsBudget": 25000,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
+        "repo": "ANYTECHS/clips-frontend",
+        "repoUrl": "https://github.com/ANYTECHS/clips-frontend",
+        "org": "ANYTECHS",
+        "openIssues": 0,
+        "unassignedOpen": 0,
+        "closedInWave": 72,
+        "pointsScored": 14400,
+        "distinctContributors": 18,
+        "avgTimeToCloseHours": 179.0,
+        "medianTimeToCloseHours": 128.9,
         "pointsBudget": 25000,
         "pointsUsed": 0,
         "pointsRemaining": 25000,
@@ -97108,16 +97108,16 @@
         "repo": "Meet-hybrid/soroban-forge",
         "repoUrl": "https://github.com/Meet-hybrid/soroban-forge",
         "org": "Meet-hybrid",
-        "openIssues": 20,
-        "unassignedOpen": 20,
+        "openIssues": 54,
+        "unassignedOpen": 54,
         "closedInWave": 64,
         "pointsScored": 12800,
         "distinctContributors": 21,
         "avgTimeToCloseHours": 125.86,
         "medianTimeToCloseHours": 104.01,
         "pointsBudget": 25000,
-        "pointsUsed": 4000,
-        "pointsRemaining": 21000,
+        "pointsUsed": 10800,
+        "pointsRemaining": 14200,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -100060,8 +100060,8 @@
         "avgTimeToCloseHours": 77.09,
         "medianTimeToCloseHours": 66.16,
         "pointsBudget": 25000,
-        "pointsUsed": 12500,
-        "pointsRemaining": 12500,
+        "pointsUsed": 14900,
+        "pointsRemaining": 10100,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -103015,6 +103015,24 @@
         "tags": []
       },
       {
+        "repo": "blocksmith-forge/blocksmith-forge-contracts",
+        "repoUrl": "https://github.com/blocksmith-forge/blocksmith-forge-contracts",
+        "org": "blocksmith-forge",
+        "openIssues": 31,
+        "unassignedOpen": 31,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 6200,
+        "pointsRemaining": 18800,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "mericcintosun/alvinmunk",
         "repoUrl": "https://github.com/mericcintosun/alvinmunk",
         "org": "mericcintosun",
@@ -103199,6 +103217,24 @@
         "tags": []
       },
       {
+        "repo": "Meet-hybrid/agentflow",
+        "repoUrl": "https://github.com/Meet-hybrid/agentflow",
+        "org": "Meet-hybrid",
+        "openIssues": 12,
+        "unassignedOpen": 12,
+        "closedInWave": 0,
+        "pointsScored": 0,
+        "distinctContributors": 0,
+        "avgTimeToCloseHours": null,
+        "medianTimeToCloseHours": null,
+        "pointsBudget": 25000,
+        "pointsUsed": 2400,
+        "pointsRemaining": 22600,
+        "pointsMultiplier": 1,
+        "isFeatured": false,
+        "tags": []
+      },
+      {
         "repo": "LumenRoute/lumenbazaar-backend",
         "repoUrl": "https://github.com/LumenRoute/lumenbazaar-backend",
         "org": "LumenRoute",
@@ -103356,24 +103392,6 @@
         "pointsBudget": 25000,
         "pointsUsed": 600,
         "pointsRemaining": 24400,
-        "pointsMultiplier": 1,
-        "isFeatured": false,
-        "tags": []
-      },
-      {
-        "repo": "Ibinola/soroban-dev-console",
-        "repoUrl": "https://github.com/Ibinola/soroban-dev-console",
-        "org": "Ibinola",
-        "openIssues": 6,
-        "unassignedOpen": 2,
-        "closedInWave": 0,
-        "pointsScored": 0,
-        "distinctContributors": 1,
-        "avgTimeToCloseHours": null,
-        "medianTimeToCloseHours": null,
-        "pointsBudget": 25000,
-        "pointsUsed": 1200,
-        "pointsRemaining": 23800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -104251,7 +104269,7 @@
   "waveEconomics": {
     "budgetUSD": 75000.0,
     "usdPerPoint": 0.006493,
-    "usdPerPointAtMax": 0.005383,
+    "usdPerPointAtMax": 0.005375,
     "projectedFinalScoredPts": 11551450,
     "projectedUsdPerPoint": 0.006493,
     "waveDurationHours": 168.0,
@@ -105757,7 +105775,7 @@
     }
   },
   "applicationPipeline": {
-    "openAssigned": 4795,
+    "openAssigned": 4790,
     "openWithAppsNoAssignment": 0,
     "avgApplicationsPerOpen": 0.0,
     "mostCompetitionIssues": [],
@@ -105767,7 +105785,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "jobbykings",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/21"
       },
       {
@@ -105775,7 +105793,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "uracles",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/18"
       },
       {
@@ -105783,7 +105801,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Bosun-Josh121",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/101"
       },
       {
@@ -105791,7 +105809,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/98"
       },
       {
@@ -105799,7 +105817,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "jerrygeorge360",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/96"
       },
       {
@@ -105807,7 +105825,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/94"
       },
       {
@@ -105815,7 +105833,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "EmmanuelOloke",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/84"
       },
       {
@@ -105823,7 +105841,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/67"
       },
       {
@@ -105831,7 +105849,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "gaius01",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/64"
       },
       {
@@ -105839,7 +105857,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "ikemHood",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/56"
       },
       {
@@ -105847,7 +105865,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Lynndabel",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/87"
       },
       {
@@ -105855,7 +105873,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "FabianSanchezD",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/86"
       },
       {
@@ -105863,7 +105881,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "MUFTIATBAKARE",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/85"
       },
       {
@@ -105871,7 +105889,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Henrichy",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/84"
       },
       {
@@ -105879,7 +105897,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Tybravo",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/83"
       },
       {
@@ -105887,7 +105905,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Allenade",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/74"
       },
       {
@@ -105895,7 +105913,7 @@
         "repo": "PayStell/paystell-website",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 7631.0,
+        "overdueHours": 7634.0,
         "url": "https://github.com/PayStell/paystell-website/issues/114"
       },
       {
@@ -105903,7 +105921,7 @@
         "repo": "Gildado/PayD",
         "assignee": "Godbrand0",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/Gildado/PayD/issues/158"
       },
       {
@@ -105911,7 +105929,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/24"
       },
       {
@@ -105919,7 +105937,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/18"
       },
       {
@@ -105927,7 +105945,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/17"
       },
       {
@@ -105935,7 +105953,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/15"
       },
       {
@@ -105943,7 +105961,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/9"
       },
       {
@@ -105951,7 +105969,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/5"
       },
       {
@@ -105959,7 +105977,7 @@
         "repo": "parkerwinner/kor-AssetForge",
         "assignee": "Kevin737866",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/parkerwinner/kor-AssetForge/issues/9"
       },
       {
@@ -105967,7 +105985,7 @@
         "repo": "Gildado/PayD",
         "assignee": "EA10-lite",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/Gildado/PayD/issues/70"
       },
       {
@@ -105975,7 +105993,7 @@
         "repo": "Inferara/soroban-security-portal",
         "assignee": "Rajkoli145",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7007.0,
+        "overdueHours": 7010.0,
         "url": "https://github.com/Inferara/soroban-security-portal/issues/149"
       },
       {
@@ -105983,7 +106001,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/80"
       },
       {
@@ -105991,7 +106009,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/79"
       },
       {
@@ -105999,7 +106017,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/78"
       },
       {
@@ -106007,7 +106025,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/361"
       },
       {
@@ -106015,7 +106033,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/357"
       },
       {
@@ -106023,7 +106041,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/351"
       },
       {
@@ -106031,7 +106049,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "JojoFlex1",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/49"
       },
       {
@@ -106039,7 +106057,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "Babigdk",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/41"
       },
       {
@@ -106047,7 +106065,7 @@
         "repo": "gear5labs/chenpilot-client",
         "assignee": "She-ge",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/gear5labs/chenpilot-client/issues/30"
       },
       {
@@ -106055,7 +106073,7 @@
         "repo": "LightForgeHub/SkillSphere-Contracts",
         "assignee": "clintjeff2",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/LightForgeHub/SkillSphere-Contracts/issues/31"
       },
       {
@@ -106063,7 +106081,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Onyinyechi-Gift",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/126"
       },
       {
@@ -106071,7 +106089,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/119"
       },
       {
@@ -106079,7 +106097,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/117"
       },
       {
@@ -106087,7 +106105,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "CharlesChinedum",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/115"
       },
       {
@@ -106095,7 +106113,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/28"
       },
       {
@@ -106103,7 +106121,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/9"
       },
       {
@@ -106111,7 +106129,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "samieazubike",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/26"
       },
       {
@@ -106119,7 +106137,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/95"
       },
       {
@@ -106127,7 +106145,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/94"
       },
       {
@@ -106135,7 +106153,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/91"
       },
       {
@@ -106143,7 +106161,7 @@
         "repo": "gear5labs/chenpilot",
         "assignee": "vhictorr",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6239.0,
+        "overdueHours": 6242.0,
         "url": "https://github.com/gear5labs/chenpilot/issues/82"
       },
       {
@@ -106151,7 +106169,7 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5520.0,
+        "overdueHours": 5523.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/409"
       },
       {
@@ -106159,24 +106177,24 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "Ahmedscreativeverse",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5520.0,
+        "overdueHours": 5523.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/404"
       }
     ],
-    "staleAssignmentsCount": 4795
+    "staleAssignmentsCount": 4790
   },
   "issueQuality": {
     "closedWithPR": 412271,
-    "closedWithoutPR": 15342,
+    "closedWithoutPR": 15348,
     "prToIssueRatio": 96.41,
     "bounceRate": 3.59,
     "countsScope": "program, all time",
     "countsStale": false,
     "closedPrInWave": 40985,
     "rewardedInWave": 58797,
-    "staleOpenIssues": 7871,
+    "staleOpenIssues": 7864,
     "staleThresholdDays": 7,
-    "recentlyActiveOpen": 620,
+    "recentlyActiveOpen": 77,
     "recentWindowHours": 2
   },
   "dataQuality": {
@@ -106244,14 +106262,14 @@
     },
     "prReview": {
       "prsReferenced": 463,
-      "fetchedThisRun": 0,
+      "fetchedThisRun": 179,
       "pending": 0,
       "skipped": null,
-      "rateRemaining": null
+      "rateRemaining": 4992
     },
     "paginationCursorPages": 599,
-    "openFetched": 13328,
-    "openReportedTotal": 13328,
+    "openFetched": 13398,
+    "openReportedTotal": 13398,
     "openDuplicatesRemoved": 0,
     "closedScanned": 60000,
     "closedPagesScanned": 600,
@@ -106264,5 +106282,5 @@
       "scored points differ by definition of \"closed in wave\": resolved=11,551,450, closed=7,996,100, completed=7,995,850; using resolved"
     ]
   },
-  "finishedAt": "2026-12-15T12:05:17+00:00"
+  "finishedAt": "2026-12-15T15:08:23+00:00"
 }
