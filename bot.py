@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Drips Stellar Wave 11 tracker bot (runs on a schedule via GitHub Actions).
+Drips Stellar Wave 12 tracker bot (runs on a schedule via GitHub Actions).
 
 Per run it produces, under runs/<UTC-timestamp>/ : summary.json, summary.md,
 contributors.json, repos.json. It also maintains:
@@ -41,7 +41,7 @@ from typing import Any
 
 # ──────────────────────────── CONFIG ────────────────────────────
 PID        = 'fdc01c95-806f-4b6a-998b-a6ed37e0d81b'   # Stellar Wave program
-WAVE_NUM   = 11
+WAVE_NUM   = 12
 
 ROOT       = Path(__file__).resolve().parent
 STATE_DIR  = ROOT / 'state'
@@ -262,7 +262,7 @@ def fetch_closed_scan(wave_start: dt.datetime, wave_end: dt.datetime) -> tuple[l
     """Scan closed issues with a linked PR, newest-updated first. Scanning stops
     only after two consecutive pages in which EVERY issue was last touched before
     the Wave start (such issues cannot belong to the Wave). Classification into
-    "closed in Wave 11" happens afterwards, in select_closed_in_wave()."""
+    "closed in Wave 12" happens afterwards, in select_closed_in_wave()."""
     log(f'[2/6] Scanning closed+PR issues for Wave {WAVE_NUM} '
         f'({wave_start.isoformat()} → {wave_end.isoformat()})...')
     streak = 0
@@ -297,7 +297,7 @@ def resolved_in_wave(i: dict, wave: dict) -> bool | None:
 
 
 def select_closed_in_wave(items: list[dict], wave: dict, ws, we) -> tuple[list[dict], dict]:
-    """Decide which scanned issues count as "closed in Wave 11" and report the
+    """Decide which scanned issues count as "closed in Wave 12" and report the
     result under every plausible definition, so the numbers can be compared with
     the Drips site and the right definition pinned (env WAVE_CLOSED_BASIS =
     resolved | closed | completed | auto)."""
@@ -613,18 +613,18 @@ def detect_new_issues(open_issues, last_state) -> dict[str, Any]:
 
 
 # ──────────────────────────── OUTPUT ────────────────────────────
-def build_snapshot(started, wave11, open_issues, dist, closed_metrics, contributors, new_issues,
+def build_snapshot(started, wave, open_issues, dist, closed_metrics, contributors, new_issues,
                    per_repo, enrollments_n, wave_econ, velocity, pipeline, quality, dq) -> dict:
-    ws, we = parse_iso(wave11['startDate']), parse_iso(wave11['endDate'])
+    ws, we = parse_iso(wave['startDate']), parse_iso(wave['endDate'])
     open_pts, closed_pts = dist['currentTotalPoints'], closed_metrics['closedTotalPoints']
     max_pts, scored = open_pts + closed_pts, closed_metrics['scoredPoints']
     return {
         'runAt': started.isoformat(),
-        'wave': {'waveNumber': WAVE_NUM, 'startDate': wave11.get('startDate'), 'endDate': wave11.get('endDate'),
-                 'status': wave11.get('status'), 'budgetUSD': wave11.get('budgetUSD'),
+        'wave': {'waveNumber': WAVE_NUM, 'startDate': wave.get('startDate'), 'endDate': wave.get('endDate'),
+                 'status': wave.get('status'), 'budgetUSD': wave.get('budgetUSD'),
                  'inWaveWindowNow': ws <= started <= we},
         'openIssues': {'total': dist['totalOpenIssues'], 'totalPoints': open_pts, 'distribution': dist['byComplexity']},
-        'closedInWave11': closed_metrics,
+        'closedInWave11': closed_metrics,  # Legacy key used by the dashboard.
         'maxTotalPoints': max_pts,                    # open + closed-in-wave, Σ points × multiplier
         'scoredPoints': scored,                       # Σ pointsEarned
         'remainingPoints': open_pts,                  # claimable: still-open issues only
@@ -1099,22 +1099,22 @@ def main() -> int:
                 log(f'[0] SKIP: last run was {mins:.1f} min ago (< {SKIP_THRESHOLD_MIN}). Exiting cleanly.')
                 return 0
 
-    wave11 = fetch_wave_meta()
-    if not wave11:
+    wave = fetch_wave_meta()
+    if not wave:
         log(f'ERROR: Wave {WAVE_NUM} not found in program {PID}')
         return 1
-    ws, we = parse_iso(wave11['startDate']), parse_iso(wave11['endDate'])
-    budget = float(wave11.get('budgetUSD') or 0)
-    log(f'Wave {WAVE_NUM}: {wave11["startDate"]} → {wave11["endDate"]}  status={wave11.get("status")}  budget=${budget:,.0f}\n')
+    ws, we = parse_iso(wave['startDate']), parse_iso(wave['endDate'])
+    budget = float(wave.get('budgetUSD') or 0)
+    log(f'Wave {WAVE_NUM}: {wave["startDate"]} → {wave["endDate"]}  status={wave.get("status")}  budget=${budget:,.0f}\n')
 
     open_issues, open_meta = fetch_open_issues()
     log(f'  open issues: {len(open_issues)}\n')
-    if not open_issues and last_state and (last_state.get('openIssuesTotal') or 0) > 0 and wave11.get('status') != 'ended':
+    if not open_issues and last_state and (last_state.get('openIssuesTotal') or 0) > 0 and wave.get('status') != 'ended':
         log('ERROR: fetched 0 open issues but the previous run had some. Aborting so good data is not overwritten.')
         return 1
 
     closed_items, closed_meta = fetch_closed_scan(ws, we)
-    closed, recon = select_closed_in_wave(closed_items, wave11, ws, we)
+    closed, recon = select_closed_in_wave(closed_items, wave, ws, we)
     closed_meta['closedPrInWindow'] = recon['bases']['closed']['issues']
 
     log('[4/6] Fetching enrollments + filter counts...')
@@ -1176,7 +1176,7 @@ def main() -> int:
     for w_ in warnings:
         log(f'  WARN: {w_}')
 
-    snap = build_snapshot(started, wave11, open_issues, dist, closed_metrics, contributors, new_issues,
+    snap = build_snapshot(started, wave, open_issues, dist, closed_metrics, contributors, new_issues,
                           per_repo, len(enrollments), wave_econ, velocity, pipeline, quality, dq)
     snap['finishedAt'] = utcnow().replace(microsecond=0).isoformat()
 
