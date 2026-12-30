@@ -1,24 +1,24 @@
 # Drips Stellar Wave 12 — snapshot
 
-**Run at (UTC):** 2026-12-29T15:01:32+00:00  
+**Run at (UTC):** 2026-12-30T21:01:43+00:00  
 **Window:** 2026-12-16T14:00:00.741Z → 2026-12-23T14:00:00.813Z  
 **Status:** ended  **Budget:** $75,000  
 **In window now?** NO
 
 ## Points (Σ points × pointsMultiplier per issue)
 
-- Open issues: 1,419,950 pts across 7,492 issues
-- Closed in Wave 12: 11,840,200 pts across 59,510 rewarded issues
-- **Max total:** 13,260,150   **Scored:** 11,840,200   **Remaining claimable:** 1,419,950
+- Open issues: 1,384,200 pts across 7,394 issues
+- Closed in Wave 12: 11,840,050 pts across 59,497 rewarded issues
+- **Max total:** 13,224,250   **Scored:** 11,840,050   **Remaining claimable:** 1,384,200
 - Closed but paid below full value: 0
 
 ## Distribution
 
 | Complexity | Base | Open | Share | Multipliers | Contribution |
 |:--|--:|--:|--:|---|--:|
-| small | 100 | 1,506 | 20.1% | ×1=1206, ×2=277, ×4=23 | 185,200 |
-| medium | 150 | 586 | 7.82% | ×1=555, ×2=27, ×4=4 | 93,750 |
-| large | 200 | 5,400 | 72.08% | ×1=5121, ×2=266, ×4=13 | 1,141,000 |
+| small | 100 | 1,604 | 21.69% | ×1=1313, ×2=272, ×4=19 | 193,300 |
+| medium | 150 | 577 | 7.8% | ×1=550, ×2=26, ×4=1 | 90,900 |
+| large | 200 | 5,213 | 70.5% | ×1=4940, ×2=266, ×4=7 | 1,100,000 |
 
 ## New issues since last run: 0
 
@@ -54,16 +54,16 @@ Closed-in-wave basis used: **resolved** (requested: auto)
 
 | Definition | Issues | Rewarded | Points scored | Total points |
 |:--|--:|--:|--:|--:|
-| resolved | 59,510 | 59,510 | 11,840,200 | 11,840,200 |
-| closed | 44,165 | 44,014 | 8,726,750 | 8,726,750 |
-| completed | 44,023 | 44,023 | 8,726,900 | 8,726,900 |
+| resolved | 59,497 | 59,497 | 11,840,050 | 11,840,050 |
+| closed | 43,961 | 43,810 | 8,686,400 | 8,686,400 |
+| completed | 43,822 | 43,822 | 8,687,750 | 8,687,750 |
 
-resolvedInWave values seen: [("{'id': 'd77cf445-68e1-4f24-b4b2-6c0f1759c2ef', 'waveProgramId': 'fdc01c95-806f-4", 59510), ("{'id': '4927b67c-6bfc-4bad-8cee-bf29702b16ee', 'waveProgramId': 'fdc01c95-806f-4", 189), ("{'id': '36ee4785-3a2c-4cde-a893-25fa48f0931e', 'waveProgramId': 'fdc01c95-806f-4", 166), ("{'id': '25c87af5-ed75-4a77-a932-f7f135d52881', 'waveProgramId': 'fdc01c95-806f-4", 6), ("{'id': '0ce1fc63-8654-4cab-8ae2-6f4e785fc5ce', 'waveProgramId': 'fdc01c95-806f-4", 6), ("{'id': 'd2b15ecf-e1f6-4999-a671-39c660d8c846', 'waveProgramId': 'fdc01c95-806f-4", 2)]
+resolvedInWave values seen: [("{'id': 'd77cf445-68e1-4f24-b4b2-6c0f1759c2ef', 'waveProgramId': 'fdc01c95-806f-4", 59497), ("{'id': '4927b67c-6bfc-4bad-8cee-bf29702b16ee', 'waveProgramId': 'fdc01c95-806f-4", 190), ("{'id': '36ee4785-3a2c-4cde-a893-25fa48f0931e', 'waveProgramId': 'fdc01c95-806f-4", 166), ("{'id': '25c87af5-ed75-4a77-a932-f7f135d52881', 'waveProgramId': 'fdc01c95-806f-4", 6), ("{'id': '0ce1fc63-8654-4cab-8ae2-6f4e785fc5ce', 'waveProgramId': 'fdc01c95-806f-4", 6), ("{'id': 'da9db903-60d7-4e03-83de-ff8fd59bccf5', 'waveProgramId': 'fdc01c95-806f-4", 3)]
 
-- prReview: {'prsReferenced': 813, 'fetchedThisRun': 205, 'pending': 0, 'skipped': None, 'rateRemaining': 4998}
+- prReview: {'prsReferenced': 818, 'fetchedThisRun': 205, 'pending': 0, 'skipped': None, 'rateRemaining': 4997}
 - paginationCursorPages: 599
-- openFetched: 7492
-- openReportedTotal: 7492
+- openFetched: 7394
+- openReportedTotal: 7394
 - openDuplicatesRemoved: 0
 - closedScanned: 60000
 - closedPagesScanned: 600
@@ -71,5 +71,5 @@ resolvedInWave values seen: [("{'id': 'd77cf445-68e1-4f24-b4b2-6c0f1759c2ef', 'w
 - enrollments: 963
 - countsStale: False
 - ⚠ closed scan hit the page limit; closed-in-wave totals may be incomplete
-- ⚠ 7 rewarded issues (1,300 pts) have no assignee and are excluded from contributor tables
-- ⚠ scored points differ by definition of "closed in wave": resolved=11,840,200, closed=8,726,750, completed=8,726,900; using resolved
+- ⚠ 8 rewarded issues (2,100 pts) have no assignee and are excluded from contributor tables
+- ⚠ scored points differ by definition of "closed in wave": resolved=11,840,050, closed=8,686,400, completed=8,687,750; using resolved
