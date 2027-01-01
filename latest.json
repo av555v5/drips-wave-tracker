@@ -1,5 +1,5 @@
 {
-  "runAt": "2027-01-01T06:01:23+00:00",
+  "runAt": "2027-01-01T09:01:22+00:00",
   "wave": {
     "waveNumber": 12,
     "startDate": "2026-12-16T14:00:00.741Z",
@@ -76,231 +76,10 @@
   "remainingPoints": 1370700,
   "unawardedOnClosedPoints": 0,
   "newIssuesSinceLastRun": {
-    "newSinceLastRun": 63,
-    "prevOpenCount": 7294,
+    "newSinceLastRun": 0,
+    "prevOpenCount": 7356,
     "currentOpenCount": 7356,
-    "newIssuesSample": [
-      {
-        "number": 1945,
-        "title": "[Wave 200pts] Role changes only reach the web app when the access token expires",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1945",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:28:25.000Z"
-      },
-      {
-        "number": 1944,
-        "title": "[Wave 200pts] Organizer tools have no way in from the UI, and attendees see a 'View analytics' link that bounces them home",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1944",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:28:21.000Z"
-      },
-      {
-        "number": 1943,
-        "title": "[Wave 200pts] Associate form labels and validation errors with their inputs in the event form and profile",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1943",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:28:17.000Z"
-      },
-      {
-        "number": 1942,
-        "title": "[Wave 200pts] Category detail pages use hard-coded slugs and mock events, so every real category link 404s",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1942",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:28:14.000Z"
-      },
-      {
-        "number": 1941,
-        "title": "[Wave 200pts] My Tickets PDF download requests a path no route serves, and all download failures are silent",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1941",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:28:10.000Z"
-      },
-      {
-        "number": 1940,
-        "title": "[Wave 200pts] Stop shipping the /test-payment and /wallet-demo pages that ask users for a Stellar secret key",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1940",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:28:06.000Z"
-      },
-      {
-        "number": 1939,
-        "title": "[Wave 200pts] Remove the duplicate WalletProvider so the network banner and the app share wallet state",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1939",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:28:03.000Z"
-      },
-      {
-        "number": 1938,
-        "title": "[Wave 200pts] Centralize the backend API URL: defaults still differ between 3000, 3001 and 8000",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1938",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:59.000Z"
-      },
-      {
-        "number": 1937,
-        "title": "[Wave 200pts] Content-Security-Policy blocks livestream playback on the watch page",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1937",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:55.000Z"
-      },
-      {
-        "number": 1936,
-        "title": "[Wave 200pts] Email campaigns page calls routes and fields the campaigns API does not have",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1936",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:52.000Z"
-      },
-      {
-        "number": 1935,
-        "title": "[Wave 200pts] Offline event browsing caches proxy URLs that the event pages never request",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1935",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:48.000Z"
-      },
-      {
-        "number": 1934,
-        "title": "[Wave 200pts] Event page seat map shows made-up seats and never holds a real seat",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1934",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:44.000Z"
-      },
-      {
-        "number": 1933,
-        "title": "[Wave 200pts] 'Connect Wallet & Register' button is disabled, so checkout never connects a wallet",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1933",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:41.000Z"
-      },
-      {
-        "number": 1932,
-        "title": "[Wave 200pts] Checkout tax selector calls /tax routes that do not exist and shows a total that is never charged",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1932",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:37.000Z"
-      },
-      {
-        "number": 1931,
-        "title": "[Wave 200pts] Prevent parallel middleware refreshes from logging the user out of every device",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1931",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:33.000Z"
-      },
-      {
-        "number": 1930,
-        "title": "[Wave 200pts] Remove the dead localStorage token gate from the event analytics and venue capacity pages",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1930",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:30.000Z"
-      },
-      {
-        "number": 1929,
-        "title": "[Wave 200pts] Registering for a free event tries a zero-amount Stellar payment and always fails",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1929",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:26.000Z"
-      },
-      {
-        "number": 1928,
-        "title": "[Wave 200pts] Organizers cannot sign in or manage events once organizer MFA is enforced",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1928",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:22.000Z"
-      },
-      {
-        "number": 1927,
-        "title": "[Wave 200pts] Proxy turns every 204 No Content response into a 500",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1927",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:19.000Z"
-      },
-      {
-        "number": 1926,
-        "title": "[Wave 200pts] Make MFA code use atomic so a TOTP or backup code cannot be used twice at once",
-        "repo": "LumenTix-HQ/lumentix",
-        "url": "https://github.com/LumenTix-HQ/lumentix/issues/1926",
-        "complexity": "small",
-        "points": 100,
-        "pointsMultiplier": 1,
-        "totalPoints": 100,
-        "createdAt": "2027-01-01T03:27:15.000Z"
-      }
-    ]
+    "newIssuesSample": []
   },
   "topContributors": [
     {
@@ -91774,8 +91553,8 @@
         "avgTimeToCloseHours": 95.67,
         "medianTimeToCloseHours": 59.41,
         "pointsBudget": 25000,
-        "pointsUsed": 4100,
-        "pointsRemaining": 20900,
+        "pointsUsed": 3950,
+        "pointsRemaining": 21050,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -91828,8 +91607,8 @@
         "avgTimeToCloseHours": 199.95,
         "medianTimeToCloseHours": 41.77,
         "pointsBudget": 25000,
-        "pointsUsed": 4400,
-        "pointsRemaining": 20600,
+        "pointsUsed": 4200,
+        "pointsRemaining": 20800,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -92271,10 +92050,10 @@
         "repoUrl": "https://github.com/Wayfare-labs/wayfare",
         "org": "Wayfare-labs",
         "openIssues": 24,
-        "unassignedOpen": 2,
+        "unassignedOpen": 3,
         "closedInWave": 95,
         "pointsScored": 19000,
-        "distinctContributors": 39,
+        "distinctContributors": 38,
         "avgTimeToCloseHours": 641.89,
         "medianTimeToCloseHours": 809.02,
         "pointsBudget": 25000,
@@ -92388,8 +92167,8 @@
         "avgTimeToCloseHours": 61.82,
         "medianTimeToCloseHours": 50.95,
         "pointsBudget": 25000,
-        "pointsUsed": 200,
-        "pointsRemaining": 24800,
+        "pointsUsed": 0,
+        "pointsRemaining": 25000,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -93144,8 +92923,8 @@
         "avgTimeToCloseHours": 109.77,
         "medianTimeToCloseHours": 72.94,
         "pointsBudget": 25000,
-        "pointsUsed": 4550,
-        "pointsRemaining": 20450,
+        "pointsUsed": 4400,
+        "pointsRemaining": 20600,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -95432,8 +95211,8 @@
         "avgTimeToCloseHours": 162.41,
         "medianTimeToCloseHours": 55.7,
         "pointsBudget": 25000,
-        "pointsUsed": 3550,
-        "pointsRemaining": 21450,
+        "pointsUsed": 3400,
+        "pointsRemaining": 21600,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -97056,8 +96835,8 @@
         "avgTimeToCloseHours": 590.52,
         "medianTimeToCloseHours": 171.38,
         "pointsBudget": 25000,
-        "pointsUsed": 1200,
-        "pointsRemaining": 23800,
+        "pointsUsed": 400,
+        "pointsRemaining": 24600,
         "pointsMultiplier": 1,
         "isFeatured": false,
         "tags": []
@@ -104361,7 +104140,7 @@
     }
   },
   "applicationPipeline": {
-    "openAssigned": 4904,
+    "openAssigned": 4903,
     "openWithAppsNoAssignment": 0,
     "avgApplicationsPerOpen": 0.0,
     "mostCompetitionIssues": [],
@@ -104371,7 +104150,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Lynndabel",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 8033.0,
+        "overdueHours": 8036.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/87"
       },
       {
@@ -104379,7 +104158,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "FabianSanchezD",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 8033.0,
+        "overdueHours": 8036.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/86"
       },
       {
@@ -104387,7 +104166,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "MUFTIATBAKARE",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 8033.0,
+        "overdueHours": 8036.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/85"
       },
       {
@@ -104395,7 +104174,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Henrichy",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 8033.0,
+        "overdueHours": 8036.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/84"
       },
       {
@@ -104403,7 +104182,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Tybravo",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 8033.0,
+        "overdueHours": 8036.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/83"
       },
       {
@@ -104411,7 +104190,7 @@
         "repo": "MesaChain/MesaChain",
         "assignee": "Allenade",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 8033.0,
+        "overdueHours": 8036.0,
         "url": "https://github.com/MesaChain/MesaChain/issues/74"
       },
       {
@@ -104419,7 +104198,7 @@
         "repo": "PayStell/paystell-website",
         "assignee": "Benjtalkshow",
         "dueDate": "2026-01-31T13:00:00+00:00",
-        "overdueHours": 8033.0,
+        "overdueHours": 8036.0,
         "url": "https://github.com/PayStell/paystell-website/issues/114"
       },
       {
@@ -104427,7 +104206,7 @@
         "repo": "Gildado/PayD",
         "assignee": "Godbrand0",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/Gildado/PayD/issues/158"
       },
       {
@@ -104435,7 +104214,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/24"
       },
       {
@@ -104443,7 +104222,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/18"
       },
       {
@@ -104451,7 +104230,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/17"
       },
       {
@@ -104459,7 +104238,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/15"
       },
       {
@@ -104467,7 +104246,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/9"
       },
       {
@@ -104475,7 +104254,7 @@
         "repo": "zkpayroll/zk-payroll-sdk",
         "assignee": "Romeo-speck",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/zkpayroll/zk-payroll-sdk/issues/5"
       },
       {
@@ -104483,7 +104262,7 @@
         "repo": "parkerwinner/kor-AssetForge",
         "assignee": "Kevin737866",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/parkerwinner/kor-AssetForge/issues/9"
       },
       {
@@ -104491,7 +104270,7 @@
         "repo": "Gildado/PayD",
         "assignee": "EA10-lite",
         "dueDate": "2026-02-26T13:00:00+00:00",
-        "overdueHours": 7409.0,
+        "overdueHours": 7412.0,
         "url": "https://github.com/Gildado/PayD/issues/70"
       },
       {
@@ -104499,7 +104278,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/80"
       },
       {
@@ -104507,7 +104286,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/79"
       },
       {
@@ -104515,7 +104294,7 @@
         "repo": "Space-Nebula/stellar-nebula-nomad",
         "assignee": "Nanle-code",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Space-Nebula/stellar-nebula-nomad/issues/78"
       },
       {
@@ -104523,7 +104302,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/361"
       },
       {
@@ -104531,7 +104310,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/357"
       },
       {
@@ -104539,7 +104318,7 @@
         "repo": "leojay-net/Stellar-Dex-Chat",
         "assignee": "chimav-90",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/leojay-net/Stellar-Dex-Chat/issues/351"
       },
       {
@@ -104547,7 +104326,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "JojoFlex1",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/49"
       },
       {
@@ -104555,7 +104334,7 @@
         "repo": "Farm-credit/soroban-contracts",
         "assignee": "Babigdk",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Farm-credit/soroban-contracts/issues/41"
       },
       {
@@ -104563,7 +104342,7 @@
         "repo": "gear5labs/chenpilot-client",
         "assignee": "She-ge",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/gear5labs/chenpilot-client/issues/30"
       },
       {
@@ -104571,7 +104350,7 @@
         "repo": "LightForgeHub/SkillSphere-Contracts",
         "assignee": "clintjeff2",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/LightForgeHub/SkillSphere-Contracts/issues/31"
       },
       {
@@ -104579,7 +104358,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Onyinyechi-Gift",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/126"
       },
       {
@@ -104587,7 +104366,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/119"
       },
       {
@@ -104595,7 +104374,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "Cofez",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/117"
       },
       {
@@ -104603,7 +104382,7 @@
         "repo": "Calebux/SYNCRO",
         "assignee": "CharlesChinedum",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Calebux/SYNCRO/issues/115"
       },
       {
@@ -104611,7 +104390,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/28"
       },
       {
@@ -104619,7 +104398,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "Danto1606",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/9"
       },
       {
@@ -104627,7 +104406,7 @@
         "repo": "zkpayroll/zk-payroll-contracts",
         "assignee": "samieazubike",
         "dueDate": "2026-03-30T13:00:00+00:00",
-        "overdueHours": 6641.0,
+        "overdueHours": 6644.0,
         "url": "https://github.com/zkpayroll/zk-payroll-contracts/issues/26"
       },
       {
@@ -104635,7 +104414,7 @@
         "repo": "Trustless-Work/trustlesswork-clonable-backoffice",
         "assignee": "OscarGauss",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/Trustless-Work/trustlesswork-clonable-backoffice/issues/29"
       },
       {
@@ -104643,7 +104422,7 @@
         "repo": "accesslayerorg/accesslayer-contracts",
         "assignee": "aistitchpay-sys",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/accesslayerorg/accesslayer-contracts/issues/206"
       },
       {
@@ -104651,7 +104430,7 @@
         "repo": "accesslayerorg/accesslayer-contracts",
         "assignee": "aistitchpay-sys",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/accesslayerorg/accesslayer-contracts/issues/199"
       },
       {
@@ -104659,7 +104438,7 @@
         "repo": "accesslayerorg/accesslayer-contracts",
         "assignee": "aistitchpay-sys",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/accesslayerorg/accesslayer-contracts/issues/198"
       },
       {
@@ -104667,7 +104446,7 @@
         "repo": "privexlabs/BrandBlitz",
         "assignee": "charlesbarleyman",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/privexlabs/BrandBlitz/issues/133"
       },
       {
@@ -104675,7 +104454,7 @@
         "repo": "Emmy123222/Stellar-MarketPay-",
         "assignee": "yusufadeagbo",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/Emmy123222/Stellar-MarketPay-/issues/88"
       },
       {
@@ -104683,7 +104462,7 @@
         "repo": "ritik4ever/stellar-goal-vault",
         "assignee": "latentchronos",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/ritik4ever/stellar-goal-vault/issues/88"
       },
       {
@@ -104691,7 +104470,7 @@
         "repo": "Farm-credit/stellar-app-os",
         "assignee": "tommydebisi",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/Farm-credit/stellar-app-os/issues/331"
       },
       {
@@ -104699,7 +104478,7 @@
         "repo": "Fluxora-Org/Fluxora-Backend",
         "assignee": "Osuochasam",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/Fluxora-Org/Fluxora-Backend/issues/149"
       },
       {
@@ -104707,7 +104486,7 @@
         "repo": "Fluxora-Org/Fluxora-Backend",
         "assignee": "Osuochasam",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/Fluxora-Org/Fluxora-Backend/issues/142"
       },
       {
@@ -104715,7 +104494,7 @@
         "repo": "Healthy-Stellar/contracts",
         "assignee": "Marvelous1895",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/Healthy-Stellar/contracts/issues/237"
       },
       {
@@ -104723,7 +104502,7 @@
         "repo": "EmmaSA1/Hack-tonalli",
         "assignee": "Free-codaer",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/EmmaSA1/Hack-tonalli/issues/51"
       },
       {
@@ -104731,7 +104510,7 @@
         "repo": "EmmaSA1/Hack-tonalli",
         "assignee": "olathedev",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/EmmaSA1/Hack-tonalli/issues/49"
       },
       {
@@ -104739,7 +104518,7 @@
         "repo": "EmmaSA1/Hack-tonalli",
         "assignee": "CyberXpert607",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/EmmaSA1/Hack-tonalli/issues/47"
       },
       {
@@ -104747,7 +104526,7 @@
         "repo": "EmmaSA1/Hack-tonalli",
         "assignee": "CyberXpert607",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/EmmaSA1/Hack-tonalli/issues/45"
       },
       {
@@ -104755,7 +104534,7 @@
         "repo": "EmmaSA1/Hack-tonalli",
         "assignee": "CyberXpert607",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/EmmaSA1/Hack-tonalli/issues/42"
       },
       {
@@ -104763,11 +104542,11 @@
         "repo": "EmmaSA1/Hack-tonalli",
         "assignee": "nayt9",
         "dueDate": "2026-04-29T12:00:00+00:00",
-        "overdueHours": 5922.0,
+        "overdueHours": 5925.0,
         "url": "https://github.com/EmmaSA1/Hack-tonalli/issues/41"
       }
     ],
-    "staleAssignmentsCount": 4904
+    "staleAssignmentsCount": 4903
   },
   "issueQuality": {
     "closedWithPR": 485878,
@@ -104778,9 +104557,9 @@
     "countsStale": false,
     "closedPrInWave": 43860,
     "rewardedInWave": 59497,
-    "staleOpenIssues": 7108,
+    "staleOpenIssues": 7109,
     "staleThresholdDays": 7,
-    "recentlyActiveOpen": 2,
+    "recentlyActiveOpen": 0,
     "recentWindowHours": 2
   },
   "dataQuality": {
@@ -104848,10 +104627,10 @@
     },
     "prReview": {
       "prsReferenced": 821,
-      "fetchedThisRun": 84,
+      "fetchedThisRun": 0,
       "pending": 0,
       "skipped": null,
-      "rateRemaining": 4998
+      "rateRemaining": null
     },
     "paginationCursorPages": 599,
     "openFetched": 7356,
@@ -104868,5 +104647,5 @@
       "scored points differ by definition of \"closed in wave\": resolved=11,839,650, closed=8,666,200, completed=8,667,550; using resolved"
     ]
   },
-  "finishedAt": "2027-01-01T06:05:44+00:00"
+  "finishedAt": "2027-01-01T09:05:17+00:00"
 }
